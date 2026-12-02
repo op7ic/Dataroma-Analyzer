@@ -162,7 +162,7 @@
       "date": "Q3 2026",
       "percentage_change": 0.0,
       "action_type": "Reduce",
-      "shares": 142211,
+      "shares": 568844,
       "portfolio_percentage": 0.11,
       "company_name": "Embraer SA"
     },
@@ -393,7 +393,7 @@
       "date": "Q2 2026",
       "percentage_change": 0.0,
       "action_type": "Add",
-      "shares": 409118,
+      "shares": 1636472,
       "portfolio_percentage": 0.25,
       "company_name": "Embraer SA"
     },
@@ -800,7 +800,7 @@
       "date": "Q1 2026",
       "percentage_change": 0.0,
       "action_type": "Reduce",
-      "shares": 302909,
+      "shares": 1211636,
       "portfolio_percentage": 0.2,
       "company_name": "Embraer SA"
     },
@@ -954,7 +954,7 @@
       "date": "Q4 2025",
       "percentage_change": 0.0,
       "action_type": "Add",
-      "shares": 1161128,
+      "shares": 4644512,
       "portfolio_percentage": 0.81,
       "company_name": "Embraer SA"
     },
@@ -1383,7 +1383,7 @@
       "date": "Q3 2025",
       "percentage_change": 0.0,
       "action_type": "Buy",
-      "shares": 2117012,
+      "shares": 8468048,
       "portfolio_percentage": 1.35,
       "company_name": "Embraer SA"
     },
@@ -2274,7 +2274,7 @@
       "date": "Q1 2025",
       "percentage_change": 0.0,
       "action_type": "Sell",
-      "shares": 3634426,
+      "shares": 14537704,
       "portfolio_percentage": 1.54,
       "company_name": "Embraer SA"
     },
@@ -2483,7 +2483,7 @@
       "date": "Q4 2024",
       "percentage_change": 0.0,
       "action_type": "Reduce",
-      "shares": 73098,
+      "shares": 292392,
       "portfolio_percentage": 0.03,
       "company_name": "Embraer SA"
     },
@@ -2824,7 +2824,7 @@
       "date": "Q3 2024",
       "percentage_change": 0.0,
       "action_type": "Buy",
-      "shares": 3707524,
+      "shares": 14830096,
       "portfolio_percentage": 1.32,
       "company_name": "Embraer SA"
     },
@@ -10749,6 +10749,6 @@
       "company_name": "TransUnion"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.497097",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.747045",
+  "scraped_date": "2026-12-02"
 }

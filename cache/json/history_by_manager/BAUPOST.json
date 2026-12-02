@@ -2,6 +2,182 @@
   "manager_id": "BAUPOST",
   "activities": [
     {
+      "symbol": "AXTA",
+      "manager_id": "BAUPOST",
+      "action": "Add 96.65%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1231675,
+      "portfolio_percentage": 0.79,
+      "company_name": "Axalta Coating Systems Ltd."
+    },
+    {
+      "symbol": "HLF",
+      "manager_id": "BAUPOST",
+      "action": "Add 10.80%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1000000,
+      "portfolio_percentage": 0.24,
+      "company_name": "Herbalife Nutrition Ltd."
+    },
+    {
+      "symbol": "CME",
+      "manager_id": "BAUPOST",
+      "action": "Add 10.73%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 66435,
+      "portfolio_percentage": 0.35,
+      "company_name": "CME Group"
+    },
+    {
+      "symbol": "GPC",
+      "manager_id": "BAUPOST",
+      "action": "Add 10.01%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 281800,
+      "portfolio_percentage": 0.7,
+      "company_name": "Genuine Parts"
+    },
+    {
+      "symbol": "WCC",
+      "manager_id": "BAUPOST",
+      "action": "Add 8.39%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 55642,
+      "portfolio_percentage": 0.4,
+      "company_name": "WESCO International Inc."
+    },
+    {
+      "symbol": "FERG",
+      "manager_id": "BAUPOST",
+      "action": "Add 8.34%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 121000,
+      "portfolio_percentage": 0.53,
+      "company_name": "Ferguson Enterprises Inc."
+    },
+    {
+      "symbol": "HONA",
+      "manager_id": "BAUPOST",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 1132000,
+      "portfolio_percentage": 3.48,
+      "company_name": "Honeywell Aerospace Inc"
+    },
+    {
+      "symbol": "SITE",
+      "manager_id": "BAUPOST",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 1245000,
+      "portfolio_percentage": 2.23,
+      "company_name": "SiteOne Landscape Supply Inc."
+    },
+    {
+      "symbol": "AON",
+      "manager_id": "BAUPOST",
+      "action": "Reduce 1.78%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 12221,
+      "portfolio_percentage": 0.07,
+      "company_name": "Aon Plc"
+    },
+    {
+      "symbol": "MOH",
+      "manager_id": "BAUPOST",
+      "action": "Reduce 29.04%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 184000,
+      "portfolio_percentage": 0.69,
+      "company_name": "Molina Healthcare Inc."
+    },
+    {
+      "symbol": "GOOG",
+      "manager_id": "BAUPOST",
+      "action": "Reduce 30.76%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 422000,
+      "portfolio_percentage": 2.85,
+      "company_name": "Alphabet Inc. CL C"
+    },
+    {
+      "symbol": "UNP",
+      "manager_id": "BAUPOST",
+      "action": "Reduce 32.90%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 390000,
+      "portfolio_percentage": 2.1,
+      "company_name": "Union Pacific"
+    },
+    {
+      "symbol": "TFX",
+      "manager_id": "BAUPOST",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 1409000,
+      "portfolio_percentage": 3.3,
+      "company_name": "Teleflex"
+    },
+    {
+      "symbol": "NCLH",
+      "manager_id": "BAUPOST",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 7730000,
+      "portfolio_percentage": 3.01,
+      "company_name": "Norwegian Cruise Line Hlgs Ltd."
+    },
+    {
+      "symbol": "LBTYK",
+      "manager_id": "BAUPOST",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 8543161,
+      "portfolio_percentage": 1.74,
+      "company_name": "Liberty Global Ltd CL C"
+    },
+    {
+      "symbol": "DNOW",
+      "manager_id": "BAUPOST",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 2788000,
+      "portfolio_percentage": 0.67,
+      "company_name": "NOW Inc."
+    },
+    {
       "symbol": "NCLH",
       "manager_id": "BAUPOST",
       "action": "Add 112.95%",
@@ -3665,7 +3841,7 @@
       "company_name": "Ermenegildo Zegna Hold  WTS27"
     },
     {
-      "symbol": "AUROW",
+      "symbol": "AUROW-OLD",
       "manager_id": "BAUPOST",
       "action": "Sell 100.00%",
       "date": "Q4 2022",
@@ -4743,7 +4919,7 @@
       "company_name": "Vertical Aerospace Ltd  WTS26"
     },
     {
-      "symbol": "AUROW",
+      "symbol": "AUROW-OLD",
       "manager_id": "BAUPOST",
       "action": "Reduce 1.79%",
       "date": "Q1 2022",
@@ -5645,7 +5821,7 @@
       "company_name": "Noble Corp."
     },
     {
-      "symbol": "AUROW",
+      "symbol": "AUROW-OLD",
       "manager_id": "BAUPOST",
       "action": "Buy",
       "date": "Q2 2021",
@@ -10824,184 +11000,8 @@
       "shares": 502474,
       "portfolio_percentage": 0.52,
       "company_name": "Cencora Inc."
-    },
-    {
-      "symbol": "LEXIA",
-      "manager_id": "BAUPOST",
-      "action": "Buy",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Buy",
-      "shares": 395613,
-      "portfolio_percentage": 0.21,
-      "company_name": "Liberty Expedia Holdings A"
-    },
-    {
-      "symbol": "SCACW",
-      "manager_id": "BAUPOST",
-      "action": "Buy",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Buy",
-      "shares": 1163250,
-      "portfolio_percentage": 0.01,
-      "company_name": "Saban Capital Acquisition Corp. WTS"
-    },
-    {
-      "symbol": "IMOS",
-      "manager_id": "BAUPOST",
-      "action": "Reduce 6.45%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 241995,
-      "portfolio_percentage": 0.04,
-      "company_name": "ChipMOS TECH"
-    },
-    {
-      "symbol": "LNG",
-      "manager_id": "BAUPOST",
-      "action": "Reduce 21.97%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 6116617,
-      "portfolio_percentage": 3.34,
-      "company_name": "Cheniere Energy Inc."
-    },
-    {
-      "symbol": "C.WS.A",
-      "manager_id": "BAUPOST",
-      "action": "Reduce 38.66%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 39650000,
-      "portfolio_percentage": 0.08,
-      "company_name": "Citigroup WTS A"
-    },
-    {
-      "symbol": "LVNTA",
-      "manager_id": "BAUPOST",
-      "action": "Reduce 40.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 987814,
-      "portfolio_percentage": 0.48,
-      "company_name": "Liberty Ventures"
-    },
-    {
-      "symbol": "PYPL",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 5000000,
-      "portfolio_percentage": 2.93,
-      "company_name": "PayPal Holdings Inc."
-    },
-    {
-      "symbol": "OLN",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 6181302,
-      "portfolio_percentage": 1.81,
-      "company_name": "Olin Corp."
-    },
-    {
-      "symbol": "VMW-OLD",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 1603889,
-      "portfolio_percentage": 1.68,
-      "company_name": "VMware Inc."
-    },
-    {
-      "symbol": "KLXI",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 2000000,
-      "portfolio_percentage": 1.01,
-      "company_name": "KLX Inc."
-    },
-    {
-      "symbol": "SRAQ",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 3750000,
-      "portfolio_percentage": 0.84,
-      "company_name": "Silver Run Acquisition Corp."
-    },
-    {
-      "symbol": "ODP-OLD",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 1300000,
-      "portfolio_percentage": 0.66,
-      "company_name": "ODP Corp."
-    },
-    {
-      "symbol": "KIN",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 3011584,
-      "portfolio_percentage": 0.21,
-      "company_name": "Kindred Biosciences Inc."
-    },
-    {
-      "symbol": "TBRA",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 160829,
-      "portfolio_percentage": 0.09,
-      "company_name": "Tobira Therapeutics Inc."
-    },
-    {
-      "symbol": "SRAQ.WS",
-      "manager_id": "BAUPOST",
-      "action": "Sell 100.00%",
-      "date": "Q4 2016",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 950000,
-      "portfolio_percentage": 0.08,
-      "company_name": "Silver Run Acquisition Corp. WTS"
-    },
-    {
-      "symbol": "FOXA",
-      "manager_id": "BAUPOST",
-      "action": "Add 65.60%",
-      "date": "Q3 2016",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 5049547,
-      "portfolio_percentage": 1.75,
-      "company_name": "Fox Corporation"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.859484",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.526992",
+  "scraped_date": "2026-12-02"
 }

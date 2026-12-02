@@ -1,101 +1,101 @@
 ticker,company_name,current_price,manager,total_value,portfolio_pct,risk_level,_analysis_type,_generated,_periods,_window_quarters
-CVNA,Carvana Co.,68.29,Clifford Sosin,1484871000,78.85,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-JOE,St. Joe Co.,70.02,Bruce Berkowitz,1138762000,76.43,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-IEP,Icahn Enterprises,5.19,Carl Icahn,4458616000,53.95,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LOAR,Loar Holdings Inc,62.11,David Abrams,2583570000,47.15,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GPI,Group 1 Automotive,260.8,Greg Alexander,281561000,46.41,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HCC,Warrior Met Coal Inc.,85.97,Mohnish Pabrai,141547000,43.32,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.A,Berkshire Hathaway CL A,815600.0,Norbert Lou,108583000,42.42,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AAPL,Apple Inc.,344.63,Duan Yongping,7841282000,41.05,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GE,GE Aerospace,301.8,Nelson Peltz,1506418000,35.61,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Berkshire Hathaway CL B,542.49,Guy Spier - Aquamarine Capital,48838000,33.89,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GE,GE Aerospace,301.8,Chris Hohn,17725354000,33.59,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-IBKR,Interactive Brokers Group Inc.,76.9,Bryan Lawrence,89716000,33.42,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Berkshire Hathaway CL B,542.49,Steven Check,559974000,32.27,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Amazon.com Inc.,240.35,AltaRock Partners,1365682000,32.21,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-JHG-OLD,Janus Henderson Group,51.98,Nelson Peltz,1334028000,31.53,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-RIG,Transocean Ltd.,6.94,Mohnish Pabrai,99749000,30.53,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EQH,Equitable Holdings Inc.,53.85,Greg Alexander,184296000,30.38,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CVNA,Carvana Co.,68.29,Robert Vinall,116060000,30.31,Extreme,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.A,Berkshire Hathaway CL A,815600.0,Francis Chou,64401000,29.73,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TDG,TransDigm Group Inc.,1146.81,AltaRock Partners,1166541000,27.51,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CROX,Crocs Inc.,150.52,Norbert Lou,69630000,27.2,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SNX,SYNNEX Corp.,236.62,Abrams Bison Investments,540498000,26.38,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMR,Alpha Metallurgical Resources Inc.,159.19,Mohnish Pabrai,85306000,26.11,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-FICO,Fair Isaac Corp.,711.23,Valley Forge Capital Management,803114000,25.77,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOGL,Alphabet Inc.,279.84,Li Lu,908899000,24.55,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Berkshire Hathaway CL B,542.49,Duan Yongping,4618448000,24.18,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CVI,CVR Energy Inc.,58.37,Carl Icahn,1960900000,23.73,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOG,Alphabet Inc. CL C,278.22,Li Lu,866118000,23.39,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VFC,V.F. Corp.,18.3,Glenn Welling,75425000,23.36,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-PDD,Pinduoduo Inc.,78.61,Li Lu,820858000,22.17,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AAPL,Apple Inc.,344.63,Warren Buffett,65950296000,22.04,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ORLA-OLD,Orla Mining Ltd,9.45,Prem Watsa,568456000,21.55,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Berkshire Hathaway CL B,542.49,Bill & Melinda Gates Foundation Trust,7350651000,21.35,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ASML,ASML Holding NV,1565.9,Triple Frond Partners,236578000,21.11,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MSFT,Microsoft Corp.,521.91,AltaRock Partners,870808000,20.54,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-META,Meta Platforms Inc.,614.99,Robert Vinall,78296000,20.45,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VRT,Vertiv Holdings Co.,232.5,Leon Cooperman,722471000,20.37,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Mastercard Inc.,638.01,Chuck Akre,1022016000,20.01,Very High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPGI,S&P Global Inc.,466.55,Valley Forge Capital Management,620679000,19.92,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-V,Visa Inc.,413.59,Chris Hohn,10462232000,19.83,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CAT,Caterpillar Inc.,622.75,Bill & Melinda Gates Foundation Trust,6765964000,19.65,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMAT,Applied Materials,390.09,Abrams Bison Investments,399096000,19.48,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GRBK,Green Brick Partners,60.86,David Einhorn,757769000,19.39,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MCO,Moody's Corp.,493.91,Valley Forge Capital Management,596581000,19.14,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AZN,AstraZeneca PLC,186.65,Sarah Ketterer,1751546000,19.03,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-C,Citigroup Inc.,122.64,Kahn Brothers Group,117054000,18.5,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Amazon.com Inc.,240.35,Josh Tarasoff,66819000,18.35,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-YETI,YETI Holdings Inc.,43.66,Glenn Welling,59179000,18.33,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CACC,Credit Acceptance Corp.,464.89,Robert Vinall,68941000,18.01,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CNI,Canadian Natl Railway Co.,123.69,Bill & Melinda Gates Foundation Trust,6179826000,17.95,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Mastercard Inc.,638.01,Valley Forge Capital Management,547464000,17.57,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOGL,Alphabet Inc.,279.84,Lindsell Train,459880000,17.49,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ASH,Ashland Global Holdings Inc.,74.68,Alex Roepers,33538000,17.47,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WM,Waste Management Inc.,233.45,Bill & Melinda Gates Foundation Trust,5955519000,17.3,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AXP,American Express,319.11,Warren Buffett,51282319000,17.14,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CNH,CNH Industrial NV,11.76,Tweedy Browne,225901000,17.11,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BABA,Alibaba Group Holdings,98.04,Dennis Hong,39271000,16.92,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ASML,ASML Holding NV,1565.9,Pat Dorsey,259351000,16.61,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Amazon.com Inc.,240.35,Seth Klarman,892310000,16.48,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BN,Brookfield Corp.,39.28,Josh Tarasoff,59317000,16.29,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EGO,Eldorado Gold Corp.,30.6,Prem Watsa,427002000,16.18,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Amazon.com Inc.,240.35,Dennis Hong,37424000,16.13,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TKO,TKO Group Holdings Inc.,180.68,Lindsell Train,422522000,16.07,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Amazon.com Inc.,240.35,David Tepper,1191700000,15.95,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.A,Berkshire Hathaway CL A,815600.0,Guy Spier - Aquamarine Capital,22466000,15.59,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOG,Alphabet Inc. CL C,278.22,Bryan Lawrence,41750000,15.55,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GXO,Gxo Logistics Inc.,50.27,Glenn Welling,49928000,15.46,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Berkshire Hathaway CL B,542.49,Christopher Bloomstran,136679000,15.45,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AXP,American Express,319.11,Guy Spier - Aquamarine Capital,21986000,15.26,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ALC,Alcon Inc.,71.45,AKO Capital,651941000,15.19,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MU,Micron Technology Inc.,884.74,David Tepper,1125433000,15.06,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SOLV,Solventum Corp,81.33,Nelson Peltz,635465000,15.02,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Berkshire Hathaway CL B,542.49,Li Lu,554591000,14.98,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-V,Visa Inc.,413.59,John Armitage,1465788000,14.93,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-APTV,Aptiv PLC,43.93,Alex Roepers,27857000,14.51,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-APP,Applovin Corp.,228.5,Pat Dorsey,226347000,14.5,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HGV,Hilton Grand Vacations Inc.,38.44,Clifford Sosin,272683000,14.48,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Mastercard Inc.,638.01,Guy Spier - Aquamarine Capital,20544000,14.26,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BAYRY,Bayer Ag Sponsored ADR,13.99,Kahn Brothers Group,89308000,14.12,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-V,Visa Inc.,413.59,ValueAct Capital,794682000,14.1,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TRMD,Torm Plc,42.69,Howard Marks,524261000,13.87,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-OKTA,Okta Inc.,208.24,Dennis Hong,32031000,13.8,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-IONS,Ionis Pharmaceuticals Inc.,43.52,Tweedy Browne,180806000,13.7,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOG,Alphabet Inc. CL C,278.22,Steven Check,235944000,13.6,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EPD,Enterprise Products Partners LP,38.15,Bruce Berkowitz,200555000,13.46,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LEN,Lennar Corp.,86.94,Greenhaven Associates,1065166000,13.38,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BDX,Becton Dickinson,197.88,Greenhaven Associates,1056947000,13.28,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-KEX,Kirby Corp.,143.93,Alex Roepers,25386000,13.22,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LAD,Lithia Motors Inc.,299.72,David Abrams,723475000,13.2,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GIL,Gildan Activewear Inc.,39.7,Bryan Lawrence,35175000,13.1,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.A,Berkshire Hathaway CL A,815600.0,Josh Tarasoff,47178000,12.95,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-KHC,Kraft Heinz Co.,24.34,Prem Watsa,337633000,12.8,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CCL,Carnival Corp.,28.83,Sarah Ketterer,1176816000,12.78,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-IBKR,Interactive Brokers Group Inc.,76.9,Robert Vinall,48837000,12.75,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UBER,Uber Technologies Inc.,65.25,Bill Ackman,2476979000,12.72,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TDG,TransDigm Group Inc.,1146.81,Triple Frond Partners,141921000,12.67,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EXE,Expand Energy Corp.,90.55,Howard Marks,477606000,12.64,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BN,Brookfield Corp.,39.28,Bill Ackman,2448118000,12.58,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GM,General Motors,87.4,Greenhaven Associates,993822000,12.48,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Amazon.com Inc.,240.35,ValueAct Capital,701125000,12.44,High,highest_portfolio_concentration,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
+CVNA,Carvana Co.,72.94,Clifford Sosin,1373016000,79.93,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+JOE,St. Joe Co.,65.51,Bruce Berkowitz,1196036000,77.17,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GPI,Group 1 Automotive,263.4,Greg Alexander,459791000,60.22,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GE,GE Aerospace,337.01,Nelson Peltz,1258768000,48.49,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Berkshire Hathaway CL A,859800.02,Norbert Lou,108316000,47.32,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+IEP,Icahn Enterprises,2.69,Carl Icahn,4447740000,47.18,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+HCC,Warrior Met Coal Inc.,84.16,Mohnish Pabrai,164453000,45.42,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RIG,Transocean Ltd.,5.21,Mohnish Pabrai,149211000,41.21,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AAPL,Apple Inc.,351.19,Duan Yongping,7060824000,41.07,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LOAR,Loar Holdings Inc,68.9,David Abrams,1971731000,41.02,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CVI,CVR Energy Inc.,31.7,Carl Icahn,3630584000,38.51,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Berkshire Hathaway CL B,573.72,Steven Check,546628000,34.18,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Berkshire Hathaway CL B,573.72,Guy Spier - Aquamarine Capital,48560000,33.66,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+IBKR,Interactive Brokers Group Inc.,76.0,Bryan Lawrence,88046000,33.56,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PS ,Pershing Square Inc.,36.18,Bill Ackman,10309166000,33.48,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSFT,Microsoft Corp.,475.46,AltaRock Partners,1354580000,32.15,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CVNA,Carvana Co.,72.94,Robert Vinall,126788000,31.39,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Berkshire Hathaway CL A,859800.02,Francis Chou,64242000,30.32,Extreme,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GE,GE Aerospace,337.01,Chris Hohn,14792625000,29.83,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Amazon.com Inc.,262.48,AltaRock Partners,1202142000,28.53,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VFC,V.F. Corp.,20.68,Glenn Welling,79002000,28.31,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SOLV,Solventum Corp,84.78,Nelson Peltz,726070000,27.97,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SNX,SYNNEX Corp.,236.75,Abrams Bison Investments,519290000,26.22,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+YETI,YETI Holdings Inc.,36.91,Glenn Welling,70312000,25.2,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EQH,Equitable Holdings Inc.,54.86,Greg Alexander,191648000,25.1,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AAPL,Apple Inc.,351.19,Warren Buffett,75901188000,24.95,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EQX,Equinox Gold Corp,9.62,Prem Watsa,649089000,24.51,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PDD,Pinduoduo Inc.,88.7,Li Lu,916662000,24.24,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Berkshire Hathaway CL B,573.72,Duan Yongping,4161267000,24.21,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+META,Meta Platforms Inc.,647.97,Robert Vinall,94353000,23.36,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOGL,Alphabet Inc.,299.98,Li Lu,875099000,23.14,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOG,Alphabet Inc. CL C,296.6,Li Lu,835256000,22.09,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MA,Mastercard Inc.,661.42,Chuck Akre,970165000,22.04,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+V,Visa Inc.,424.97,Chris Hohn,10917931000,22.02,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CROX,Crocs Inc.,162.03,Norbert Lou,49783000,21.75,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SPGI,S&P Global Inc.,460.46,Valley Forge Capital Management,549441000,21.74,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TDG,TransDigm Group Inc.,1194.1,AltaRock Partners,912909000,21.67,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Berkshire Hathaway CL B,573.72,Bill & Melinda Gates Foundation Trust,6199132000,20.74,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CNI,Canadian Natl Railway Co.,129.25,Bill & Melinda Gates Foundation Trust,6162205000,20.61,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AZN,AstraZeneca PLC,181.46,Sarah Ketterer,1797941000,20.28,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CNH,CNH Industrial NV,12.28,Tweedy Browne,248270000,20.21,Very High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SGOV,Ishares 0 3 Month Treasury B,100.4,Josh Tarasoff,69550000,19.96,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ELV,Elevance Health Inc.,376.65,High Ground Investment Management,258157000,19.92,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EGO,Eldorado Gold Corp.,29.74,Prem Watsa,526719000,19.89,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Amazon.com Inc.,262.48,Josh Tarasoff,69025000,19.81,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ACGL,Arch Capital Group Ltd.,105.62,High Ground Investment Management,253382000,19.55,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMAT,Applied Materials,345.56,Abrams Bison Investments,384558000,19.42,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AER,AerCap Holdings N.V.,176.54,High Ground Investment Management,251675000,19.42,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BABA,Alibaba Group Holdings,88.55,Dennis Hong,44642000,19.09,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ASML,ASML Holding NV,1332.5,Triple Frond Partners,215438000,18.87,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Amazon.com Inc.,262.48,Seth Klarman,932781000,18.49,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+C,Citigroup Inc.,119.09,Kahn Brothers Group,107422000,17.85,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ALC,Alcon Inc.,75.26,AKO Capital,557702000,17.68,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+APTV,Aptiv PLC,38.31,Alex Roepers,31729000,17.64,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MU,Micron Technology Inc.,731.58,David Tepper,1331388000,17.61,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GRBK,Green Brick Partners,57.1,David Einhorn,625889000,17.61,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CAT,Caterpillar Inc.,590.01,Bill & Melinda Gates Foundation Trust,5151447000,17.23,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+KEX,Kirby Corp.,133.13,Alex Roepers,30083000,16.73,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOGL,Alphabet Inc.,299.98,Lindsell Train,387450000,16.44,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MCO,Moody's Corp.,479.67,Valley Forge Capital Management,413841000,16.37,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VRT,Vertiv Holdings Co.,202.65,Leon Cooperman,520696000,16.1,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSFT,Microsoft Corp.,475.46,Triple Frond Partners,180799000,15.84,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SUNB,Sunbelt Rentals Holdings Inc,82.07,AKO Capital,498781000,15.81,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GXO,Gxo Logistics Inc.,57.46,Glenn Welling,43773000,15.69,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Amazon.com Inc.,262.48,Dennis Hong,36588000,15.65,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Berkshire Hathaway CL B,573.72,Christopher Bloomstran,138365000,15.55,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Berkshire Hathaway CL A,859800.02,Guy Spier - Aquamarine Capital,22410000,15.53,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOG,Alphabet Inc. CL C,296.6,Bryan Lawrence,40262000,15.35,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MA,Mastercard Inc.,661.42,Guy Spier - Aquamarine Capital,22059000,15.29,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AXP,American Express,314.51,Warren Buffett,46104814000,15.16,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LAD,Lithia Motors Inc.,297.06,David Abrams,726813000,15.12,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TMUS,T-Mobile US Inc.,170.31,High Ground Investment Management,195368000,15.07,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+FICO,Fair Isaac Corp.,695.31,Valley Forge Capital Management,379300000,15.01,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ASML,ASML Holding NV,1332.5,Valley Forge Capital Management,377721000,14.95,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSFT,Microsoft Corp.,475.46,Vulcan Value Partners,467680000,14.93,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+V,Visa Inc.,424.97,John Armitage,1465788000,14.93,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TKO,TKO Group Holdings Inc.,202.73,Lindsell Train,348506000,14.79,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Amazon.com Inc.,262.48,David Tepper,1114946000,14.75,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CACC,Credit Acceptance Corp.,480.72,Robert Vinall,58961000,14.6,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Berkshire Hathaway CL B,573.72,Li Lu,551887000,14.59,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BAYRY,Bayer Ag Sponsored ADR,14.43,Kahn Brothers Group,86718000,14.41,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BN,Brookfield Corp.,41.78,Josh Tarasoff,50202000,14.41,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VEEV,Veeva Systems Inc.,265.71,Pat Dorsey,241392000,14.1,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+WM,Waste Management Inc.,242.16,Bill & Melinda Gates Foundation Trust,4183024000,13.99,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AXP,American Express,314.51,Guy Spier - Aquamarine Capital,19767000,13.7,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOG,Alphabet Inc. CL C,296.6,Steven Check,218919000,13.69,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NVDA,NVIDIA Corp.,156.67,Chase Coleman,2740560000,13.59,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CGNX,Cognex Corp.,52.3,Glenn Welling,37785000,13.54,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TDG,TransDigm Group Inc.,1194.1,Triple Frond Partners,154394000,13.52,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Berkshire Hathaway CL A,859800.02,Josh Tarasoff,47061000,13.51,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+V,Visa Inc.,424.97,ValueAct Capital,832298000,13.47,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LEN,Lennar Corp.,80.26,Greenhaven Associates,1065166000,13.38,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+WFRD,Weatherford International Corp.,80.41,Alex Roepers,23999000,13.34,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BDX,Becton Dickinson,213.43,Greenhaven Associates,1056947000,13.28,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+OKTA,Okta Inc.,206.28,Dennis Hong,30805000,13.18,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PDD,Pinduoduo Inc.,88.7,Norbert Lou,30007000,13.11,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MCO,Moody's Corp.,479.67,Chris Hohn,6484532000,13.08,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CRH,CRH plc,95.79,High Ground Investment Management,166466000,12.84,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TDW,Tidewater Inc.,81.79,Third Avenue Management,76754000,12.82,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PDD,Pinduoduo Inc.,88.7,Duan Yongping,2181608000,12.69,High,highest_portfolio_concentration,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3

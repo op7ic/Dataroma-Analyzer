@@ -2,6 +2,39 @@
   "manager_id": "GFT",
   "activities": [
     {
+      "symbol": "DLTR",
+      "manager_id": "GFT",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 1361022,
+      "portfolio_percentage": 0.52,
+      "company_name": "Dollar Tree Inc."
+    },
+    {
+      "symbol": "BRK.B",
+      "manager_id": "GFT",
+      "action": "Reduce 15.25%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2240537,
+      "portfolio_percentage": 3.73,
+      "company_name": "Berkshire Hathaway CL B"
+    },
+    {
+      "symbol": "WM",
+      "manager_id": "GFT",
+      "action": "Reduce 23.23%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 6207678,
+      "portfolio_percentage": 4.23,
+      "company_name": "Waste Management Inc."
+    },
+    {
       "symbol": "HD",
       "manager_id": "GFT",
       "action": "Buy",
@@ -7141,6 +7174,6 @@
       "company_name": "Time Warner Cable Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.698313",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.356235",
+  "scraped_date": "2026-12-02"
 }

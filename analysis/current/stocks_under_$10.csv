@@ -1,51 +1,51 @@
 ticker,company_name,current_price,manager_count,managers,total_value,avg_portfolio_pct,total_shares,max_portfolio_pct,recent_buys,latest_buy_quarter,price_opportunity_score,price_category,_analysis_type,_generated,_periods,_window_quarters
-HLN,Haleon Plc ADR,8.66,5,"First Eagle Investment Management, Kahn Brothers Group, Bill Nygren, Dodge & Cox Funds, Tweedy Browne",1596578000,0.23,171122991,0.73,6.0,Q2 2026,16.23,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ORLA-OLD,Orla Mining Ltd,9.45,3,"First Eagle Investment Management, Prem Watsa, Sarah Ketterer",615546000,7.21,63219430,21.55,2.0,Q2 2026,15.213333333333335,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-DCH,Dauch Corp.,4.78,3,"Alex Roepers, Bill Miller, David Einhorn",87163000,2.87,16081614,3.97,4.0,Q2 2026,12.87,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WEN,Wendy's Co.,7.21,3,"Bill Nygren, Prem Watsa, Nelson Peltz",365187000,2.85,44061198,5.97,5.0,Q2 2026,13.846666666666666,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LBTYA,Liberty Global Ltd CL A,7.77,3,"David Einhorn, Howard Marks, Dodge & Cox Funds",180551000,1.34,15959127,2.57,1.0,Q2 2026,8.34,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TME,Tencent Music Entertainment Grp,8.41,3,"Mason Hawkins, Li Lu, Polen Capital Management",77682000,0.84,9303228,1.49,2.0,Q2 2026,8.84,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ABEV,Ambev S.A.,2.66,3,"Richard Pzena, First Eagle Investment Management, Dodge & Cox Funds",1108828000,0.61,353397943,1.81,5.0,Q3 2026,11.613333333333333,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AUR,Aurora Innovation Inc.,4.36,3,"Daniel Loeb, Henry Ellenbogen, Polen Capital Management",81529000,0.29,11954398,0.72,2.0,Q2 2026,8.29,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ARCO,Arcos Dorados Holdings Inc.,6.73,3,"Richard Pzena, Dodge & Cox Funds, Sarah Ketterer",89027000,0.13,12187230,0.21,3.0,Q2 2026,9.126666666666667,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NUVB,Nuvation Bio Inc.,4.76,3,"Torray Funds, David Einhorn, David Abrams",8954000,0.12,1580313,0.23,1.0,Q3 2026,7.123333333333333,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-OEC,Orion SA,5.6,3,"Richard Pzena, First Pacific Advisors, Tweedy Browne",29755000,0.05,5203262,0.08,4.0,Q2 2026,10.053333333333335,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-RIG,Transocean Ltd.,6.94,2,"Arnold Van Den Berg, Mohnish Pabrai",99838000,15.28,20416924,30.53,1.0,Q2 2026,20.275,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-XRAY,DENTSPLY SIRONA Inc.,9.53,2,"Alex Roepers, John Rogers",108531000,6.52,10229107,12.18,5.0,Q2 2026,15.515,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CCC,CCC Intelligent Solutions Hldgs Inc.,7.65,2,"Chuck Akre, Triple Frond Partners",182003000,2.76,35271971,3.02,2.0,Q1 2026,8.754999999999999,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MBI,MBIA Inc.,4.46,2,"Kahn Brothers Group, Francis Chou",29568000,2.66,4534920,4.34,2.0,Q2 2026,8.655,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TDAY,Gannett Co.,6.18,2,"Bill Miller, Leon Cooperman",65604000,2.17,7673041,2.83,1.0,Q1 2026,7.17,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-STLA,Stellantis N.V.,4.64,2,"Ruane Cunniff LP, Francis Chou",8147000,1.84,1419269,3.69,1.0,Q1 2026,6.845,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TRIP,TripAdvisor Inc.,9.22,2,"Mason Hawkins, David Einhorn",63347000,1.23,4620439,1.62,4.0,Q2 2026,9.225,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-COTY,Coty Inc.,3.4,2,"Bill Miller, Lee Ainslie",10633000,1.01,4923022,2.0,2.0,Q2 2026,7.01,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SKYD,Skydance Corp.,7.95,2,"Christopher Bloomstran, David Einhorn",45109000,0.86,4574915,0.99,1.0,Q1 2026,5.855,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ABR,Arbor Realty Trust Inc.,2.14,2,"Bill Miller, Leon Cooperman",12335000,0.52,2275739,0.78,3.0,Q2 2026,7.515,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-COMP,Compass Inc.,9.0,2,"Lee Ainslie, Third Avenue Management",75216000,0.52,6100252,0.66,2.0,Q2 2026,6.515,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BTDR,Bitdeer Technologies Group A,6.71,2,"Stephen Mandel, Polen Capital Management",112670000,0.34,7099566,0.68,2.0,Q2 2026,6.345,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MRVI,Maravai LifeSciences Holdings Inc.,7.81,2,"First Eagle Investment Management, First Pacific Advisors",28431000,0.06,4556170,0.07,2.0,Q2 2026,6.055,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ADTN,ADTRAN Holdings Inc.,6.53,2,"First Eagle Investment Management, Polen Capital Management",18331000,0.02,1318799,0.03,2.0,Q1 2026,6.02,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-IEP,Icahn Enterprises,5.19,1,Carl Icahn,4458616000,53.95,618393343,53.95,1.0,Q2 2026,56.95,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UAA,Under Armour Inc.,4.99,1,Prem Watsa,289831000,10.98,45356965,10.98,2.0,Q2 2026,14.98,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AIIR,Air Holdings Ltd,7.48,1,Greg Alexander,64381000,10.61,9666791,10.61,1.0,Q2 2026,13.61,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EVH,Evolent Health Inc.,4.3,1,Glenn Welling,30156000,9.34,5563912,9.34,1.0,Q1 2026,12.34,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GTN,Gray Television Inc.,4.49,1,Bill Miller,28756000,6.8,7243390,6.8,2.0,Q2 2026,10.8,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UA,Under Armour CL C,4.85,1,Prem Watsa,136615000,5.18,21999128,5.18,1.0,Q1 2026,8.18,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-PTLO,Portillo's Inc Cl A,4.87,1,Glenn Welling,16320000,5.05,3442990,5.05,2.0,Q1 2026,9.05,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CNDT,Conduent Inc.,1.54,1,Bill Miller,18960000,4.48,12986100,4.48,2.0,Q2 2026,8.48,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LUMN,Lumen Technologies Inc.,4.88,1,Arnold Van Den Berg,18303000,3.87,2383170,3.87,1.0,Q1 2026,6.87,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-PGEN,Precigen Inc.,6.94,1,Samantha McLemore,108511000,3.61,19036976,3.61,1.0,Q2 2026,6.609999999999999,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GPK,Graphic Packaging Hldg Co.,8.95,1,David Einhorn,105208000,2.69,9953430,2.69,2.0,Q2 2026,6.6899999999999995,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-JELD,JELD-WEN Holding Inc.,1.26,1,Bill Miller,10709000,2.53,7139095,2.53,2.0,Q2 2026,6.529999999999999,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ESRT,Empire State Realty Trust Inc.,4.97,1,Mason Hawkins,47048000,2.45,8696434,2.45,2.0,Q2 2026,6.45,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LILAK,Liberty LiLAC Group C,8.38,1,Howard Marks,58885000,1.56,7559083,1.56,1.0,Q2 2026,4.5600000000000005,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EQX,Equinox Gold Corp,9.7,1,Muhlenkamp,5076000,1.47,522251,1.47,3.0,Q2 2026,6.47,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-STUB,Stubhub Holdings Inc Class A,5.78,1,David Einhorn,54481000,1.39,4233200,1.39,1.0,Q1 2026,4.39,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-OSG,Octave Specialty Group Inc.,5.04,1,Third Avenue Management,8373000,1.34,1341879,1.34,2.0,Q2 2026,5.34,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-YMM,Full Truck Alliance  Spn ADR,8.37,1,Christopher Davis,224429000,0.96,27639082,0.96,1.0,Q1 2026,3.96,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRBR,BellRing Brands Inc. CL A,9.17,1,Yacktman Asset Management,68103000,0.84,5263000,0.84,2.0,Q2 2026,4.84,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NWL,Newell Brands Inc.,5.18,1,Richard Pzena,246685000,0.72,46720744,0.72,1.0,Q2 2026,3.7199999999999998,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-DMAC,DiaMedica Therapeutics Inc.,9.25,1,Leon Cooperman,24288000,0.68,3450000,0.68,1.0,Q2 2026,3.68,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HKHGF,Hongkong Land Holdings Ltd,8.57,1,Third Avenue Management,3918000,0.63,550300,0.63,1.0,Q2 2026,3.63,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SRTA,Strata Critical Medical Inc.,4.44,1,Daniel Loeb,26350000,0.58,5000000,0.58,2.0,Q2 2026,4.58,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VYX,NCR Voyix Corp.,8.48,1,First Pacific Advisors,44224000,0.56,5413012,0.56,2.0,Q2 2026,4.5600000000000005,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VSTM,Verastem Inc.,9.75,1,Torray Funds,3738000,0.55,464381,0.55,2.0,Q2 2026,4.55,Low Price,stocks_under_$10,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
+ADIG,ADI Global Distribution Inc.,9.76,5,"David Einhorn, Bill Miller, John Rogers, Tweedy Browne, Richard Pzena",99128000,0.39,5531707,1.31,5.0,Q3 2026,15.388,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+HLN,Haleon Plc ADR,9.26,5,"Bill Nygren, Kahn Brothers Group, Dodge & Cox Funds, First Eagle Investment Management, Tweedy Browne",1481903000,0.21,164655884,0.69,7.0,Q3 2026,17.214,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EQX,Equinox Gold Corp,9.62,4,"Prem Watsa, Sarah Ketterer, First Eagle Investment Management, Muhlenkamp",709641000,6.51,63852770,24.51,7.0,Q3 2026,21.51,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+WEN,Wendy's Co.,9.19,3,"Bill Nygren, Nelson Peltz, Prem Watsa",302717000,3.16,47447847,7.49,8.0,Q3 2026,17.163333333333334,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DCH,Dauch Corp.,4.82,3,"David Einhorn, Alex Roepers, Bill Miller",117334000,3.02,22477857,3.47,6.0,Q3 2026,15.023333333333333,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ABEV,Ambev S.A.,2.76,3,"Dodge & Cox Funds, First Eagle Investment Management, Richard Pzena",1029979000,0.54,352732559,1.6,5.0,Q3 2026,11.543333333333333,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BKD,Brookdale Senior Living Inc.,9.07,3,"Polen Capital Management, Third Avenue Management, First Eagle Investment Management",40848000,0.51,3771701,1.42,8.0,Q3 2026,14.506666666666668,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DEI,Douglas Emmett Inc.,9.72,3,"First Pacific Advisors, Christopher Davis, First Eagle Investment Management",219525000,0.41,22914848,1.02,4.0,Q2 2026,10.413333333333334,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NUVB,Nuvation Bio Inc.,4.38,3,"David Einhorn, David Abrams, Torray Funds",8850000,0.13,1580313,0.23,1.0,Q3 2026,7.13,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ARCO,Arcos Dorados Holdings Inc.,7.34,3,"Dodge & Cox Funds, Sarah Ketterer, Richard Pzena",86768000,0.12,12135300,0.21,3.0,Q2 2026,9.120000000000001,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+OEC,Orion SA,3.33,3,"First Pacific Advisors, Tweedy Browne, Richard Pzena",29318000,0.05,5216688,0.08,5.0,Q3 2026,11.053333333333335,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RIG,Transocean Ltd.,5.21,2,"Arnold Van Den Berg, Mohnish Pabrai",149307000,20.62,28493570,41.21,2.0,Q3 2026,26.615000000000002,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+XRAY,DENTSPLY SIRONA Inc.,9.01,2,"Alex Roepers, John Rogers",95026000,5.41,10725296,10.02,5.0,Q3 2026,14.41,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CCC,CCC Intelligent Solutions Hldgs Inc.,7.71,2,"Triple Frond Partners, Chuck Akre",230472000,3.79,34605365,4.42,2.0,Q1 2026,9.79,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PGEN,Precigen Inc.,4.99,2,"Polen Capital Management, Samantha McLemore",159621000,2.61,18647257,5.16,2.0,Q3 2026,8.61,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+COTY,Coty Inc.,4.45,2,"Bill Miller, Prem Watsa",37138000,2.24,14258513,3.73,4.0,Q3 2026,10.24,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+JELD,JELD-WEN Holding Inc.,0.97,2,"Turtle Creek Asset Management, Bill Miller",43166000,2.0,23459937,2.73,2.0,Q2 2026,7.995,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MBI,MBIA Inc.,4.35,2,"Kahn Brothers Group, Francis Chou",19278000,1.82,4525370,2.98,2.0,Q2 2026,7.8149999999999995,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TDAY,Gannett Co.,6.44,2,"Bill Miller, Leon Cooperman",48358000,1.58,7687996,1.93,2.0,Q3 2026,7.575,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+STLA,Stellantis N.V.,3.7,2,"Ruane Cunniff LP, Francis Chou",6184000,1.44,1418269,2.87,1.0,Q1 2026,6.4350000000000005,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SDHC,Smith Douglas Homes Corp,8.77,2,"Ruane Cunniff LP, Greg Alexander",14840000,0.96,1460625,1.91,4.0,Q3 2026,8.955,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CIFR,Cipher Mining Inc,6.87,2,"Stephen Mandel, Viking Global Investors",197623000,0.59,12488075,1.08,3.0,Q3 2026,7.59,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ADT,ADT Inc.,9.94,2,"Sarah Ketterer, John Rogers",107740000,0.56,17720474,1.12,2.0,Q3 2026,6.5600000000000005,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AUR,Aurora Innovation Inc.,4.18,2,"Daniel Loeb, Henry Ellenbogen",57687000,0.33,10412824,0.53,2.0,Q2 2026,6.33,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+HAFN,Hafnia Ltd,9.02,2,"Sarah Ketterer, Tweedy Browne",10741000,0.22,1074660,0.38,5.0,Q3 2026,9.225,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AEBI,Aebi Schmidt Holding Ag,9.87,2,"Mairs & Power Funds, Richard Pzena",45471000,0.06,4297786,0.13,2.0,Q3 2026,6.065,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DNA,Ginkgo Bioworks Holdings Inc.,7.66,2,"Viking Global Investors, Polen Capital Management",38361000,0.06,2989953,0.11,1.0,Q3 2026,5.06,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MRVI,Maravai LifeSciences Holdings Inc.,6.88,2,"First Pacific Advisors, First Eagle Investment Management",31920000,0.06,4167209,0.08,2.0,Q2 2026,6.06,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LYG,Lloyds TSB Grp Plc ADR,4.95,2,"Sanders Capital, First Eagle Investment Management",41349000,0.03,7344451,0.06,3.0,Q3 2026,7.03,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+IEP,Icahn Enterprises,2.69,1,Carl Icahn,4447740000,47.18,658924537,47.18,2.0,Q3 2026,51.18,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AIIR,Air Holdings Ltd,6.46,1,Greg Alexander,72377000,9.48,9666791,9.48,1.0,Q2 2026,12.48,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GTN,Gray Television Inc.,6.99,1,Bill Miller,36562000,7.93,8124990,7.93,3.0,Q3 2026,12.93,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+UAA,Under Armour Inc.,4.55,1,Prem Watsa,202292000,7.64,45356965,7.64,2.0,Q2 2026,11.64,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EVH,Evolent Health Inc.,3.95,1,Glenn Welling,17564000,6.29,5032806,6.29,1.0,Q1 2026,9.29,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CNDT,Conduent Inc.,0.96,1,Bill Miller,21490000,4.66,13775520,4.66,3.0,Q3 2026,9.66,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+UA,Under Armour CL C,4.37,1,Prem Watsa,95696000,3.61,21999128,3.61,1.0,Q1 2026,6.609999999999999,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GNW,Genworth Financial Inc.,7.67,1,Donald Smith & Co.,179422000,3.14,20002480,3.14,1.0,Q1 2026,6.140000000000001,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+FPH,Five Point Holdings LLC,4.5,1,Third Avenue Management,17426000,2.91,3723568,2.91,1.0,Q3 2026,5.91,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LUMN,Lumen Technologies Inc.,4.12,1,Arnold Van Den Berg,13184000,2.7,2354205,2.7,1.0,Q1 2026,5.7,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ESRT,Empire State Realty Trust Inc.,5.37,1,Mason Hawkins,41451000,2.28,10285516,2.28,3.0,Q3 2026,7.279999999999999,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+FOSL,Fossil Inc.,9.66,1,Bill Miller,10417000,2.26,1585560,2.26,1.0,Q3 2026,5.26,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SHEN,Shenandoah Telecommunications Co.,9.72,1,Mason Hawkins,39531000,2.17,3523244,2.17,1.0,Q3 2026,5.17,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PTLO,Portillo's Inc Cl A,6.24,1,Glenn Welling,5323000,1.91,1507990,1.91,2.0,Q1 2026,5.91,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NMR,Nomura Holdings Inc Spon ADR,9.35,1,Donald Smith & Co.,102069000,1.79,10436460,1.79,1.0,Q1 2026,4.79,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AESI,Atlas Energy Solutions Inc,5.77,1,Alex Roepers,3003000,1.67,250000,1.67,1.0,Q3 2026,4.67,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CLB,Core Laboratories Inc.,8.48,1,John Rogers,136385000,1.42,14060393,1.42,1.0,Q2 2026,4.42,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CCOI,Cogent Communications Hldgs,3.25,1,Turtle Creek Asset Management,31743000,1.3,4074817,1.3,1.0,Q1 2026,4.3,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TRIP,TripAdvisor Inc.,7.99,1,Mason Hawkins,18903000,1.04,2258466,1.04,3.0,Q2 2026,6.04,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+YMM,Full Truck Alliance  Spn ADR,9.24,1,Christopher Davis,234472000,1.01,28352133,1.01,2.0,Q3 2026,5.01,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+OSG,Octave Specialty Group Inc.,4.51,1,Third Avenue Management,5555000,0.93,1341879,0.93,2.0,Q2 2026,4.93,Low Price,stocks_under_$10,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3

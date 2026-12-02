@@ -1,30 +1,28 @@
 ticker,company_name,current_price,manager_count,managers,total_value,avg_portfolio_pct,max_portfolio_pct,total_shares,conviction_price_score,recent_buys,opportunity_type,_analysis_type,_generated,_periods,_window_quarters
-IEP,Icahn Enterprises,5.19,1,Carl Icahn,4458616000,53.95,53.95,618393343,128.71,1.0,Deep Conviction Bargain,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-RIG,Transocean Ltd.,6.94,1,Mohnish Pabrai,99749000,30.53,30.53,20398659,80.12,1.0,Deep Conviction Bargain,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ORLA-OLD,Orla Mining Ltd,9.45,1,Prem Watsa,568456000,21.55,21.55,58399504,59.650000000000006,2.0,Deep Conviction Bargain,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VFC,V.F. Corp.,18.3,1,Glenn Welling,75425000,23.36,23.36,4521894,54.42,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CNH,CNH Industrial NV,11.76,1,Tweedy Browne,225901000,17.11,17.11,20115883,48.46,3.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UAA,Under Armour Inc.,4.99,1,Prem Watsa,289831000,10.98,10.98,45356965,42.97,2.0,Deep Conviction Bargain,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-XRAY,DENTSPLY SIRONA Inc.,9.53,1,Alex Roepers,23374000,12.18,12.18,2203000,40.83,5.0,Deep Conviction Bargain,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EVH,Evolent Health Inc.,4.3,1,Glenn Welling,30156000,9.34,9.34,5563912,40.379999999999995,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BAYRY,Bayer Ag Sponsored ADR,13.99,1,Kahn Brothers Group,89308000,14.12,14.12,6518603,40.25,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AIIR,Air Holdings Ltd,7.48,1,Greg Alexander,64381000,10.61,10.61,9666791,39.739999999999995,1.0,Deep Conviction Bargain,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-RKT,Rocket Companies Inc.,12.8,2,"ValueAct Capital, Leon Cooperman",987294000,10.49,11.65,62685374,37.5,5.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GTN,Gray Television Inc.,4.49,1,Bill Miller,28756000,6.8,6.8,7243390,35.11,2.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-FLG,Flagstar Financial Inc.,10.51,1,Kahn Brothers Group,60876000,9.62,9.62,4074720,34.73,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UA,Under Armour CL C,4.85,1,Prem Watsa,136615000,5.18,5.18,21999128,31.509999999999998,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-PTLO,Portillo's Inc Cl A,4.87,1,Glenn Welling,16320000,5.05,5.05,3442990,31.229999999999997,2.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WEN,Wendy's Co.,7.21,1,Nelson Peltz,252583000,5.97,5.97,30468434,30.729999999999997,5.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NOMD,Nomad Foods Ltd,12.03,1,Alex Roepers,14605000,7.61,7.61,1333772,29.19,2.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MAT,Mattel Inc.,15.42,1,Mason Hawkins,171036000,8.92,8.92,12322555,28.42,3.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-RYN,Rayonier Inc.,19.38,1,Mason Hawkins,201976000,10.54,10.54,9491347,27.7,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-KHC,Kraft Heinz Co.,24.34,1,Prem Watsa,337633000,12.8,12.8,14306500,27.26,7.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BLMN,Bloomin Brands Inc.,10.57,1,Bill Miller,23635000,5.59,5.59,2585909,26.61,2.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CPNG,Coupang Inc.,14.37,1,Dennis Hong,15982000,6.89,6.89,920068,25.41,10.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ACI,Albertsons Co Inc.,13.08,1,Mason Hawkins,116848000,6.09,6.09,8636262,25.1,2.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GPGI,GPGI Inc.,11.18,1,Leon Cooperman,180444000,5.09,5.09,11384508,25.0,2.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-OGN,Organon & Co.,13.84,1,Kahn Brothers Group,36159000,5.72,5.72,2670523,23.6,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SLM,SLM Corp.,17.8,1,Glenn Greenberg,347107000,7.56,7.56,13381145,23.32,3.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-YNDX,Yandex N.V.,20.0,1,Stephen Mandel,1175934000,7.19,7.19,4258008,20.380000000000003,1.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ET,Energy Transfer LP,20.91,1,Leon Cooperman,254680000,7.18,7.18,13320100,19.45,2.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VTRS,Viatris Inc.,19.04,1,Christopher Davis,1194790000,5.13,5.13,75232254,17.22,5.0,High Conviction Low Price,high_conviction_low_price,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
+IEP,Icahn Enterprises,2.69,1,Carl Icahn,4447740000,47.18,47.18,658924537,117.67,2.0,Deep Conviction Bargain,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RIG,Transocean Ltd.,5.21,1,Mohnish Pabrai,149211000,41.21,41.21,28475305,103.21000000000001,2.0,Deep Conviction Bargain,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EQX,Equinox Gold Corp,9.62,1,Prem Watsa,649089000,24.51,24.51,58399504,65.4,7.0,Deep Conviction Bargain,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VFC,V.F. Corp.,20.68,1,Glenn Welling,79002000,28.31,28.31,5618894,61.94,2.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CNH,CNH Industrial NV,12.28,1,Tweedy Browne,248270000,20.21,20.21,19320632,54.14,5.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BAYRY,Bayer Ag Sponsored ADR,14.43,1,Kahn Brothers Group,86718000,14.41,14.41,6423358,40.39,1.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AIIR,Air Holdings Ltd,6.46,1,Greg Alexander,72377000,9.48,9.48,9666791,38.5,1.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+XRAY,DENTSPLY SIRONA Inc.,9.01,1,Alex Roepers,18021000,10.02,10.02,2034000,37.03,5.0,Deep Conviction Bargain,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+UAA,Under Armour Inc.,4.55,1,Prem Watsa,202292000,7.64,7.64,45356965,36.73,2.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GTN,Gray Television Inc.,6.99,1,Bill Miller,36562000,7.93,7.93,8124990,34.87,3.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EVH,Evolent Health Inc.,3.95,1,Glenn Welling,17564000,6.29,6.29,5032806,34.63,1.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+WEN,Wendy's Co.,9.19,1,Nelson Peltz,194388000,7.49,7.49,30468434,31.79,8.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+FLG,Flagstar Financial Inc.,10.17,1,Kahn Brothers Group,47285000,7.86,7.86,4051827,31.55,2.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PGEN,Precigen Inc.,4.99,1,Samantha McLemore,153653000,5.16,5.16,17950104,31.33,2.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CRGY,Crescent Energy Inc A,11.16,1,Bill Miller,33729000,7.31,7.31,2616649,29.46,6.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MAT,Mattel Inc.,13.74,1,Mason Hawkins,155467000,8.54,8.54,12280158,29.339999999999996,5.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ACI,Albertsons Co Inc.,12.08,1,Mason Hawkins,135153000,7.42,7.42,11641088,28.759999999999998,6.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NOMD,Nomad Foods Ltd,11.54,1,Alex Roepers,11960000,6.65,6.65,1157772,27.76,3.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RKT,Rocket Companies Inc.,15.07,2,"ValueAct Capital, Leon Cooperman",707228000,7.51,7.53,61444674,26.990000000000002,6.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+KHC,Kraft Heinz Co.,24.81,1,Prem Watsa,325044000,12.27,12.27,14306500,25.73,7.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RYN,Rayonier Inc.,21.13,1,Mason Hawkins,173609000,9.54,9.54,9455816,23.95,1.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SLM,SLM Corp.,16.17,1,Glenn Greenberg,300058000,6.94,6.94,13259286,23.71,3.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ET,Energy Transfer LP,19.45,1,Leon Cooperman,263338000,8.14,8.14,13320100,22.830000000000002,2.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+OLN,Olin Corp.,16.95,1,Christopher Bloomstran,58239000,6.55,6.55,3757328,22.15,7.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CPNG,Coupang Inc.,16.29,1,Dennis Hong,11930000,5.1,5.1,860162,19.91,13.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CGAU,Centerra Gold Inc,19.21,1,Donald Smith & Co.,344289000,6.03,6.03,15807571,18.85,3.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VTRS,Viatris Inc.,19.43,1,Christopher Davis,1282987000,5.54,5.54,72403329,17.65,7.0,High Conviction Low Price,high_conviction_low_price,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3

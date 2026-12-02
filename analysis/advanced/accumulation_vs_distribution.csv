@@ -1,101 +1,101 @@
 ticker,company_name,total_value,unique_managers,quarters_active,buy_add_actions,sell_reduce_actions,net_activity,phase,current_shares,current_holders,buy_count,add_count,reduce_count,sell_count,_analysis_type,_generated,_periods,_window_quarters
-GOOGL,Alphabet Inc.,43694453000.0,40,4,20,76,-56,Distributing,122290589.0,36.0,6,14,70,6,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-GOOG,Alphabet Inc. CL C,30435990000.0,33,4,24,66,-42,Distributing,86318221.0,34.0,4,20,63,3,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BAC,Bank of America Corp.,29466845000.0,19,4,4,44,-40,Distributing,517372321.0,15.0,1,3,39,5,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-AXP,American Express,52346733000.0,15,3,5,32,-27,Distributing,154807652.0,16.0,1,4,31,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-AAPL,Apple Inc.,75000431000.0,22,4,13,39,-26,Distributing,258979360.0,22.0,2,11,36,3,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-TSM,Taiwan Semiconductor S.A.,9741296000.0,25,4,20,45,-25,Distributing,20399058.0,24.0,2,18,43,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-C,Citigroup Inc.,2783947000.0,9,4,1,24,-23,Distributing,20277567.0,8.0,0,1,23,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-COF,Capital One Financial,8598881000.0,20,4,14,36,-22,Distributing,43033446.0,16.0,3,11,30,6,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-WFC,Wells Fargo,5159554000.0,12,4,9,29,-20,Distributing,62724137.0,14.0,0,9,28,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-FDX,FedEx Corp.,3783401000.0,10,3,4,23,-19,Distributing,12082528.0,7.0,1,3,19,4,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-XOM,ExxonMobil Holdings Corp.,1003045000.0,13,4,9,27,-18,Distributing,7218172.0,11.0,1,8,25,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CSCO,Cisco Systems,287382000.0,8,4,2,20,-18,Distributing,2476387.0,6.0,2,0,17,3,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MA,Mastercard Inc.,6161594000.0,22,4,17,35,-18,Distributing,11955929.0,21.0,6,11,33,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-UNH,United Health Group Inc.,5467778000.0,25,3,23,40,-17,Distributing,13155341.0,17.0,5,18,30,10,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-ADI,Analog Devices,1447898000.0,12,3,6,23,-17,Distributing,3646692.0,11.0,3,3,22,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-JNJ,Johnson & Johnson,677537000.0,10,3,4,21,-17,Distributing,2641637.0,12.0,2,2,20,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BN,Brookfield Corp.,6355471000.0,11,3,5,22,-17,Distributing,151106127.0,9.0,1,4,20,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-JPM,JPMorgan Chase & Co.,1724297000.0,14,4,12,28,-16,Distributing,5259997.0,15.0,0,12,27,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-LLY,Eli Lilly & Co.,1421495000.0,6,4,1,16,-15,Distributing,1185168.0,7.0,0,1,16,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-GS,Goldman Sachs Group,510727000.0,8,4,2,17,-15,Distributing,546713.0,5.0,0,2,13,4,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CVS,CVS Health Corp.,8187585000.0,11,4,7,22,-15,Distributing,80914027.0,10.0,2,5,20,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BNY,Bank of New York Mellon Corp.,3867147000.0,9,4,4,19,-15,Distributing,26741880.0,10.0,1,3,19,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-AMAT,Applied Materials,2617629000.0,15,4,8,22,-14,Distributing,3645222.0,11.0,4,4,18,4,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-RTX,RTX Corp.,7003425000.0,7,3,2,15,-13,Distributing,36917438.0,7.0,0,2,13,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MRK,Merck & Co.,1754585000.0,9,4,5,18,-13,Distributing,13654288.0,9.0,1,4,17,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-TXN,Texas Instruments,1686911000.0,13,4,11,24,-13,Distributing,5714279.0,14.0,4,7,24,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-LEA,Lear Corp.,872044000.0,4,4,0,12,-12,Distributing,7386768.0,3.0,0,0,11,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MCO,Moody's Corp.,20004022000.0,14,4,9,21,-12,Distributing,44161842.0,17.0,3,6,20,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-FERG,Ferguson Enterprises Inc.,1958911000.0,10,4,20,9,11,Accumulating,8331093.0,11.0,1,19,8,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-USB,U.S. Bancorp,1932845000.0,7,4,4,15,-11,Distributing,32027905.0,6.0,0,4,14,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-TSN,Tyson Foods,1847183000.0,7,4,17,6,11,Accumulating,34525471.0,6.0,1,16,4,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-GE,GE Aerospace,20011738000.0,10,4,5,16,-11,Distributing,53547814.0,10.0,3,2,14,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-GEHC,GE HealthCare Technologies Inc.,3893230000.0,8,4,14,3,11,Accumulating,60795516.0,8.0,2,12,3,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CAT,Caterpillar Inc.,7095909000.0,5,3,0,11,-11,Distributing,6741875.0,6.0,0,0,10,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BABA,Alibaba Group Holdings,1319974000.0,12,4,9,20,-11,Distributing,13749606.0,9.0,3,6,15,5,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-VZ,Verizon Communications,151014000.0,8,3,2,13,-11,Distributing,3566673.0,6.0,0,2,11,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-ABBV,AbbVie Inc.,51057000.0,6,4,3,13,-10,Distributing,198261.0,7.0,0,3,13,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-GSK,GSK plc,2545706000.0,6,4,4,14,-10,Distributing,48565989.0,6.0,0,4,14,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-GM,General Motors,2557641000.0,6,4,4,14,-10,Distributing,33195125.0,7.0,0,4,13,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-GLW,Corning Inc.,728727000.0,6,3,2,12,-10,Distributing,2852944.0,4.0,2,0,10,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-IDXX,IDEXX Laboratories,892744000.0,6,3,2,12,-10,Distributing,1695815.0,6.0,0,2,12,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BMY,Bristol-Myers Squibb,951680000.0,10,4,8,18,-10,Distributing,15334771.0,8.0,2,6,16,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-INTU,Intuit Inc.,447079000.0,17,4,14,24,-10,Distributing,1712946.0,7.0,6,8,14,10,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CI,Cigna Group,4245410000.0,6,4,13,3,10,Accumulating,15407065.0,7.0,1,12,3,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-ORLY,O'Reilly Automotive,234933000.0,6,4,2,12,-10,Distributing,2555347.0,4.0,2,0,10,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MICC,Magnum Ice Cream Co NV,698940000.0,7,4,13,3,10,Accumulating,41525678.0,7.0,6,7,3,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-NVST,Envista Holdings Corp.,395830000.0,6,4,4,14,-10,Distributing,15146207.0,4.0,1,3,13,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-NVDA,NVIDIA Corp.,7432952000.0,20,4,21,31,-10,Distributing,36617572.0,18.0,4,17,28,3,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BRK.B,Berkshire Hathaway CL B,16236219000.0,24,4,27,37,-10,Distributing,32454658.0,26.0,1,26,37,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-EBAY,eBay Inc.,265824000.0,4,3,1,10,-9,Distributing,2378743.0,2.0,1,0,8,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-B,Barrick Mining Corp.,857250000.0,6,3,3,12,-9,Distributing,23339217.0,5.0,1,2,11,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-PSX,Phillips 66,327877000.0,5,4,2,11,-9,Distributing,1885019.0,5.0,1,1,10,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-SYK,Stryker Corp.,1110818000.0,4,3,1,10,-9,Distributing,3528199.0,4.0,1,0,10,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-SUNB,Sunbelt Rentals Holdings Inc,6430740000.0,12,3,16,7,9,Accumulating,85940146.0,11.0,12,4,7,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-AMGN,Amgen,65036000.0,5,4,2,11,-9,Distributing,156796.0,4.0,0,2,10,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-LH,Labcorp Holdings Inc.,129980000.0,4,3,1,10,-9,Distributing,464212.0,3.0,0,1,9,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-JCI,Johnson Controls Intl. plc,8785221000.0,4,3,1,10,-9,Distributing,60127472.0,4.0,0,1,10,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-ILMN,Illumina Inc.,68385000.0,3,3,0,9,-9,Distributing,388924.0,2.0,0,0,8,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-COST,Costco Co.,41158000.0,9,4,4,13,-9,Distributing,44933.0,7.0,1,3,11,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-FLUT,Flutter Entertainment Plc,64252000.0,10,3,5,14,-9,Distributing,628878.0,1.0,0,5,4,10,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-JD,JD.com Inc.,388732000.0,7,3,2,11,-9,Distributing,15256354.0,5.0,1,1,9,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-PYPL,PayPal Holdings Inc.,439537000.0,12,4,7,15,-8,Distributing,10122559.0,8.0,3,4,11,4,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-AMZN,Amazon.com Inc.,21123876000.0,35,4,44,52,-8,Distributing,88313855.0,34.0,8,36,50,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-TEVA,Teva Pharmaceutical Industries Ltd.,226676000.0,4,3,0,8,-8,Distributing,6690556.0,2.0,0,0,6,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CASY,Casey's Gen'l Stores,82757000.0,5,4,2,10,-8,Distributing,108106.0,2.0,0,2,8,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-OSK,Oshkosh Corp.,396774000.0,6,4,4,12,-8,Distributing,3057382.0,5.0,1,3,11,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BKNG,Booking Holdings Inc.,5954724000.0,10,3,9,17,-8,Distributing,33408462.0,6.0,2,7,12,5,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-APA,APA Corp.,8339000.0,3,3,0,8,-8,Distributing,256021.0,3.0,0,0,7,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-APD,Air Products & Chemicals,4333793000.0,7,4,14,6,8,Accumulating,14786750.0,6.0,1,13,6,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-KO,Coca Cola Co.,32860178000.0,8,3,5,13,-8,Distributing,404333447.0,9.0,0,5,11,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MSFT,Microsoft Corp.,14914051000.0,45,4,56,64,-8,Distributing,39612138.0,37.0,4,52,56,8,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-OXY,Occidental Petroleum,16916001000.0,6,3,1,9,-8,Distributing,348280875.0,4.0,0,1,5,4,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-TGT,Target Corp.,94490000.0,7,4,6,14,-8,Distributing,645468.0,4.0,2,4,11,3,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MELI,Mercadolibre Inc.,891567000.0,8,4,14,6,8,Accumulating,524814.0,7.0,3,11,5,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BRK.A,Berkshire Hathaway CL A,3538516000.0,9,3,4,12,-8,Distributing,4728.0,17.0,0,4,12,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-COHR,Coherent Corp.,232155000.0,4,3,1,9,-8,Distributing,588524.0,3.0,1,0,9,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CRBG,Corebridge Financial Inc.,1918068000.0,3,4,8,0,8,Accumulating,61683047.0,3.0,1,7,0,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-EMR,Emerson Electric,20853000.0,4,3,1,9,-8,Distributing,145669.0,3.0,1,0,8,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CDNS,Cadence Design Systems,201384000.0,4,3,0,8,-8,Distributing,536567.0,2.0,0,0,6,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BIL,SPDR Bloomberg 1 3 Month T B,121161000.0,4,3,9,2,7,Accumulating,1322135.0,3.0,2,7,1,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-ORCL,Oracle Corp.,1993517000.0,14,3,12,19,-7,Distributing,13603158.0,14.0,3,9,18,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-NOV,Nov Inc.,1461768000.0,4,4,3,10,-7,Distributing,78400483.0,4.0,0,3,10,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-TFC,Truist Financial Corp.,38529000.0,6,3,2,9,-7,Distributing,773382.0,3.0,0,2,7,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-KSPI,Jsc Kaspi.kz ADR,314373000.0,7,4,12,5,7,Accumulating,3389769.0,7.0,2,10,5,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-KMX,CarMax Inc.,238076000.0,9,3,5,12,-7,Distributing,4495625.0,5.0,0,5,7,5,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-BTI,British American Tobacco plc,142261000.0,3,3,8,1,7,Accumulating,2303459.0,3.0,0,8,1,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-SMFG,Sumitomo Mitsui Spons ADR,33882000.0,2,4,7,0,7,Accumulating,1432907.0,2.0,0,7,0,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-SPOT,Spotify Technology S.A.,862582000.0,10,4,13,6,7,Accumulating,1876478.0,8.0,8,5,3,3,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-NEM,Newmont Corp.,1144023000.0,4,3,1,8,-7,Distributing,12248644.0,3.0,0,1,7,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MT,ArcelorMittal,1334000.0,2,4,0,7,-7,Distributing,22155.0,1.0,0,0,6,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-SPGI,S&P Global Inc.,8013596000.0,15,4,19,12,7,Accumulating,19705374.0,14.0,8,11,10,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-NCLH,Norwegian Cruise Line Hlgs Ltd.,616214000.0,4,3,8,1,7,Accumulating,29190589.0,3.0,1,7,0,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-MSCI,MSCI Inc.,1142913000.0,6,3,3,10,-7,Distributing,2046224.0,6.0,2,1,8,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-NVS,Novartis AG,136813000.0,6,3,5,12,-7,Distributing,872974.0,5.0,1,4,11,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-PHG,Koninklijke Philips Electronics NV,84582000.0,2,4,7,0,7,Accumulating,3116275.0,2.0,0,7,0,0,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-ABM,ABM Industries,270497000.0,6,4,12,5,7,Accumulating,5950202.0,5.0,2,10,4,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-UBS,UBS AG,2451392000.0,4,4,3,10,-7,Distributing,52342726.0,4.0,1,2,9,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-FISV,Fiserv Inc.,4344248000.0,16,3,21,14,7,Accumulating,88567740.0,9.0,4,17,7,7,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-ECL,Ecolab Inc.,1762028000.0,4,3,1,8,-7,Distributing,6328321.0,4.0,0,1,6,2,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
-CPNG,Coupang Inc.,2607085000.0,7,3,12,5,7,Accumulating,150091141.0,8.0,3,9,4,1,accumulation_vs_distribution,2026-11-01,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GOOGL,Alphabet Inc.,40828354000.0,39,4,23,93,-70,Distributing,118659458.0,37.0,8,15,88,5,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GOOG,Alphabet Inc. CL C,38312744000.0,34,4,32,81,-49,Distributing,112439817.0,35.0,3,29,78,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BAC,Bank of America Corp.,29019912000.0,21,4,8,55,-47,Distributing,533160171.0,17.0,3,5,50,5,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+AAPL,Apple Inc.,87609005000.0,22,4,16,50,-34,Distributing,263074305.0,23.0,2,14,48,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+AXP,American Express,47454769000.0,17,4,8,40,-32,Distributing,156049880.0,18.0,3,5,39,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+TSM,Taiwan Semiconductor S.A.,21005467000.0,26,4,27,57,-30,Distributing,46045406.0,25.0,3,24,55,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+JPM,JPMorgan Chase & Co.,3157369000.0,16,4,14,39,-25,Distributing,9543785.0,17.0,1,13,38,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+MA,Mastercard Inc.,8069032000.0,25,4,24,49,-25,Distributing,14631860.0,23.0,7,17,47,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+C,Citigroup Inc.,3037215000.0,12,4,6,31,-25,Distributing,23457025.0,10.0,1,5,29,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+TXN,Texas Instruments,1416197000.0,13,4,10,34,-24,Distributing,5056201.0,12.0,4,6,33,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+UNH,United Health Group Inc.,6452901000.0,27,4,28,52,-24,Distributing,17578982.0,16.0,6,22,41,11,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+CSCO,Cisco Systems,52114000.0,8,4,2,25,-23,Distributing,484197.0,4.0,2,0,20,5,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+WFC,Wells Fargo,4865765000.0,13,4,13,35,-22,Distributing,60784044.0,15.0,1,12,34,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+COF,Capital One Financial,7803352000.0,20,4,19,41,-22,Distributing,40417198.0,16.0,4,15,34,7,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+FDX,FedEx Corp.,3227918000.0,10,4,5,27,-22,Distributing,11322453.0,6.0,2,3,22,5,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+XOM,ExxonMobil Holdings Corp.,1009156000.0,14,4,12,33,-21,Distributing,6200652.0,11.0,3,9,30,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BNY,Bank of New York Mellon Corp.,3141990000.0,10,4,4,25,-21,Distributing,21724337.0,10.0,2,2,25,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+JNJ,Johnson & Johnson,663267000.0,13,4,6,27,-21,Distributing,2505356.0,12.0,3,3,25,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+ADI,Analog Devices,1116209000.0,11,4,7,26,-19,Distributing,2813667.0,9.0,3,4,24,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+MRK,Merck & Co.,817114000.0,9,4,6,24,-18,Distributing,5623138.0,9.0,1,5,23,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+LLY,Eli Lilly & Co.,967967000.0,6,4,1,19,-18,Distributing,836560.0,7.0,0,1,19,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BN,Brookfield Corp.,5329022000.0,12,4,9,27,-18,Distributing,146160597.0,9.0,2,7,24,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+CVS,CVS Health Corp.,6257753000.0,11,4,10,27,-17,Distributing,73027476.0,9.0,3,7,23,4,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+AMAT,Applied Materials,3878297000.0,16,4,9,26,-17,Distributing,7583977.0,12.0,4,5,22,4,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GS,Goldman Sachs Group,487841000.0,9,4,3,20,-17,Distributing,541829.0,6.0,1,2,16,4,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+V,Visa Inc.,24417162000.0,31,4,39,56,-17,Distributing,67951918.0,29.0,5,34,53,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+RTX,RTX Corp.,8080597000.0,8,4,3,20,-17,Distributing,43525976.0,8.0,0,3,18,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+USB,U.S. Bancorp,1812247000.0,8,4,4,20,-16,Distributing,31375451.0,7.0,1,3,19,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GE,GE Aerospace,16591705000.0,11,4,5,21,-16,Distributing,53129156.0,10.0,3,2,19,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+MCO,Moody's Corp.,19662360000.0,13,4,9,25,-16,Distributing,43296762.0,16.0,3,6,24,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BRK.B,Berkshire Hathaway CL B,14543452000.0,26,4,34,50,-16,Distributing,29206710.0,27.0,2,32,50,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+ABBV,AbbVie Inc.,171936000.0,8,4,4,19,-15,Distributing,657269.0,8.0,1,3,19,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GSK,GSK plc,2095156000.0,6,4,4,19,-15,Distributing,43495034.0,5.0,0,4,18,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GM,General Motors,2258858000.0,8,4,6,21,-15,Distributing,29335850.0,8.0,1,5,19,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GEHC,GE HealthCare Technologies Inc.,4628820000.0,8,4,18,4,14,Accumulating,70809532.0,8.0,2,16,4,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GLW,Corning Inc.,18277000.0,6,4,2,16,-14,Distributing,118862.0,2.0,2,0,12,4,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+TSN,Tyson Foods,1763833000.0,8,4,20,6,14,Accumulating,34906650.0,7.0,3,17,4,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BRK.A,Berkshire Hathaway CL A,3461622000.0,9,4,4,17,-13,Distributing,4634.0,17.0,0,4,17,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+SYK,Stryker Corp.,834450000.0,4,4,1,14,-13,Distributing,3030068.0,3.0,1,0,13,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+VZ,Verizon Communications,159864000.0,8,4,2,15,-13,Distributing,3485172.0,6.0,0,2,13,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+MSFT,Microsoft Corp.,26538166000.0,45,4,66,79,-13,Distributing,51741403.0,37.0,5,61,70,9,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+CI,Cigna Group,6961365000.0,8,4,19,6,13,Accumulating,25609237.0,9.0,2,17,6,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+KO,Coca Cola Co.,34549999000.0,8,4,4,17,-13,Distributing,401370801.0,8.0,0,4,15,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+NVS,Novartis AG,118929000.0,6,4,4,17,-13,Distributing,834180.0,4.0,1,3,15,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+NVST,Envista Holdings Corp.,342777000.0,6,4,4,17,-13,Distributing,14604858.0,4.0,1,3,16,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+CAT,Caterpillar Inc.,5467686000.0,6,4,1,13,-12,Distributing,6743652.0,7.0,1,0,12,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+LEA,Lear Corp.,873247000.0,5,4,1,13,-12,Distributing,7398513.0,4.0,1,0,12,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+AMZN,Amazon.com Inc.,31112490000.0,38,4,57,69,-12,Distributing,124874515.0,37.0,11,46,66,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+ZBH,Zimmer Biomet Holdings,3216506000.0,8,4,9,21,-12,Distributing,36209666.0,5.0,0,9,19,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+JD,JD.com Inc.,340933000.0,7,4,2,14,-12,Distributing,12816996.0,4.0,1,1,11,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+TFC,Truist Financial Corp.,118193000.0,8,4,3,15,-12,Distributing,2552772.0,4.0,1,2,13,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+ORLY,O'Reilly Automotive,205540000.0,6,4,3,14,-11,Distributing,2406505.0,4.0,3,0,13,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+KSPI,Jsc Kaspi.kz ADR,341368000.0,8,4,16,5,11,Accumulating,3629391.0,7.0,3,13,5,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+EBAY,eBay Inc.,245261000.0,3,4,0,11,-11,Distributing,2312696.0,2.0,0,0,10,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+LH,Labcorp Holdings Inc.,130644000.0,5,4,1,12,-11,Distributing,424018.0,4.0,1,0,11,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BMY,Bristol-Myers Squibb,954766000.0,12,4,11,22,-11,Distributing,15300740.0,10.0,4,7,20,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+PEP,PepsiCo Inc.,534010000.0,10,4,13,23,-10,Distributing,4214094.0,12.0,0,13,23,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+CVX,Chevron Corp.,17316643000.0,14,4,11,21,-10,Distributing,84798210.0,12.0,3,8,19,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+KMX,CarMax Inc.,199043000.0,10,4,6,16,-10,Distributing,3611747.0,4.0,0,6,9,7,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BLDR,Builders FirstSource Inc.,230511000.0,7,4,16,6,10,Accumulating,4043328.0,4.0,4,12,3,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+UBS,UBS AG,2253814000.0,4,4,3,13,-10,Distributing,49321047.0,3.0,1,2,11,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BFH,Bread Financial Holdings Inc.,141018000.0,5,4,3,13,-10,Distributing,1442640.0,3.0,1,2,12,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+JCI,Johnson Controls Intl. plc,7926280000.0,6,4,3,13,-10,Distributing,53321757.0,3.0,2,1,12,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+TGT,Target Corp.,100313000.0,7,4,6,16,-10,Distributing,640197.0,4.0,2,4,13,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+CDNS,Cadence Design Systems,154039000.0,4,4,0,10,-10,Distributing,466524.0,2.0,0,0,8,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+ILMN,Illumina Inc.,10346000.0,4,4,1,11,-10,Distributing,37803.0,1.0,1,0,9,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+SPCX,Space Exploration Technologies Corp.,794082000.0,8,2,11,1,10,Accumulating,5457868.0,6.0,8,3,0,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+DVN,Devon Energy Corp.,1724741000.0,6,4,14,4,10,Accumulating,37461786.0,5.0,3,11,4,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+WBD-OLD,Warner Bros. Discovery Inc.,11168000.0,7,4,5,15,-10,Distributing,360901.0,3.0,4,1,10,5,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+AMGN,Amgen,66985000.0,6,4,3,13,-10,Distributing,158918.0,5.0,1,2,12,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+GEV,Ge Vernova Inc,979265000.0,10,4,6,16,-10,Distributing,1030274.0,8.0,5,1,13,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+SAP,SAP SE,541555000.0,7,4,16,6,10,Accumulating,2597635.0,7.0,3,13,6,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+LBRDA-OLD,,0.0,3,4,0,10,-10,Distributing,0.0,0.0,0,0,7,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+PYPL,PayPal Holdings Inc.,435399000.0,12,4,8,18,-10,Distributing,8288573.0,7.0,3,5,13,5,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+OXY,Occidental Petroleum,19016919000.0,6,4,1,10,-9,Distributing,343762094.0,4.0,0,1,6,4,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+COST,Costco Co.,45420000.0,9,4,5,14,-9,Distributing,49894.0,8.0,1,4,13,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+LFUS,Littelfuse Inc.,337357000.0,7,4,7,16,-9,Distributing,796140.0,6.0,2,5,15,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+EMR,Emerson Electric,23608000.0,5,4,2,11,-9,Distributing,152211.0,4.0,2,0,10,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+PG,Procter & Gamble,822734000.0,11,4,15,24,-9,Distributing,5663097.0,10.0,1,14,23,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+LBRDK-OLD,,0.0,4,4,3,12,-9,Distributing,0.0,0.0,1,2,8,4,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+PM,Philip Morris Intl.,2599145000.0,11,4,7,16,-9,Distributing,13620928.0,8.0,1,6,14,2,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+VTI,Vanguard Total Stock Mkt ETF,4122000.0,6,4,14,5,9,Accumulating,11017.0,5.0,1,13,4,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+SNA,Snap-On Inc.,10262000.0,3,4,0,9,-9,Distributing,28242.0,2.0,0,0,8,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BABA,Alibaba Group Holdings,1972920000.0,14,4,14,23,-9,Distributing,18345915.0,10.0,5,9,17,6,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+CPNG,Coupang Inc.,2166237000.0,6,4,15,6,9,Accumulating,156181601.0,7.0,3,12,5,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+APA,APA Corp.,9599000.0,3,4,0,9,-9,Distributing,231080.0,3.0,0,0,8,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+FERG,Ferguson Enterprises Inc.,1644260000.0,9,4,19,10,9,Accumulating,7385956.0,10.0,1,18,10,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+PSX,Phillips 66,65028000.0,7,4,4,13,-9,Distributing,254701.0,5.0,3,1,12,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+ABT,Abbott Labs,338516000.0,9,4,7,16,-9,Distributing,3425226.0,7.0,3,4,13,3,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BIIB,Biogen Inc.,60848000.0,4,4,2,11,-9,Distributing,269382.0,2.0,1,1,10,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BIL,SPDR Bloomberg 1 3 Month T B,145636000.0,4,4,11,2,9,Accumulating,1589219.0,3.0,2,9,1,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BKD,Brookdale Senior Living Inc.,40848000.0,3,4,9,0,9,Accumulating,3771701.0,3.0,1,8,0,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+BF.B,Brown-Forman Corp.,67208000.0,4,4,2,11,-9,Distributing,2565179.0,4.0,1,1,10,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+TAP,Molson Coors Beverage Co.,781570000.0,4,4,12,3,9,Accumulating,21431130.0,3.0,1,11,2,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+TEVA,Teva Pharmaceutical Industries Ltd.,217444000.0,3,4,0,9,-9,Distributing,5491028.0,2.0,0,0,8,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+MEDP,Medpace Holdings Inc.,325875000.0,6,4,6,15,-9,Distributing,522085.0,5.0,0,6,14,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+WMT,Walmart Inc.,893143000.0,6,4,5,13,-8,Distributing,8594520.0,6.0,1,4,13,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+KAR,KAR Auction Services,11602000.0,2,4,0,8,-8,Distributing,339932.0,1.0,0,0,7,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+KEYS,Keysight Technologies Inc.,308681000.0,5,4,4,12,-8,Distributing,847934.0,5.0,2,2,12,0,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4
+DAL,Delta Air Lines Inc.,9277413000.0,8,4,8,16,-8,Distributing,111159985.0,6.0,2,6,15,1,accumulation_vs_distribution,2026-12-02,"Q3 2026, Q2 2026, Q1 2026, Q4 2025",4

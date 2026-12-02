@@ -2,6 +2,83 @@
   "manager_id": "RVC",
   "activities": [
     {
+      "symbol": "CVNA",
+      "manager_id": "RVC",
+      "action": "Add 14.97%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 264012,
+      "portfolio_percentage": 4.09,
+      "company_name": "Carvana Co."
+    },
+    {
+      "symbol": "YUMC",
+      "manager_id": "RVC",
+      "action": "Add 8.34%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 33184,
+      "portfolio_percentage": 0.34,
+      "company_name": "Yum China Holdings Inc."
+    },
+    {
+      "symbol": "CACC",
+      "manager_id": "RVC",
+      "action": "Add 2.55%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2765,
+      "portfolio_percentage": 0.36,
+      "company_name": "Credit Acceptance Corp."
+    },
+    {
+      "symbol": "ATAT",
+      "manager_id": "RVC",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 639285,
+      "portfolio_percentage": 5.16,
+      "company_name": "Atour Lifestyle Holdings ADR"
+    },
+    {
+      "symbol": "META",
+      "manager_id": "RVC",
+      "action": "Reduce 6.39%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 8887,
+      "portfolio_percentage": 1.6,
+      "company_name": "Meta Platforms Inc."
+    },
+    {
+      "symbol": "HTHT",
+      "manager_id": "RVC",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 513413,
+      "portfolio_percentage": 5.59,
+      "company_name": "H World Group Ltd ADR"
+    },
+    {
+      "symbol": "DE",
+      "manager_id": "RVC",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 5001,
+      "portfolio_percentage": 0.83,
+      "company_name": "Deere & Co."
+    },
+    {
       "symbol": "MSFT",
       "manager_id": "RVC",
       "action": "Add 31.25%",
@@ -1707,6 +1784,6 @@
       "company_name": "Shake Shack Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.812190",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.413767",
+  "scraped_date": "2026-12-02"
 }

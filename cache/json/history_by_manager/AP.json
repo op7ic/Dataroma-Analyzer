@@ -2,6 +2,83 @@
   "manager_id": "AP",
   "activities": [
     {
+      "symbol": "MSFT",
+      "manager_id": "AP",
+      "action": "Add 13.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 306540,
+      "portfolio_percentage": 3.73,
+      "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "TDG",
+      "manager_id": "AP",
+      "action": "Reduce 3.71%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 32499,
+      "portfolio_percentage": 0.84,
+      "company_name": "TransDigm Group Inc."
+    },
+    {
+      "symbol": "GOOGL",
+      "manager_id": "AP",
+      "action": "Reduce 5.48%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2300,
+      "portfolio_percentage": 0.02,
+      "company_name": "Alphabet Inc."
+    },
+    {
+      "symbol": "MA",
+      "manager_id": "AP",
+      "action": "Reduce 7.91%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 60481,
+      "portfolio_percentage": 0.79,
+      "company_name": "Mastercard Inc."
+    },
+    {
+      "symbol": "V",
+      "manager_id": "AP",
+      "action": "Reduce 7.98%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 66758,
+      "portfolio_percentage": 0.57,
+      "company_name": "Visa Inc."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "AP",
+      "action": "Reduce 15.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 905000,
+      "portfolio_percentage": 5.35,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "MCO",
+      "manager_id": "AP",
+      "action": "Reduce 56.06%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 169655,
+      "portfolio_percentage": 1.82,
+      "company_name": "Moody's Corp."
+    },
+    {
       "symbol": "V",
       "manager_id": "AP",
       "action": "Add 67.74%",
@@ -2037,6 +2114,6 @@
       "company_name": "TransDigm Group Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.540768",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.525046",
+  "scraped_date": "2026-12-02"
 }

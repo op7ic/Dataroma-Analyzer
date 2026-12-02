@@ -2,6 +2,50 @@
   "manager_id": "TF",
   "activities": [
     {
+      "symbol": "RTO",
+      "manager_id": "TF",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 596811,
+      "portfolio_percentage": 0.45,
+      "company_name": "Rentokil Initial plc"
+    },
+    {
+      "symbol": "FERG",
+      "manager_id": "TF",
+      "action": "Reduce 21.30%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 231342,
+      "portfolio_percentage": 1.98,
+      "company_name": "Ferguson Enterprises Inc."
+    },
+    {
+      "symbol": "IVZ",
+      "manager_id": "TF",
+      "action": "Reduce 82.77%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1345472,
+      "portfolio_percentage": 1.59,
+      "company_name": "Invesco Ltd"
+    },
+    {
+      "symbol": "JHG-OLD",
+      "manager_id": "TF",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 25654382,
+      "portfolio_percentage": 31.53,
+      "company_name": "Janus Henderson Group"
+    },
+    {
       "symbol": "GEHC",
       "manager_id": "TF",
       "action": "Add 76194.36%",
@@ -3126,6 +3170,6 @@
       "company_name": "Allegion Plc"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.907077",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.346538",
+  "scraped_date": "2026-12-02"
 }

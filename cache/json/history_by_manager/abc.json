@@ -2,6 +2,17 @@
   "manager_id": "abc",
   "activities": [
     {
+      "symbol": "GFL",
+      "manager_id": "abc",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 2375000,
+      "portfolio_percentage": 2.07,
+      "company_name": "Gfl Environmental Inc Sub Vt"
+    },
+    {
       "symbol": "GOOGL",
       "manager_id": "abc",
       "action": "Reduce 26.55%",
@@ -4204,6 +4215,6 @@
       "company_name": "Silgan Holdings Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.875998",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.551763",
+  "scraped_date": "2026-12-02"
 }

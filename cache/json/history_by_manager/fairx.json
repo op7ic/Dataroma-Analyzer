@@ -4,6 +4,61 @@
     {
       "symbol": "BRK.A",
       "manager_id": "fairx",
+      "action": "Add 90.91%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 10,
+      "portfolio_percentage": 0.48,
+      "company_name": "Berkshire Hathaway CL A"
+    },
+    {
+      "symbol": "BRK.B",
+      "manager_id": "fairx",
+      "action": "Add 14.25%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 12520,
+      "portfolio_percentage": 0.4,
+      "company_name": "Berkshire Hathaway CL B"
+    },
+    {
+      "symbol": "EPD",
+      "manager_id": "fairx",
+      "action": "Add 0.05%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2800,
+      "portfolio_percentage": 0.01,
+      "company_name": "Enterprise Products Partners LP"
+    },
+    {
+      "symbol": "OZK",
+      "manager_id": "fairx",
+      "action": "Add 0.02%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 200,
+      "portfolio_percentage": 0.0,
+      "company_name": "Bank OZK"
+    },
+    {
+      "symbol": "CF",
+      "manager_id": "fairx",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 19900,
+      "portfolio_percentage": 0.15,
+      "company_name": "CF Industries Holdings Inc."
+    },
+    {
+      "symbol": "BRK.A",
+      "manager_id": "fairx",
       "action": "Add 450.00%",
       "date": "Q2 2026",
       "percentage_change": 0.0,
@@ -8032,7 +8087,7 @@
       "company_name": "Mohawk Industries"
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "fairx",
       "action": "Sell 100.00%",
       "date": "Q4 2008",
@@ -8274,7 +8329,7 @@
       "company_name": "Berkshire Hathaway CL A"
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "fairx",
       "action": "Reduce 83.44%",
       "date": "Q3 2008",
@@ -8516,7 +8571,7 @@
       "company_name": "HomeFed Corp."
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "fairx",
       "action": "Reduce 13.32%",
       "date": "Q2 2008",
@@ -8593,7 +8648,7 @@
       "company_name": "EchoStar Corp."
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "fairx",
       "action": "Add 41.28%",
       "date": "Q1 2008",
@@ -8835,7 +8890,7 @@
       "company_name": "Mohawk Industries"
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "fairx",
       "action": "Add 29.16%",
       "date": "Q4 2007",
@@ -9033,7 +9088,7 @@
       "company_name": "Ensign Energy Services Inc."
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "fairx",
       "action": "Add 24.91%",
       "date": "Q3 2007",
@@ -9187,7 +9242,7 @@
       "company_name": "Spectra Energy Corp."
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "fairx",
       "action": "Add 31.30%",
       "date": "Q2 2007",
@@ -9440,6 +9495,6 @@
       "company_name": "Duke Energy"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.714663",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.370635",
+  "scraped_date": "2026-12-02"
 }

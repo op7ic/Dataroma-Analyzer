@@ -2,6 +2,325 @@
   "manager_id": "TGM",
   "activities": [
     {
+      "symbol": "DHR",
+      "manager_id": "TGM",
+      "action": "Add 178.25%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 812800,
+      "portfolio_percentage": 0.89,
+      "company_name": "Danaher Corp."
+    },
+    {
+      "symbol": "MELI",
+      "manager_id": "TGM",
+      "action": "Add 59.75%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 91500,
+      "portfolio_percentage": 0.79,
+      "company_name": "Mercadolibre Inc."
+    },
+    {
+      "symbol": "CBRS",
+      "manager_id": "TGM",
+      "action": "Add 48.26%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1447347,
+      "portfolio_percentage": 1.28,
+      "company_name": "Cerebras Systems Inc   A"
+    },
+    {
+      "symbol": "INTC",
+      "manager_id": "TGM",
+      "action": "Add 30.37%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1291678,
+      "portfolio_percentage": 0.77,
+      "company_name": "Intel Corp."
+    },
+    {
+      "symbol": "NVDA",
+      "manager_id": "TGM",
+      "action": "Add 7.15%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 801227,
+      "portfolio_percentage": 0.91,
+      "company_name": "NVIDIA Corp."
+    },
+    {
+      "symbol": "RACE",
+      "manager_id": "TGM",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 602700,
+      "portfolio_percentage": 1.17,
+      "company_name": "Ferrari NV"
+    },
+    {
+      "symbol": "BSP",
+      "manager_id": "TGM",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 600000,
+      "portfolio_percentage": 0.1,
+      "company_name": "Bending Spoons Spa"
+    },
+    {
+      "symbol": "XNDU",
+      "manager_id": "TGM",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 990000,
+      "portfolio_percentage": 0.02,
+      "company_name": "Xanadu Quantum Technolo Cl B"
+    },
+    {
+      "symbol": "CPNG",
+      "manager_id": "TGM",
+      "action": "Reduce 3.64%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1326313,
+      "portfolio_percentage": 0.09,
+      "company_name": "Coupang Inc."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "TGM",
+      "action": "Reduce 4.18%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 404498,
+      "portfolio_percentage": 0.5,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "RDDT",
+      "manager_id": "TGM",
+      "action": "Reduce 10.21%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 258271,
+      "portfolio_percentage": 0.18,
+      "company_name": "Reddit Inc Cl A"
+    },
+    {
+      "symbol": "XYZ",
+      "manager_id": "TGM",
+      "action": "Reduce 20.07%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 918473,
+      "portfolio_percentage": 0.33,
+      "company_name": "Block Inc."
+    },
+    {
+      "symbol": "META",
+      "manager_id": "TGM",
+      "action": "Reduce 20.36%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 574843,
+      "portfolio_percentage": 2.07,
+      "company_name": "Meta Platforms Inc."
+    },
+    {
+      "symbol": "TTWO",
+      "manager_id": "TGM",
+      "action": "Reduce 24.76%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 447935,
+      "portfolio_percentage": 0.46,
+      "company_name": "Take-Two Interactive Software"
+    },
+    {
+      "symbol": "AMAT",
+      "manager_id": "TGM",
+      "action": "Reduce 26.40%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 430846,
+      "portfolio_percentage": 1.09,
+      "company_name": "Applied Materials"
+    },
+    {
+      "symbol": "GEV",
+      "manager_id": "TGM",
+      "action": "Reduce 27.36%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 218217,
+      "portfolio_percentage": 1.03,
+      "company_name": "Ge Vernova Inc"
+    },
+    {
+      "symbol": "BULL",
+      "manager_id": "TGM",
+      "action": "Reduce 29.87%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2008743,
+      "portfolio_percentage": 0.07,
+      "company_name": "Webull Corp"
+    },
+    {
+      "symbol": "LRCX",
+      "manager_id": "TGM",
+      "action": "Reduce 30.67%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 970156,
+      "portfolio_percentage": 1.58,
+      "company_name": "Lam Research"
+    },
+    {
+      "symbol": "TSM",
+      "manager_id": "TGM",
+      "action": "Reduce 35.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1747084,
+      "portfolio_percentage": 3.95,
+      "company_name": "Taiwan Semiconductor S.A."
+    },
+    {
+      "symbol": "FWONK",
+      "manager_id": "TGM",
+      "action": "Reduce 40.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 914279,
+      "portfolio_percentage": 0.42,
+      "company_name": "Liberty Media Corp Formula One Series C"
+    },
+    {
+      "symbol": "GOOGL",
+      "manager_id": "TGM",
+      "action": "Reduce 42.31%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2456469,
+      "portfolio_percentage": 4.19,
+      "company_name": "Alphabet Inc."
+    },
+    {
+      "symbol": "SE",
+      "manager_id": "TGM",
+      "action": "Reduce 43.41%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 5451536,
+      "portfolio_percentage": 2.63,
+      "company_name": "Sea Ltd"
+    },
+    {
+      "symbol": "APO",
+      "manager_id": "TGM",
+      "action": "Reduce 46.41%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1263825,
+      "portfolio_percentage": 0.73,
+      "company_name": "Apollo Global Management"
+    },
+    {
+      "symbol": "STX",
+      "manager_id": "TGM",
+      "action": "Reduce 62.12%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 177100,
+      "portfolio_percentage": 0.8,
+      "company_name": "Seagate Technology"
+    },
+    {
+      "symbol": "SPOT",
+      "manager_id": "TGM",
+      "action": "Reduce 99.78%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1168866,
+      "portfolio_percentage": 4.56,
+      "company_name": "Spotify Technology S.A."
+    },
+    {
+      "symbol": "CHYM",
+      "manager_id": "TGM",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 5284045,
+      "portfolio_percentage": 0.45,
+      "company_name": "Chime Financial Inc Cl A"
+    },
+    {
+      "symbol": "APLD",
+      "manager_id": "TGM",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 885000,
+      "portfolio_percentage": 0.14,
+      "company_name": "Applied Digital Corp"
+    },
+    {
+      "symbol": "CIFR",
+      "manager_id": "TGM",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 927000,
+      "portfolio_percentage": 0.09,
+      "company_name": "Cipher Mining Inc"
+    },
+    {
+      "symbol": "CORZ",
+      "manager_id": "TGM",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 817000,
+      "portfolio_percentage": 0.09,
+      "company_name": "Core Scientific Inc"
+    },
+    {
       "symbol": "INTC",
       "manager_id": "TGM",
       "action": "Add 159.52%",
@@ -5436,7 +5755,7 @@
       "company_name": "Starry Group Holdings Inc A"
     },
     {
-      "symbol": "DV",
+      "symbol": "DV-OLD",
       "manager_id": "TGM",
       "action": "Sell 100.00%",
       "date": "Q4 2022",
@@ -5909,7 +6228,7 @@
       "company_name": "SentinelOne Inc."
     },
     {
-      "symbol": "DV",
+      "symbol": "DV-OLD",
       "manager_id": "TGM",
       "action": "Reduce 65.74%",
       "date": "Q3 2022",
@@ -6569,7 +6888,7 @@
       "company_name": "8x8 Inc."
     },
     {
-      "symbol": "DV",
+      "symbol": "DV-OLD",
       "manager_id": "TGM",
       "action": "Reduce 56.47%",
       "date": "Q2 2022",
@@ -7350,7 +7669,7 @@
       "company_name": "Warby Parker Inc."
     },
     {
-      "symbol": "DV",
+      "symbol": "DV-OLD",
       "manager_id": "TGM",
       "action": "Reduce 25.28%",
       "date": "Q1 2022",
@@ -9253,7 +9572,7 @@
       "company_name": "Amazon.com Inc."
     },
     {
-      "symbol": "DV",
+      "symbol": "DV-OLD",
       "manager_id": "TGM",
       "action": "Reduce 37.93%",
       "date": "Q4 2021",
@@ -10452,7 +10771,7 @@
       "company_name": "Coinbase Global Inc."
     },
     {
-      "symbol": "DV",
+      "symbol": "DV-OLD",
       "manager_id": "TGM",
       "action": "Buy",
       "date": "Q2 2021",
@@ -10681,327 +11000,8 @@
       "shares": 150000,
       "portfolio_percentage": 0.01,
       "company_name": "Alkami Technology Inc."
-    },
-    {
-      "symbol": "SPLK-OLD",
-      "manager_id": "TGM",
-      "action": "Buy",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Buy",
-      "shares": 45228,
-      "portfolio_percentage": 0.01,
-      "company_name": "Splunk Inc."
-    },
-    {
-      "symbol": "JD",
-      "manager_id": "TGM",
-      "action": "Reduce 0.11%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 55613,
-      "portfolio_percentage": 0.01,
-      "company_name": "JD.com Inc."
-    },
-    {
-      "symbol": "UBER",
-      "manager_id": "TGM",
-      "action": "Reduce 0.35%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 73857,
-      "portfolio_percentage": 0.01,
-      "company_name": "Uber Technologies Inc."
-    },
-    {
-      "symbol": "SPOT",
-      "manager_id": "TGM",
-      "action": "Reduce 0.79%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 24991,
-      "portfolio_percentage": 0.01,
-      "company_name": "Spotify Technology S.A."
-    },
-    {
-      "symbol": "INTU",
-      "manager_id": "TGM",
-      "action": "Reduce 1.50%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 3317,
-      "portfolio_percentage": 0.0,
-      "company_name": "Intuit Inc."
-    },
-    {
-      "symbol": "MSFT",
-      "manager_id": "TGM",
-      "action": "Reduce 4.31%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 591000,
-      "portfolio_percentage": 0.3,
-      "company_name": "Microsoft Corp."
-    },
-    {
-      "symbol": "BABA",
-      "manager_id": "TGM",
-      "action": "Reduce 5.77%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 258384,
-      "portfolio_percentage": 0.11,
-      "company_name": "Alibaba Group Holdings"
-    },
-    {
-      "symbol": "AMZN",
-      "manager_id": "TGM",
-      "action": "Reduce 7.38%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 904500,
-      "portfolio_percentage": 0.29,
-      "company_name": "Amazon.com Inc."
-    },
-    {
-      "symbol": "META",
-      "manager_id": "TGM",
-      "action": "Reduce 9.12%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 507000,
-      "portfolio_percentage": 0.33,
-      "company_name": "Meta Platforms Inc."
-    },
-    {
-      "symbol": "APO",
-      "manager_id": "TGM",
-      "action": "Reduce 11.06%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 3861024,
-      "portfolio_percentage": 0.45,
-      "company_name": "Apollo Global Management"
-    },
-    {
-      "symbol": "GDS",
-      "manager_id": "TGM",
-      "action": "Reduce 30.00%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 1102633,
-      "portfolio_percentage": 0.16,
-      "company_name": "GDS Holdings Ltd"
-    },
-    {
-      "symbol": "RBLX",
-      "manager_id": "TGM",
-      "action": "Reduce 32.25%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 13036566,
-      "portfolio_percentage": 2.18,
-      "company_name": "Roblox Corp."
-    },
-    {
-      "symbol": "EDU",
-      "manager_id": "TGM",
-      "action": "Reduce 50.00%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 921750,
-      "portfolio_percentage": 0.14,
-      "company_name": "New Oriental Education & Technology"
-    },
-    {
-      "symbol": "RDFN",
-      "manager_id": "TGM",
-      "action": "Reduce 57.64%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 23106,
-      "portfolio_percentage": 0.0,
-      "company_name": "Redfin Corp."
-    },
-    {
-      "symbol": "DESP-OLD",
-      "manager_id": "TGM",
-      "action": "Reduce 58.55%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 4522015,
-      "portfolio_percentage": 0.11,
-      "company_name": "Despegar.com Corp."
-    },
-    {
-      "symbol": "TAL",
-      "manager_id": "TGM",
-      "action": "Reduce 60.39%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 3480224,
-      "portfolio_percentage": 0.17,
-      "company_name": "TAL Education Group"
-    },
-    {
-      "symbol": "CRM",
-      "manager_id": "TGM",
-      "action": "Reduce 83.06%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 1901000,
-      "portfolio_percentage": 0.88,
-      "company_name": "Salesforce.com"
-    },
-    {
-      "symbol": "DNK",
-      "manager_id": "TGM",
-      "action": "Sell 100.00%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 36436075,
-      "portfolio_percentage": 0.2,
-      "company_name": "Phoenix Tree Holdings"
-    },
-    {
-      "symbol": "ASO",
-      "manager_id": "TGM",
-      "action": "Sell 100.00%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 1750000,
-      "portfolio_percentage": 0.11,
-      "company_name": "Academy Sports and Outdoors Inc."
-    },
-    {
-      "symbol": "TBA",
-      "manager_id": "TGM",
-      "action": "Sell 100.00%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 4000000,
-      "portfolio_percentage": 0.1,
-      "company_name": "Thoma Bravo Advantage"
-    },
-    {
-      "symbol": "LINX",
-      "manager_id": "TGM",
-      "action": "Sell 100.00%",
-      "date": "Q2 2021",
-      "percentage_change": 0.0,
-      "action_type": "Sell",
-      "shares": 3350000,
-      "portfolio_percentage": 0.05,
-      "company_name": "Linx SA"
-    },
-    {
-      "symbol": "ADBE",
-      "manager_id": "TGM",
-      "action": "Add 340.30%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 570000,
-      "portfolio_percentage": 0.63,
-      "company_name": "Adobe Inc."
-    },
-    {
-      "symbol": "DASH",
-      "manager_id": "TGM",
-      "action": "Add 263.82%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 4210568,
-      "portfolio_percentage": 1.27,
-      "company_name": "DoorDash Inc."
-    },
-    {
-      "symbol": "DOCU",
-      "manager_id": "TGM",
-      "action": "Add 190.52%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 3378000,
-      "portfolio_percentage": 1.57,
-      "company_name": "DocuSign Inc."
-    },
-    {
-      "symbol": "SHOP",
-      "manager_id": "TGM",
-      "action": "Add 167.03%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 3237340,
-      "portfolio_percentage": 0.83,
-      "company_name": "Shopify Inc."
-    },
-    {
-      "symbol": "COUP-OLD",
-      "manager_id": "TGM",
-      "action": "Add 115.64%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 769000,
-      "portfolio_percentage": 0.45,
-      "company_name": "Coupa Software Inc."
-    },
-    {
-      "symbol": "ONEM-OLD",
-      "manager_id": "TGM",
-      "action": "Add 93.89%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 3690000,
-      "portfolio_percentage": 0.33,
-      "company_name": "1Life Healthcare Inc."
-    },
-    {
-      "symbol": "XYZ",
-      "manager_id": "TGM",
-      "action": "Add 88.49%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 361500,
-      "portfolio_percentage": 0.19,
-      "company_name": "Block Inc."
-    },
-    {
-      "symbol": "ZM",
-      "manager_id": "TGM",
-      "action": "Add 69.57%",
-      "date": "Q1 2021",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 1005231,
-      "portfolio_percentage": 0.74,
-      "company_name": "Zoom Video Communications Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.735352",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.421140",
+  "scraped_date": "2026-12-02"
 }

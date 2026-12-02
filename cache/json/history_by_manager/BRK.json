@@ -2,6 +2,127 @@
   "manager_id": "BRK",
   "activities": [
     {
+      "symbol": "LEN",
+      "manager_id": "BRK",
+      "action": "Add 98.56%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 12922695,
+      "portfolio_percentage": 0.35,
+      "company_name": "Lennar Corp."
+    },
+    {
+      "symbol": "LEN.B",
+      "manager_id": "BRK",
+      "action": "Add 85.50%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 254883,
+      "portfolio_percentage": 0.0,
+      "company_name": "Lennar Corp. CL B"
+    },
+    {
+      "symbol": "DAL",
+      "manager_id": "BRK",
+      "action": "Add 12.44%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 7130000,
+      "portfolio_percentage": 0.2,
+      "company_name": "Delta Air Lines Inc."
+    },
+    {
+      "symbol": "M",
+      "manager_id": "BRK",
+      "action": "Add 2.60%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 191374,
+      "portfolio_percentage": 0.0,
+      "company_name": "Macy's Inc."
+    },
+    {
+      "symbol": "BSP",
+      "manager_id": "BRK",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 20689655,
+      "portfolio_percentage": 0.23,
+      "company_name": "Bending Spoons Spa"
+    },
+    {
+      "symbol": "DVA",
+      "manager_id": "BRK",
+      "action": "Reduce 0.63%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 182980,
+      "portfolio_percentage": 0.01,
+      "company_name": "DaVita HealthCare Partners"
+    },
+    {
+      "symbol": "BAC",
+      "manager_id": "BRK",
+      "action": "Reduce 5.70%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 27533107,
+      "portfolio_percentage": 0.49,
+      "company_name": "Bank of America Corp."
+    },
+    {
+      "symbol": "KR",
+      "manager_id": "BRK",
+      "action": "Reduce 10.26%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 4000000,
+      "portfolio_percentage": 0.08,
+      "company_name": "Kroger Co."
+    },
+    {
+      "symbol": "NUE",
+      "manager_id": "BRK",
+      "action": "Reduce 14.91%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 276976,
+      "portfolio_percentage": 0.02,
+      "company_name": "Nucor Corp."
+    },
+    {
+      "symbol": "VRSN",
+      "manager_id": "BRK",
+      "action": "Reduce 34.12%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 3067744,
+      "portfolio_percentage": 0.28,
+      "company_name": "Verisign Inc."
+    },
+    {
+      "symbol": "COF",
+      "manager_id": "BRK",
+      "action": "Reduce 61.67%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1850000,
+      "portfolio_percentage": 0.11,
+      "company_name": "Capital One Financial"
+    },
+    {
       "symbol": "GOOG",
       "manager_id": "BRK",
       "action": "Add 658.35%",
@@ -5161,7 +5282,7 @@
       "company_name": "Charter Communications"
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "BRK",
       "action": "Sell 100.00%",
       "date": "Q2 2019",
@@ -8285,7 +8406,7 @@
       "company_name": "Chicago Bridge & Iron Company"
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "BRK",
       "action": "Add 11.79%",
       "date": "Q2 2014",
@@ -8604,7 +8725,7 @@
       "company_name": "GE Aerospace"
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "BRK",
       "action": "Add 104.37%",
       "date": "Q4 2013",
@@ -10879,129 +11000,8 @@
       "shares": 5069612,
       "portfolio_percentage": 0.54,
       "company_name": "ConocoPhillips"
-    },
-    {
-      "symbol": "RSG",
-      "manager_id": "BRK",
-      "action": "Add 30.60%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 2537200,
-      "portfolio_percentage": 0.15,
-      "company_name": "Republic Services"
-    },
-    {
-      "symbol": "BDX",
-      "manager_id": "BRK",
-      "action": "Add 16.28%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 244128,
-      "portfolio_percentage": 0.04,
-      "company_name": "Becton Dickinson"
-    },
-    {
-      "symbol": "IRM",
-      "manager_id": "BRK",
-      "action": "Add 11.35%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Add",
-      "shares": 794800,
-      "portfolio_percentage": 0.04,
-      "company_name": "Iron Mountain Inc."
-    },
-    {
-      "symbol": "MCO",
-      "manager_id": "BRK",
-      "action": "Reduce 3.24%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 1030734,
-      "portfolio_percentage": 0.06,
-      "company_name": "Moody's Corp."
-    },
-    {
-      "symbol": "KMX",
-      "manager_id": "BRK",
-      "action": "Reduce 3.43%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 274100,
-      "portfolio_percentage": 0.01,
-      "company_name": "CarMax Inc."
-    },
-    {
-      "symbol": "COP",
-      "manager_id": "BRK",
-      "action": "Reduce 9.37%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 3532081,
-      "portfolio_percentage": 0.35,
-      "company_name": "ConocoPhillips"
-    },
-    {
-      "symbol": "PG",
-      "manager_id": "BRK",
-      "action": "Reduce 9.61%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 8406627,
-      "portfolio_percentage": 1.04,
-      "company_name": "Procter & Gamble"
-    },
-    {
-      "symbol": "JNJ",
-      "manager_id": "BRK",
-      "action": "Reduce 11.95%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 3241019,
-      "portfolio_percentage": 0.42,
-      "company_name": "Johnson & Johnson"
-    },
-    {
-      "symbol": "MTB",
-      "manager_id": "BRK",
-      "action": "Reduce 17.15%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 1151779,
-      "portfolio_percentage": 0.18,
-      "company_name": "M&T Bank Corp."
-    },
-    {
-      "symbol": "COST",
-      "manager_id": "BRK",
-      "action": "Reduce 17.52%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 920637,
-      "portfolio_percentage": 0.11,
-      "company_name": "Costco Co."
-    },
-    {
-      "symbol": "TDAY",
-      "manager_id": "BRK",
-      "action": "Reduce 20.98%",
-      "date": "Q1 2010",
-      "percentage_change": 0.0,
-      "action_type": "Reduce",
-      "shares": 461969,
-      "portfolio_percentage": 0.02,
-      "company_name": "Gannett Co."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.722866",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.397605",
+  "scraped_date": "2026-12-02"
 }

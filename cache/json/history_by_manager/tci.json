@@ -2,6 +2,105 @@
   "manager_id": "tci",
   "activities": [
     {
+      "symbol": "MLM",
+      "manager_id": "tci",
+      "action": "Add 36.94%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 485780,
+      "portfolio_percentage": 0.47,
+      "company_name": "Martin Marietta"
+    },
+    {
+      "symbol": "VMC",
+      "manager_id": "tci",
+      "action": "Add 13.48%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 329869,
+      "portfolio_percentage": 0.16,
+      "company_name": "Vulcan Materials"
+    },
+    {
+      "symbol": "GOOG",
+      "manager_id": "tci",
+      "action": "Add 1.29%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 128519,
+      "portfolio_percentage": 0.09,
+      "company_name": "Alphabet Inc. CL C"
+    },
+    {
+      "symbol": "MBGL",
+      "manager_id": "tci",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 623651,
+      "portfolio_percentage": 0.02,
+      "company_name": "Mobility Global Inc"
+    },
+    {
+      "symbol": "GE",
+      "manager_id": "tci",
+      "action": "Reduce 0.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 60000,
+      "portfolio_percentage": 0.04,
+      "company_name": "GE Aerospace"
+    },
+    {
+      "symbol": "V",
+      "manager_id": "tci",
+      "action": "Reduce 0.36%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 110000,
+      "portfolio_percentage": 0.08,
+      "company_name": "Visa Inc."
+    },
+    {
+      "symbol": "MCO",
+      "manager_id": "tci",
+      "action": "Reduce 0.38%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 55006,
+      "portfolio_percentage": 0.05,
+      "company_name": "Moody's Corp."
+    },
+    {
+      "symbol": "CP",
+      "manager_id": "tci",
+      "action": "Reduce 1.89%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 856268,
+      "portfolio_percentage": 0.15,
+      "company_name": "Canadian Pacific Kansas City"
+    },
+    {
+      "symbol": "GOOGL",
+      "manager_id": "tci",
+      "action": "Reduce 3.90%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 95712,
+      "portfolio_percentage": 0.07,
+      "company_name": "Alphabet Inc."
+    },
+    {
       "symbol": "GOOG",
       "manager_id": "tci",
       "action": "Add 12.25%",
@@ -4072,6 +4171,6 @@
       "company_name": "American Express"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.773167",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.481970",
+  "scraped_date": "2026-12-02"
 }

@@ -4,6 +4,83 @@
     {
       "symbol": "IEP",
       "manager_id": "ic",
+      "action": "Add 6.55%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 40531194,
+      "portfolio_percentage": 2.9,
+      "company_name": "Icahn Enterprises"
+    },
+    {
+      "symbol": "SD",
+      "manager_id": "ic",
+      "action": "Add 0.54%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 27520,
+      "portfolio_percentage": 0.0,
+      "company_name": "SandRidge Energy Inc."
+    },
+    {
+      "symbol": "IFF",
+      "manager_id": "ic",
+      "action": "Reduce 29.97%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1281272,
+      "portfolio_percentage": 1.13,
+      "company_name": "International Flavors & Fragrances Inc."
+    },
+    {
+      "symbol": "BLCO",
+      "manager_id": "ic",
+      "action": "Reduce 32.05%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1121900,
+      "portfolio_percentage": 0.2,
+      "company_name": "Bausch + Lomb Corp"
+    },
+    {
+      "symbol": "ECHO",
+      "manager_id": "ic",
+      "action": "Reduce 64.40%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 904542,
+      "portfolio_percentage": 0.85,
+      "company_name": "EchoStar Corp."
+    },
+    {
+      "symbol": "JBLU",
+      "manager_id": "ic",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 20658179,
+      "portfolio_percentage": 1.43,
+      "company_name": "JetBlue Airways Corp."
+    },
+    {
+      "symbol": "AEP",
+      "manager_id": "ic",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 434710,
+      "portfolio_percentage": 0.72,
+      "company_name": "American Electric Power"
+    },
+    {
+      "symbol": "IEP",
+      "manager_id": "ic",
       "action": "Add 12.56%",
       "date": "Q2 2026",
       "percentage_change": 0.0,
@@ -3654,6 +3731,6 @@
       "company_name": "WebMD Health Corp."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.694898",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.545018",
+  "scraped_date": "2026-12-02"
 }

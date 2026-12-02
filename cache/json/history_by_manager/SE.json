@@ -2,6 +2,347 @@
   "manager_id": "SE",
   "activities": [
     {
+      "symbol": "ACMR",
+      "manager_id": "SE",
+      "action": "Add 57.58%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 80313,
+      "portfolio_percentage": 0.36,
+      "company_name": "ACM Research Inc."
+    },
+    {
+      "symbol": "ACI",
+      "manager_id": "SE",
+      "action": "Add 34.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 3004826,
+      "portfolio_percentage": 1.92,
+      "company_name": "Albertsons Co Inc."
+    },
+    {
+      "symbol": "SHEN",
+      "manager_id": "SE",
+      "action": "Add 34.64%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 906447,
+      "portfolio_percentage": 0.56,
+      "company_name": "Shenandoah Telecommunications Co."
+    },
+    {
+      "symbol": "FBIN",
+      "manager_id": "SE",
+      "action": "Add 29.76%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 502143,
+      "portfolio_percentage": 1.05,
+      "company_name": "Fortune Brands Innovations Inc."
+    },
+    {
+      "symbol": "ESRT",
+      "manager_id": "SE",
+      "action": "Add 18.27%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1589082,
+      "portfolio_percentage": 0.35,
+      "company_name": "Empire State Realty Trust Inc."
+    },
+    {
+      "symbol": "PPLI",
+      "manager_id": "SE",
+      "action": "Add 17.18%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 538101,
+      "portfolio_percentage": 1.24,
+      "company_name": "People Inc."
+    },
+    {
+      "symbol": "CNX",
+      "manager_id": "SE",
+      "action": "Add 9.54%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 444684,
+      "portfolio_percentage": 0.76,
+      "company_name": "CNX Resources Corp."
+    },
+    {
+      "symbol": "MGM",
+      "manager_id": "SE",
+      "action": "Add 0.56%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 6494,
+      "portfolio_percentage": 0.01,
+      "company_name": "MGM Resorts International"
+    },
+    {
+      "symbol": "POST",
+      "manager_id": "SE",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 275810,
+      "portfolio_percentage": 1.1,
+      "company_name": "Post Holdings"
+    },
+    {
+      "symbol": "TCOM",
+      "manager_id": "SE",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 109065,
+      "portfolio_percentage": 0.23,
+      "company_name": "Trip.com Group Ltd"
+    },
+    {
+      "symbol": "MAT",
+      "manager_id": "SE",
+      "action": "Reduce 0.34%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 42397,
+      "portfolio_percentage": 0.03,
+      "company_name": "Mattel Inc."
+    },
+    {
+      "symbol": "RYN",
+      "manager_id": "SE",
+      "action": "Reduce 0.37%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 35531,
+      "portfolio_percentage": 0.04,
+      "company_name": "Rayonier Inc."
+    },
+    {
+      "symbol": "FIS",
+      "manager_id": "SE",
+      "action": "Reduce 0.39%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2994,
+      "portfolio_percentage": 0.01,
+      "company_name": "Fidelity National Information Services"
+    },
+    {
+      "symbol": "PVH",
+      "manager_id": "SE",
+      "action": "Reduce 0.41%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2559,
+      "portfolio_percentage": 0.01,
+      "company_name": "PVH Corp."
+    },
+    {
+      "symbol": "ABT",
+      "manager_id": "SE",
+      "action": "Reduce 0.47%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 3955,
+      "portfolio_percentage": 0.02,
+      "company_name": "Abbott Labs"
+    },
+    {
+      "symbol": "FDX",
+      "manager_id": "SE",
+      "action": "Reduce 0.48%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 934,
+      "portfolio_percentage": 0.01,
+      "company_name": "FedEx Corp."
+    },
+    {
+      "symbol": "KHC",
+      "manager_id": "SE",
+      "action": "Reduce 5.54%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 199952,
+      "portfolio_percentage": 0.25,
+      "company_name": "Kraft Heinz Co."
+    },
+    {
+      "symbol": "GLIBK",
+      "manager_id": "SE",
+      "action": "Reduce 6.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 131460,
+      "portfolio_percentage": 0.17,
+      "company_name": "GCI Liberty Inc. Series C"
+    },
+    {
+      "symbol": "REGN",
+      "manager_id": "SE",
+      "action": "Reduce 7.98%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 12157,
+      "portfolio_percentage": 0.51,
+      "company_name": "Regeneron Pharmaceuticals"
+    },
+    {
+      "symbol": "GHC",
+      "manager_id": "SE",
+      "action": "Reduce 8.96%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2612,
+      "portfolio_percentage": 0.16,
+      "company_name": "Graham Holdings Co."
+    },
+    {
+      "symbol": "WTM",
+      "manager_id": "SE",
+      "action": "Reduce 9.09%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1554,
+      "portfolio_percentage": 0.17,
+      "company_name": "White Mountains Insurance"
+    },
+    {
+      "symbol": "CLW",
+      "manager_id": "SE",
+      "action": "Reduce 9.43%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 145123,
+      "portfolio_percentage": 0.15,
+      "company_name": "Clearwater Paper Corp."
+    },
+    {
+      "symbol": "SAM",
+      "manager_id": "SE",
+      "action": "Reduce 14.17%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 20691,
+      "portfolio_percentage": 0.19,
+      "company_name": "Boston Beer Company"
+    },
+    {
+      "symbol": "BATRK",
+      "manager_id": "SE",
+      "action": "Reduce 16.99%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 102813,
+      "portfolio_percentage": 0.3,
+      "company_name": "Atlanta Braves Holdings Inc. Series C"
+    },
+    {
+      "symbol": "DOLE",
+      "manager_id": "SE",
+      "action": "Reduce 20.46%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 358434,
+      "portfolio_percentage": 0.25,
+      "company_name": "Dole Food Company"
+    },
+    {
+      "symbol": "AMG",
+      "manager_id": "SE",
+      "action": "Reduce 25.53%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1420,
+      "portfolio_percentage": 0.03,
+      "company_name": "Affiliated Managers Group"
+    },
+    {
+      "symbol": "CNH",
+      "manager_id": "SE",
+      "action": "Reduce 27.70%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 974610,
+      "portfolio_percentage": 0.69,
+      "company_name": "CNH Industrial NV"
+    },
+    {
+      "symbol": "GLBAV-OLD",
+      "manager_id": "SE",
+      "action": "Reduce 32.48%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 23608,
+      "portfolio_percentage": 0.03,
+      "company_name": "GCI Liberty Inc. Series A"
+    },
+    {
+      "symbol": "SN",
+      "manager_id": "SE",
+      "action": "Reduce 51.83%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 32775,
+      "portfolio_percentage": 0.32,
+      "company_name": "Sharkninja Inc"
+    },
+    {
+      "symbol": "AVTR",
+      "manager_id": "SE",
+      "action": "Reduce 54.80%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2589533,
+      "portfolio_percentage": 2.15,
+      "company_name": "Avantor Inc."
+    },
+    {
+      "symbol": "MICC",
+      "manager_id": "SE",
+      "action": "Reduce 61.32%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 614138,
+      "portfolio_percentage": 0.6,
+      "company_name": "Magnum Ice Cream Co NV"
+    },
+    {
       "symbol": "GLIBK",
       "manager_id": "SE",
       "action": "Add 46.50%",
@@ -3874,6 +4215,6 @@
       "company_name": "Douglas Emmett Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.561294",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.277733",
+  "scraped_date": "2026-12-02"
 }

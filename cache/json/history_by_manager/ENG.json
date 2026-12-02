@@ -2,6 +2,94 @@
   "manager_id": "ENG",
   "activities": [
     {
+      "symbol": "CGNX",
+      "manager_id": "ENG",
+      "action": "Add 83.78%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 284000,
+      "portfolio_percentage": 6.17,
+      "company_name": "Cognex Corp."
+    },
+    {
+      "symbol": "YETI",
+      "manager_id": "ENG",
+      "action": "Add 43.55%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 520000,
+      "portfolio_percentage": 7.64,
+      "company_name": "YETI Holdings Inc."
+    },
+    {
+      "symbol": "VFC",
+      "manager_id": "ENG",
+      "action": "Add 24.26%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1097000,
+      "portfolio_percentage": 5.53,
+      "company_name": "V.F. Corp."
+    },
+    {
+      "symbol": "PRIM",
+      "manager_id": "ENG",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 170000,
+      "portfolio_percentage": 4.54,
+      "company_name": "Primoris Services Corp."
+    },
+    {
+      "symbol": "EVH",
+      "manager_id": "ENG",
+      "action": "Reduce 9.55%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 531106,
+      "portfolio_percentage": 0.66,
+      "company_name": "Evolent Health Inc."
+    },
+    {
+      "symbol": "PTLO",
+      "manager_id": "ENG",
+      "action": "Reduce 56.20%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1935000,
+      "portfolio_percentage": 2.45,
+      "company_name": "Portillo's Inc Cl A"
+    },
+    {
+      "symbol": "FRPT",
+      "manager_id": "ENG",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 484741,
+      "portfolio_percentage": 8.87,
+      "company_name": "Freshpet Inc."
+    },
+    {
+      "symbol": "BL",
+      "manager_id": "ENG",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 827619,
+      "portfolio_percentage": 7.19,
+      "company_name": "BlackLine Inc."
+    },
+    {
       "symbol": "GXO",
       "manager_id": "ENG",
       "action": "Add 19.84%",
@@ -2257,6 +2345,6 @@
       "company_name": "Del Frisco's Restaurant Group"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.733178",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.419083",
+  "scraped_date": "2026-12-02"
 }

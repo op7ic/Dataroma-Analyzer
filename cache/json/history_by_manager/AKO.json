@@ -2,6 +2,259 @@
   "manager_id": "AKO",
   "activities": [
     {
+      "symbol": "EFX",
+      "manager_id": "AKO",
+      "action": "Add 15.26%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 20522,
+      "portfolio_percentage": 0.09,
+      "company_name": "Equifax Inc."
+    },
+    {
+      "symbol": "SUNB",
+      "manager_id": "AKO",
+      "action": "Add 12.15%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 738198,
+      "portfolio_percentage": 1.71,
+      "company_name": "Sunbelt Rentals Holdings Inc"
+    },
+    {
+      "symbol": "ICE",
+      "manager_id": "AKO",
+      "action": "Add 7.39%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 74169,
+      "portfolio_percentage": 0.36,
+      "company_name": "Intercontinental Exchange Inc."
+    },
+    {
+      "symbol": "WMB",
+      "manager_id": "AKO",
+      "action": "Add 6.18%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 91899,
+      "portfolio_percentage": 0.2,
+      "company_name": "Williams Cos."
+    },
+    {
+      "symbol": "SLB",
+      "manager_id": "AKO",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 779659,
+      "portfolio_percentage": 1.2,
+      "company_name": "Schlumberger Ltd."
+    },
+    {
+      "symbol": "CSL",
+      "manager_id": "AKO",
+      "action": "Reduce 0.35%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 677,
+      "portfolio_percentage": 0.01,
+      "company_name": "Carlisle Companies"
+    },
+    {
+      "symbol": "MA",
+      "manager_id": "AKO",
+      "action": "Reduce 2.76%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 5244,
+      "portfolio_percentage": 0.09,
+      "company_name": "Mastercard Inc."
+    },
+    {
+      "symbol": "ALC",
+      "manager_id": "AKO",
+      "action": "Reduce 10.97%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1061772,
+      "portfolio_percentage": 2.18,
+      "company_name": "Alcon Inc."
+    },
+    {
+      "symbol": "APD",
+      "manager_id": "AKO",
+      "action": "Reduce 11.74%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 64971,
+      "portfolio_percentage": 0.57,
+      "company_name": "Air Products & Chemicals"
+    },
+    {
+      "symbol": "RACE",
+      "manager_id": "AKO",
+      "action": "Reduce 16.18%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 143442,
+      "portfolio_percentage": 1.79,
+      "company_name": "Ferrari NV"
+    },
+    {
+      "symbol": "FICO",
+      "manager_id": "AKO",
+      "action": "Reduce 16.69%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 17295,
+      "portfolio_percentage": 0.32,
+      "company_name": "Fair Isaac Corp."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "AKO",
+      "action": "Reduce 17.05%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 194676,
+      "portfolio_percentage": 1.54,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "MSFT",
+      "manager_id": "AKO",
+      "action": "Reduce 17.41%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 109387,
+      "portfolio_percentage": 1.78,
+      "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "MCO",
+      "manager_id": "AKO",
+      "action": "Reduce 18.36%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 78545,
+      "portfolio_percentage": 1.13,
+      "company_name": "Moody's Corp."
+    },
+    {
+      "symbol": "GE",
+      "manager_id": "AKO",
+      "action": "Reduce 22.93%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 176897,
+      "portfolio_percentage": 1.75,
+      "company_name": "GE Aerospace"
+    },
+    {
+      "symbol": "V",
+      "manager_id": "AKO",
+      "action": "Reduce 28.78%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 283547,
+      "portfolio_percentage": 3.23,
+      "company_name": "Visa Inc."
+    },
+    {
+      "symbol": "WAT",
+      "manager_id": "AKO",
+      "action": "Reduce 71.68%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 145768,
+      "portfolio_percentage": 2.02,
+      "company_name": "Waters Corp."
+    },
+    {
+      "symbol": "CPRT",
+      "manager_id": "AKO",
+      "action": "Reduce 88.67%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 582146,
+      "portfolio_percentage": 0.47,
+      "company_name": "Copart Inc."
+    },
+    {
+      "symbol": "ADI",
+      "manager_id": "AKO",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 616881,
+      "portfolio_percentage": 5.71,
+      "company_name": "Analog Devices"
+    },
+    {
+      "symbol": "CSCO",
+      "manager_id": "AKO",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 1971628,
+      "portfolio_percentage": 5.4,
+      "company_name": "Cisco Systems"
+    },
+    {
+      "symbol": "CP",
+      "manager_id": "AKO",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 2426027,
+      "portfolio_percentage": 4.9,
+      "company_name": "Canadian Pacific Kansas City"
+    },
+    {
+      "symbol": "LIN",
+      "manager_id": "AKO",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 64789,
+      "portfolio_percentage": 0.78,
+      "company_name": "Linde plc"
+    },
+    {
+      "symbol": "SYK",
+      "manager_id": "AKO",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 20624,
+      "portfolio_percentage": 0.15,
+      "company_name": "Stryker Corp."
+    },
+    {
       "symbol": "CPRT",
       "manager_id": "AKO",
       "action": "Add 139.57%",
@@ -8351,6 +8604,6 @@
       "company_name": "Fair Isaac Corp."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.936553",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.591070",
+  "scraped_date": "2026-12-02"
 }

@@ -2,6 +2,248 @@
   "manager_id": "VA",
   "activities": [
     {
+      "symbol": "WIX",
+      "manager_id": "VA",
+      "action": "Add 63.02%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 692800,
+      "portfolio_percentage": 0.78,
+      "company_name": "Wix.com Ltd."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "VA",
+      "action": "Add 2.07%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 61000,
+      "portfolio_percentage": 0.25,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "A",
+      "manager_id": "VA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 1055600,
+      "portfolio_percentage": 2.94,
+      "company_name": "Agilent Technologies"
+    },
+    {
+      "symbol": "MDLN",
+      "manager_id": "VA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 4154600,
+      "portfolio_percentage": 2.33,
+      "company_name": "Medline Inc Cl A"
+    },
+    {
+      "symbol": "AJG",
+      "manager_id": "VA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 598600,
+      "portfolio_percentage": 2.21,
+      "company_name": "Arthur J. Gallagher & Co."
+    },
+    {
+      "symbol": "RYAN",
+      "manager_id": "VA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 3682200,
+      "portfolio_percentage": 2.21,
+      "company_name": "Ryan Specialty Holdings Inc"
+    },
+    {
+      "symbol": "MSI",
+      "manager_id": "VA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 290000,
+      "portfolio_percentage": 2.09,
+      "company_name": "Motorola Solutions Inc."
+    },
+    {
+      "symbol": "EFX",
+      "manager_id": "VA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 892800,
+      "portfolio_percentage": 1.98,
+      "company_name": "Equifax Inc."
+    },
+    {
+      "symbol": "TRU",
+      "manager_id": "VA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 2004800,
+      "portfolio_percentage": 1.98,
+      "company_name": "TransUnion"
+    },
+    {
+      "symbol": "RKT",
+      "manager_id": "VA",
+      "action": "Reduce 2.98%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1240700,
+      "portfolio_percentage": 0.23,
+      "company_name": "Rocket Companies Inc."
+    },
+    {
+      "symbol": "LLYVK",
+      "manager_id": "VA",
+      "action": "Reduce 5.55%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 120501,
+      "portfolio_percentage": 0.19,
+      "company_name": "Liberty Media Corp. Series C Live"
+    },
+    {
+      "symbol": "SPOT",
+      "manager_id": "VA",
+      "action": "Reduce 5.66%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 29800,
+      "portfolio_percentage": 0.24,
+      "company_name": "Spotify Technology S.A."
+    },
+    {
+      "symbol": "SSD",
+      "manager_id": "VA",
+      "action": "Reduce 5.73%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 47600,
+      "portfolio_percentage": 0.13,
+      "company_name": "Simpson Manufacturing"
+    },
+    {
+      "symbol": "LLYVA",
+      "manager_id": "VA",
+      "action": "Reduce 6.51%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 51080,
+      "portfolio_percentage": 0.08,
+      "company_name": "Liberty Media Corp. Series A Live"
+    },
+    {
+      "symbol": "BLK",
+      "manager_id": "VA",
+      "action": "Reduce 15.56%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 90500,
+      "portfolio_percentage": 1.55,
+      "company_name": "BlackRock Inc."
+    },
+    {
+      "symbol": "LYV",
+      "manager_id": "VA",
+      "action": "Reduce 17.98%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 54300,
+      "portfolio_percentage": 0.15,
+      "company_name": "Live Nation Inc."
+    },
+    {
+      "symbol": "KKR",
+      "manager_id": "VA",
+      "action": "Reduce 26.74%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 951600,
+      "portfolio_percentage": 1.41,
+      "company_name": "KKR & Co. L.P."
+    },
+    {
+      "symbol": "TOST",
+      "manager_id": "VA",
+      "action": "Reduce 42.12%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 5953700,
+      "portfolio_percentage": 2.79,
+      "company_name": "Toast Inc."
+    },
+    {
+      "symbol": "RBLX",
+      "manager_id": "VA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 3147421,
+      "portfolio_percentage": 3.04,
+      "company_name": "Roblox Corp."
+    },
+    {
+      "symbol": "CBRE",
+      "manager_id": "VA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 992391,
+      "portfolio_percentage": 2.37,
+      "company_name": "CBRE Group"
+    },
+    {
+      "symbol": "MDB",
+      "manager_id": "VA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 165700,
+      "portfolio_percentage": 0.99,
+      "company_name": "MongoDB Inc."
+    },
+    {
+      "symbol": "PAYP",
+      "manager_id": "VA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 2154800,
+      "portfolio_percentage": 0.55,
+      "company_name": "Paypay Corp"
+    },
+    {
       "symbol": "CBRE",
       "manager_id": "VA",
       "action": "Add 323.03%",
@@ -7306,6 +7548,6 @@
       "company_name": "New York Times CL A"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.653699",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.312222",
+  "scraped_date": "2026-12-02"
 }

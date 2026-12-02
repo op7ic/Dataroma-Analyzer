@@ -2,6 +2,138 @@
   "manager_id": "psc",
   "activities": [
     {
+      "symbol": "NFLX",
+      "manager_id": "psc",
+      "action": "Add 17.82%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2331279,
+      "portfolio_percentage": 0.53,
+      "company_name": "Netflix Inc."
+    },
+    {
+      "symbol": "ICE",
+      "manager_id": "psc",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 6635899,
+      "portfolio_percentage": 3.28,
+      "company_name": "Intercontinental Exchange Inc."
+    },
+    {
+      "symbol": "ALC",
+      "manager_id": "psc",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 14736308,
+      "portfolio_percentage": 3.1,
+      "company_name": "Alcon Inc."
+    },
+    {
+      "symbol": "UBER",
+      "manager_id": "psc",
+      "action": "Reduce 0.17%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 57921,
+      "portfolio_percentage": 0.01,
+      "company_name": "Uber Technologies Inc."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "psc",
+      "action": "Reduce 0.68%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 58078,
+      "portfolio_percentage": 0.05,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "BN",
+      "manager_id": "psc",
+      "action": "Reduce 10.70%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 6149948,
+      "portfolio_percentage": 0.73,
+      "company_name": "Brookfield Corp."
+    },
+    {
+      "symbol": "MA",
+      "manager_id": "psc",
+      "action": "Reduce 11.12%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 236227,
+      "portfolio_percentage": 0.42,
+      "company_name": "Mastercard Inc."
+    },
+    {
+      "symbol": "META",
+      "manager_id": "psc",
+      "action": "Reduce 11.35%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 362763,
+      "portfolio_percentage": 0.85,
+      "company_name": "Meta Platforms Inc."
+    },
+    {
+      "symbol": "V",
+      "manager_id": "psc",
+      "action": "Reduce 12.22%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 399750,
+      "portfolio_percentage": 0.47,
+      "company_name": "Visa Inc."
+    },
+    {
+      "symbol": "QSR",
+      "manager_id": "psc",
+      "action": "Reduce 14.77%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 3814205,
+      "portfolio_percentage": 0.88,
+      "company_name": "Restaurant Brands International"
+    },
+    {
+      "symbol": "MSFT",
+      "manager_id": "psc",
+      "action": "Reduce 34.51%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2141951,
+      "portfolio_percentage": 3.57,
+      "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "HTZ",
+      "manager_id": "psc",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 14991599,
+      "portfolio_percentage": 0.13,
+      "company_name": "Hertz Global Hldgs Inc."
+    },
+    {
       "symbol": "HHH",
       "manager_id": "psc",
       "action": "Add 47.74%",
@@ -9,7 +141,7 @@
       "percentage_change": 0.0,
       "action_type": "Add",
       "shares": 9000000,
-      "portfolio_percentage": 3.31,
+      "portfolio_percentage": 2.52,
       "company_name": "Howard Hughes Holdings Inc."
     },
     {
@@ -20,7 +152,7 @@
       "percentage_change": 0.0,
       "action_type": "Add",
       "shares": 535201,
-      "portfolio_percentage": 1.55,
+      "portfolio_percentage": 1.18,
       "company_name": "Meta Platforms Inc."
     },
     {
@@ -31,7 +163,7 @@
       "percentage_change": 0.0,
       "action_type": "Add",
       "shares": 4367429,
-      "portfolio_percentage": 1.62,
+      "portfolio_percentage": 1.24,
       "company_name": "Uber Technologies Inc."
     },
     {
@@ -42,7 +174,7 @@
       "percentage_change": 0.0,
       "action_type": "Add",
       "shares": 3175801,
-      "portfolio_percentage": 1.18,
+      "portfolio_percentage": 0.9,
       "company_name": "Restaurant Brands International"
     },
     {
@@ -53,8 +185,19 @@
       "percentage_change": 0.0,
       "action_type": "Add",
       "shares": 552652,
-      "portfolio_percentage": 1.06,
+      "portfolio_percentage": 0.81,
       "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "PS ",
+      "manager_id": "psc",
+      "action": "Buy",
+      "date": "Q2 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 184289699,
+      "portfolio_percentage": 23.73,
+      "company_name": "Pershing Square Inc."
     },
     {
       "symbol": "V",
@@ -64,7 +207,7 @@
       "percentage_change": 0.0,
       "action_type": "Buy",
       "shares": 3270470,
-      "portfolio_percentage": 5.76,
+      "portfolio_percentage": 4.4,
       "company_name": "Visa Inc."
     },
     {
@@ -75,7 +218,7 @@
       "percentage_change": 0.0,
       "action_type": "Buy",
       "shares": 2124646,
-      "portfolio_percentage": 5.61,
+      "portfolio_percentage": 4.28,
       "company_name": "Mastercard Inc."
     },
     {
@@ -86,7 +229,7 @@
       "percentage_change": 0.0,
       "action_type": "Buy",
       "shares": 2593155,
-      "portfolio_percentage": 5.43,
+      "portfolio_percentage": 4.14,
       "company_name": "S&P Global Inc."
     },
     {
@@ -97,7 +240,7 @@
       "percentage_change": 0.0,
       "action_type": "Buy",
       "shares": 13081465,
-      "portfolio_percentage": 4.8,
+      "portfolio_percentage": 3.66,
       "company_name": "Netflix Inc."
     },
     {
@@ -108,7 +251,7 @@
       "percentage_change": 0.0,
       "action_type": "Buy",
       "shares": 4000000,
-      "portfolio_percentage": 0.77,
+      "portfolio_percentage": 0.59,
       "company_name": "Pershing Square Usa Ltd"
     },
     {
@@ -130,7 +273,7 @@
       "percentage_change": 0.0,
       "action_type": "Reduce",
       "shares": 2216161,
-      "portfolio_percentage": 0.49,
+      "portfolio_percentage": 0.37,
       "company_name": "Brookfield Corp."
     },
     {
@@ -141,7 +284,7 @@
       "percentage_change": 0.0,
       "action_type": "Reduce",
       "shares": 2888124,
-      "portfolio_percentage": 3.54,
+      "portfolio_percentage": 2.7,
       "company_name": "Amazon.com Inc."
     },
     {
@@ -4754,6 +4897,6 @@
       "company_name": "Staples Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.574305",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.281358",
+  "scraped_date": "2026-12-02"
 }

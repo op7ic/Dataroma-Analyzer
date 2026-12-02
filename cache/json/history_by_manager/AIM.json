@@ -2,6 +2,149 @@
   "manager_id": "AIM",
   "activities": [
     {
+      "symbol": "WFRD",
+      "manager_id": "AIM",
+      "action": "Add 416.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 246000,
+      "portfolio_percentage": 10.76,
+      "company_name": "Weatherford International Corp."
+    },
+    {
+      "symbol": "APTV",
+      "manager_id": "AIM",
+      "action": "Add 62.51%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 283700,
+      "portfolio_percentage": 6.79,
+      "company_name": "Aptiv PLC"
+    },
+    {
+      "symbol": "OSK",
+      "manager_id": "AIM",
+      "action": "Add 35.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 29400,
+      "portfolio_percentage": 2.11,
+      "company_name": "Oshkosh Corp."
+    },
+    {
+      "symbol": "KEX",
+      "manager_id": "AIM",
+      "action": "Add 22.76%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 42500,
+      "portfolio_percentage": 3.1,
+      "company_name": "Kirby Corp."
+    },
+    {
+      "symbol": "NESR",
+      "manager_id": "AIM",
+      "action": "Add 21.43%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 30000,
+      "portfolio_percentage": 0.43,
+      "company_name": "National Energy Services Reunited Corp."
+    },
+    {
+      "symbol": "ABM",
+      "manager_id": "AIM",
+      "action": "Add 15.89%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 49000,
+      "portfolio_percentage": 1.31,
+      "company_name": "ABM Industries"
+    },
+    {
+      "symbol": "PVH",
+      "manager_id": "AIM",
+      "action": "Add 4.09%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 10500,
+      "portfolio_percentage": 0.43,
+      "company_name": "PVH Corp."
+    },
+    {
+      "symbol": "AESI",
+      "manager_id": "AIM",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 250000,
+      "portfolio_percentage": 1.67,
+      "company_name": "Atlas Energy Solutions Inc"
+    },
+    {
+      "symbol": "XRAY",
+      "manager_id": "AIM",
+      "action": "Reduce 7.67%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 169000,
+      "portfolio_percentage": 0.83,
+      "company_name": "DENTSPLY SIRONA Inc."
+    },
+    {
+      "symbol": "NOMD",
+      "manager_id": "AIM",
+      "action": "Reduce 13.20%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 176000,
+      "portfolio_percentage": 1.01,
+      "company_name": "Nomad Foods Ltd"
+    },
+    {
+      "symbol": "DCH",
+      "manager_id": "AIM",
+      "action": "Reduce 28.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 404357,
+      "portfolio_percentage": 1.17,
+      "company_name": "Dauch Corp."
+    },
+    {
+      "symbol": "ASH",
+      "manager_id": "AIM",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 509000,
+      "portfolio_percentage": 17.47,
+      "company_name": "Ashland Global Holdings Inc."
+    },
+    {
+      "symbol": "VGNT",
+      "manager_id": "AIM",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 120656,
+      "portfolio_percentage": 2.64,
+      "company_name": "Versigent Plc"
+    },
+    {
       "symbol": "XRAY",
       "manager_id": "AIM",
       "action": "Add 261.15%",
@@ -131,7 +274,7 @@
       "action_type": "Reduce",
       "shares": 153200,
       "portfolio_percentage": 6.51,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "DOLE",
@@ -274,7 +417,7 @@
       "action_type": "Reduce",
       "shares": 17765,
       "portfolio_percentage": 0.98,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "OSK",
@@ -428,7 +571,7 @@
       "action_type": "Reduce",
       "shares": 130578,
       "portfolio_percentage": 5.75,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "GTLS-OLD",
@@ -593,7 +736,7 @@
       "action_type": "Reduce",
       "shares": 286708,
       "portfolio_percentage": 11.27,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "GTLS-OLD",
@@ -692,7 +835,7 @@
       "action_type": "Add",
       "shares": 74465,
       "portfolio_percentage": 1.91,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "BLDR",
@@ -780,7 +923,7 @@
       "action_type": "Add",
       "shares": 134700,
       "portfolio_percentage": 4.03,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "OSK",
@@ -890,7 +1033,7 @@
       "action_type": "Add",
       "shares": 157000,
       "portfolio_percentage": 5.43,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "APTV",
@@ -1044,7 +1187,7 @@
       "action_type": "Add",
       "shares": 38008,
       "portfolio_percentage": 1.58,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "PTEN",
@@ -1198,7 +1341,7 @@
       "action_type": "Reduce",
       "shares": 50600,
       "portfolio_percentage": 2.79,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "ASH",
@@ -1319,7 +1462,7 @@
       "action_type": "Reduce",
       "shares": 3000,
       "portfolio_percentage": 0.15,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "FLS",
@@ -1429,7 +1572,7 @@
       "action_type": "Reduce",
       "shares": 41000,
       "portfolio_percentage": 1.83,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "TKR",
@@ -1528,7 +1671,7 @@
       "action_type": "Reduce",
       "shares": 61800,
       "portfolio_percentage": 2.78,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "EMN",
@@ -1638,7 +1781,7 @@
       "action_type": "Buy",
       "shares": 399501,
       "portfolio_percentage": 13.06,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "TEX",
@@ -9613,7 +9756,7 @@
       "action_type": "Sell",
       "shares": 2036829,
       "portfolio_percentage": 2.27,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "NOV",
@@ -9756,7 +9899,7 @@
       "action_type": "Reduce",
       "shares": 1036471,
       "portfolio_percentage": 1.16,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "ENR",
@@ -9844,7 +9987,7 @@
       "action_type": "Add",
       "shares": 1823300,
       "portfolio_percentage": 1.67,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "CW",
@@ -10042,7 +10185,7 @@
       "action_type": "Buy",
       "shares": 1250000,
       "portfolio_percentage": 1.27,
-      "company_name": "Weatherford International plc"
+      "company_name": "Weatherford International Corp."
     },
     {
       "symbol": "CW",
@@ -10342,6 +10485,6 @@
       "company_name": "GEO Group Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.599232",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.362080",
+  "scraped_date": "2026-12-02"
 }

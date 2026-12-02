@@ -2,6 +2,50 @@
   "manager_id": "ABI",
   "activities": [
     {
+      "symbol": "AMAT",
+      "manager_id": "ABI",
+      "action": "Add 36.23%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 200000,
+      "portfolio_percentage": 5.16,
+      "company_name": "Applied Materials"
+    },
+    {
+      "symbol": "BFAM",
+      "manager_id": "ABI",
+      "action": "Add 19.17%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 458751,
+      "portfolio_percentage": 1.48,
+      "company_name": "Bright Horizons Family Solutions Inc."
+    },
+    {
+      "symbol": "MDLN",
+      "manager_id": "ABI",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 3279000,
+      "portfolio_percentage": 5.75,
+      "company_name": "Medline Inc Cl A"
+    },
+    {
+      "symbol": "SN",
+      "manager_id": "ABI",
+      "action": "Reduce 70.61%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1014000,
+      "portfolio_percentage": 9.23,
+      "company_name": "Sharkninja Inc"
+    },
+    {
       "symbol": "BFAM",
       "manager_id": "ABI",
       "action": "Add 69.37%",
@@ -761,6 +805,6 @@
       "company_name": "StoneCo Ltd."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.652706",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.335949",
+  "scraped_date": "2026-12-02"
 }

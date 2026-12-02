@@ -2,6 +2,424 @@
   "manager_id": "DCP",
   "activities": [
     {
+      "symbol": "CPNG",
+      "manager_id": "DCP",
+      "action": "Add 94.88%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 3683210,
+      "portfolio_percentage": 0.53,
+      "company_name": "Coupang Inc."
+    },
+    {
+      "symbol": "MDLN",
+      "manager_id": "DCP",
+      "action": "Add 80.21%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2107306,
+      "portfolio_percentage": 0.75,
+      "company_name": "Medline Inc Cl A"
+    },
+    {
+      "symbol": "GSHD",
+      "manager_id": "DCP",
+      "action": "Add 48.07%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 883109,
+      "portfolio_percentage": 0.41,
+      "company_name": "Goosehead Insurance Inc."
+    },
+    {
+      "symbol": "SHOP",
+      "manager_id": "DCP",
+      "action": "Add 27.50%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 642247,
+      "portfolio_percentage": 0.98,
+      "company_name": "Shopify Inc."
+    },
+    {
+      "symbol": "XPO",
+      "manager_id": "DCP",
+      "action": "Add 19.82%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 480608,
+      "portfolio_percentage": 0.87,
+      "company_name": "XPO Logistics"
+    },
+    {
+      "symbol": "TWLO",
+      "manager_id": "DCP",
+      "action": "Add 11.57%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 213638,
+      "portfolio_percentage": 0.64,
+      "company_name": "Twilio Inc."
+    },
+    {
+      "symbol": "CRH",
+      "manager_id": "DCP",
+      "action": "Add 10.47%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 278963,
+      "portfolio_percentage": 0.24,
+      "company_name": "CRH plc"
+    },
+    {
+      "symbol": "CVNA",
+      "manager_id": "DCP",
+      "action": "Add 8.87%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 596093,
+      "portfolio_percentage": 0.38,
+      "company_name": "Carvana Co."
+    },
+    {
+      "symbol": "PRVA",
+      "manager_id": "DCP",
+      "action": "Add 2.88%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 335020,
+      "portfolio_percentage": 0.07,
+      "company_name": "Privia Health Group Inc."
+    },
+    {
+      "symbol": "RBC",
+      "manager_id": "DCP",
+      "action": "Add 0.99%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 16869,
+      "portfolio_percentage": 0.09,
+      "company_name": "RBC Bearings Inc."
+    },
+    {
+      "symbol": "ANDG",
+      "manager_id": "DCP",
+      "action": "Add 0.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 13264,
+      "portfolio_percentage": 0.01,
+      "company_name": "Andersen Group Inc   A"
+    },
+    {
+      "symbol": "BSP",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 21042453,
+      "portfolio_percentage": 6.86,
+      "company_name": "Bending Spoons Spa"
+    },
+    {
+      "symbol": "RVTY",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 1320495,
+      "portfolio_percentage": 2.07,
+      "company_name": "Revvity Inc."
+    },
+    {
+      "symbol": "TTMI",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 1080051,
+      "portfolio_percentage": 1.36,
+      "company_name": "TTM Technologies Inc."
+    },
+    {
+      "symbol": "TOST",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 2812656,
+      "portfolio_percentage": 0.84,
+      "company_name": "Toast Inc."
+    },
+    {
+      "symbol": "TWST",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 251000,
+      "portfolio_percentage": 0.5,
+      "company_name": "Twist Bioscience Corp."
+    },
+    {
+      "symbol": "DUOL",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 321242,
+      "portfolio_percentage": 0.47,
+      "company_name": "Duolingo Inc."
+    },
+    {
+      "symbol": "VIA",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 910750,
+      "portfolio_percentage": 0.28,
+      "company_name": "Via Transportation Inc Cl A"
+    },
+    {
+      "symbol": "VIK",
+      "manager_id": "DCP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 313064,
+      "portfolio_percentage": 0.25,
+      "company_name": "Viking Holdings Ltd"
+    },
+    {
+      "symbol": "ULS",
+      "manager_id": "DCP",
+      "action": "Reduce 1.66%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 48886,
+      "portfolio_percentage": 0.03,
+      "company_name": "Ul Solutions Inc   Class A"
+    },
+    {
+      "symbol": "Q",
+      "manager_id": "DCP",
+      "action": "Reduce 4.69%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 213402,
+      "portfolio_percentage": 0.28,
+      "company_name": "Qnity Electronics Inc."
+    },
+    {
+      "symbol": "APG",
+      "manager_id": "DCP",
+      "action": "Reduce 5.44%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 660490,
+      "portfolio_percentage": 0.26,
+      "company_name": "APi Group Corp."
+    },
+    {
+      "symbol": "AFRM",
+      "manager_id": "DCP",
+      "action": "Reduce 7.60%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 336159,
+      "portfolio_percentage": 0.24,
+      "company_name": "Affirm Holdings Inc."
+    },
+    {
+      "symbol": "FLS",
+      "manager_id": "DCP",
+      "action": "Reduce 11.07%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 322301,
+      "portfolio_percentage": 0.24,
+      "company_name": "Flowserve Corp."
+    },
+    {
+      "symbol": "VSEC",
+      "manager_id": "DCP",
+      "action": "Reduce 12.04%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 118048,
+      "portfolio_percentage": 0.2,
+      "company_name": "VSE Corp."
+    },
+    {
+      "symbol": "MELI",
+      "manager_id": "DCP",
+      "action": "Reduce 13.34%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 41166,
+      "portfolio_percentage": 0.73,
+      "company_name": "Mercadolibre Inc."
+    },
+    {
+      "symbol": "AUR",
+      "manager_id": "DCP",
+      "action": "Reduce 13.86%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1509054,
+      "portfolio_percentage": 0.09,
+      "company_name": "Aurora Innovation Inc."
+    },
+    {
+      "symbol": "OPCH",
+      "manager_id": "DCP",
+      "action": "Reduce 14.12%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 870316,
+      "portfolio_percentage": 0.2,
+      "company_name": "Option Care Health Inc."
+    },
+    {
+      "symbol": "CLH",
+      "manager_id": "DCP",
+      "action": "Reduce 18.39%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 164086,
+      "portfolio_percentage": 0.52,
+      "company_name": "Clean Harbors Inc."
+    },
+    {
+      "symbol": "WRBY",
+      "manager_id": "DCP",
+      "action": "Reduce 22.03%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1409174,
+      "portfolio_percentage": 0.4,
+      "company_name": "Warby Parker Inc."
+    },
+    {
+      "symbol": "DASH",
+      "manager_id": "DCP",
+      "action": "Reduce 24.53%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1019098,
+      "portfolio_percentage": 1.92,
+      "company_name": "DoorDash Inc."
+    },
+    {
+      "symbol": "FERG",
+      "manager_id": "DCP",
+      "action": "Reduce 26.91%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 801732,
+      "portfolio_percentage": 1.83,
+      "company_name": "Ferguson Enterprises Inc."
+    },
+    {
+      "symbol": "MAIR",
+      "manager_id": "DCP",
+      "action": "Reduce 45.95%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 4685253,
+      "portfolio_percentage": 1.13,
+      "company_name": "Madison Air Solutions Corp A"
+    },
+    {
+      "symbol": "AIT",
+      "manager_id": "DCP",
+      "action": "Reduce 47.72%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 77343,
+      "portfolio_percentage": 0.26,
+      "company_name": "Applied Industrial Tech."
+    },
+    {
+      "symbol": "RKT",
+      "manager_id": "DCP",
+      "action": "Reduce 53.95%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 8896198,
+      "portfolio_percentage": 1.05,
+      "company_name": "Rocket Companies Inc."
+    },
+    {
+      "symbol": "FOUR",
+      "manager_id": "DCP",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 4423633,
+      "portfolio_percentage": 2.09,
+      "company_name": "Shift4 Payments Inc. CL A"
+    },
+    {
+      "symbol": "ENTG",
+      "manager_id": "DCP",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 293139,
+      "portfolio_percentage": 0.51,
+      "company_name": "Entegris Inc."
+    },
+    {
+      "symbol": "ROL",
+      "manager_id": "DCP",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 1165673,
+      "portfolio_percentage": 0.47,
+      "company_name": "Rollins Inc."
+    },
+    {
       "symbol": "XMTR",
       "manager_id": "DCP",
       "action": "Add 1731.92%",
@@ -849,7 +1267,7 @@
       "company_name": "Booking Holdings Inc."
     },
     {
-      "symbol": "CBZ",
+      "symbol": "CBZ-OLD",
       "manager_id": "DCP",
       "action": "Sell 100.00%",
       "date": "Q1 2026",
@@ -1267,7 +1685,7 @@
       "company_name": "Shopify Inc."
     },
     {
-      "symbol": "CBZ",
+      "symbol": "CBZ-OLD",
       "manager_id": "DCP",
       "action": "Reduce 58.42%",
       "date": "Q4 2025",
@@ -1729,7 +2147,7 @@
       "company_name": "Rocket Companies Inc."
     },
     {
-      "symbol": "CBZ",
+      "symbol": "CBZ-OLD",
       "manager_id": "DCP",
       "action": "Buy",
       "date": "Q3 2025",
@@ -7306,6 +7724,6 @@
       "company_name": "Upwork Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.688378",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.349970",
+  "scraped_date": "2026-12-02"
 }

@@ -2,6 +2,39 @@
   "manager_id": "OCL",
   "activities": [
     {
+      "symbol": "MLM",
+      "manager_id": "OCL",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 45950,
+      "portfolio_percentage": 8.4,
+      "company_name": "Martin Marietta"
+    },
+    {
+      "symbol": "GWRE",
+      "manager_id": "OCL",
+      "action": "Reduce 22.37%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 35500,
+      "portfolio_percentage": 1.93,
+      "company_name": "Guidewire Software Inc."
+    },
+    {
+      "symbol": "NRP",
+      "manager_id": "OCL",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 102057,
+      "portfolio_percentage": 3.69,
+      "company_name": "Natural Resource Partners"
+    },
+    {
       "symbol": "GWRE",
       "manager_id": "OCL",
       "action": "Add 10.06%",
@@ -1322,6 +1355,6 @@
       "company_name": "Bread Financial Holdings Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.901301",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.500201",
+  "scraped_date": "2026-12-02"
 }

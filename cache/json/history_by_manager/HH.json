@@ -2,6 +2,138 @@
   "manager_id": "HH",
   "activities": [
     {
+      "symbol": "TSLA",
+      "manager_id": "HH",
+      "action": "Add 20.70%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 699600,
+      "portfolio_percentage": 1.44,
+      "company_name": "Tesla Inc."
+    },
+    {
+      "symbol": "PDD",
+      "manager_id": "HH",
+      "action": "Add 11.86%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2968765,
+      "portfolio_percentage": 1.35,
+      "company_name": "Pinduoduo Inc."
+    },
+    {
+      "symbol": "SPCX",
+      "manager_id": "HH",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 199900,
+      "portfolio_percentage": 0.18,
+      "company_name": "Space Exploration Technologies Corp."
+    },
+    {
+      "symbol": "MSFT",
+      "manager_id": "HH",
+      "action": "Reduce 7.96%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 60000,
+      "portfolio_percentage": 0.18,
+      "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "BRK.B",
+      "manager_id": "HH",
+      "action": "Reduce 9.46%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 872900,
+      "portfolio_percentage": 2.53,
+      "company_name": "Berkshire Hathaway CL B"
+    },
+    {
+      "symbol": "CRDO",
+      "manager_id": "HH",
+      "action": "Reduce 14.25%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 99900,
+      "portfolio_percentage": 0.11,
+      "company_name": "Credo Technology Group Holdi"
+    },
+    {
+      "symbol": "AAPL",
+      "manager_id": "HH",
+      "action": "Reduce 21.76%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 5896304,
+      "portfolio_percentage": 11.42,
+      "company_name": "Apple Inc."
+    },
+    {
+      "symbol": "GOOG",
+      "manager_id": "HH",
+      "action": "Reduce 41.50%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 816900,
+      "portfolio_percentage": 1.62,
+      "company_name": "Alphabet Inc. CL C"
+    },
+    {
+      "symbol": "NVDA",
+      "manager_id": "HH",
+      "action": "Reduce 63.07%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 3961200,
+      "portfolio_percentage": 5.26,
+      "company_name": "NVIDIA Corp."
+    },
+    {
+      "symbol": "BABA",
+      "manager_id": "HH",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 301400,
+      "portfolio_percentage": 0.15,
+      "company_name": "Alibaba Group Holdings"
+    },
+    {
+      "symbol": "CRCL",
+      "manager_id": "HH",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 200000,
+      "portfolio_percentage": 0.07,
+      "company_name": "Circle Internet Group Inc"
+    },
+    {
+      "symbol": "INOD",
+      "manager_id": "HH",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 10000,
+      "portfolio_percentage": 0.0,
+      "company_name": "Innodata Inc."
+    },
+    {
       "symbol": "PDD",
       "manager_id": "HH",
       "action": "Add 26.71%",
@@ -1608,6 +1740,6 @@
       "company_name": "Zoom Video Communications Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.643356",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.471166",
+  "scraped_date": "2026-12-02"
 }

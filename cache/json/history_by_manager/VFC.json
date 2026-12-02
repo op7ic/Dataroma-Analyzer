@@ -2,6 +2,127 @@
   "manager_id": "VFC",
   "activities": [
     {
+      "symbol": "ASML",
+      "manager_id": "VFC",
+      "action": "Add 21.87%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 37410,
+      "portfolio_percentage": 2.68,
+      "company_name": "ASML Holding NV"
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "VFC",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 711048,
+      "portfolio_percentage": 7.01,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "AVGO",
+      "manager_id": "VFC",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 475318,
+      "portfolio_percentage": 6.6,
+      "company_name": "Broadcom Inc."
+    },
+    {
+      "symbol": "NVDA",
+      "manager_id": "VFC",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 646113,
+      "portfolio_percentage": 5.84,
+      "company_name": "NVIDIA Corp."
+    },
+    {
+      "symbol": "TSM",
+      "manager_id": "VFC",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 298898,
+      "portfolio_percentage": 5.4,
+      "company_name": "Taiwan Semiconductor S.A."
+    },
+    {
+      "symbol": "FICO",
+      "manager_id": "VFC",
+      "action": "Reduce 4.76%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 31984,
+      "portfolio_percentage": 0.75,
+      "company_name": "Fair Isaac Corp."
+    },
+    {
+      "symbol": "SPGI",
+      "manager_id": "VFC",
+      "action": "Reduce 8.61%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 131176,
+      "portfolio_percentage": 2.05,
+      "company_name": "S&P Global Inc."
+    },
+    {
+      "symbol": "MCO",
+      "manager_id": "VFC",
+      "action": "Reduce 30.82%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 405904,
+      "portfolio_percentage": 7.29,
+      "company_name": "Moody's Corp."
+    },
+    {
+      "symbol": "V",
+      "manager_id": "VFC",
+      "action": "Reduce 48.55%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 224775,
+      "portfolio_percentage": 3.2,
+      "company_name": "Visa Inc."
+    },
+    {
+      "symbol": "MA",
+      "manager_id": "VFC",
+      "action": "Reduce 84.10%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 896421,
+      "portfolio_percentage": 19.57,
+      "company_name": "Mastercard Inc."
+    },
+    {
+      "symbol": "INTU",
+      "manager_id": "VFC",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 189072,
+      "portfolio_percentage": 1.58,
+      "company_name": "Intuit Inc."
+    },
+    {
       "symbol": "FICO",
       "manager_id": "VFC",
       "action": "Reduce 12.63%",
@@ -1410,6 +1531,6 @@
       "company_name": "S&P Global Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.597609",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.387332",
+  "scraped_date": "2026-12-02"
 }

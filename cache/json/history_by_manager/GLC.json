@@ -2,6 +2,83 @@
   "manager_id": "GLC",
   "activities": [
     {
+      "symbol": "SGOV",
+      "manager_id": "GLC",
+      "action": "Add 80.37%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 307800,
+      "portfolio_percentage": 8.89,
+      "company_name": "Ishares 0 3 Month Treasury B"
+    },
+    {
+      "symbol": "TSLA",
+      "manager_id": "GLC",
+      "action": "Reduce 0.72%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 340,
+      "portfolio_percentage": 0.03,
+      "company_name": "Tesla Inc."
+    },
+    {
+      "symbol": "BN",
+      "manager_id": "GLC",
+      "action": "Reduce 1.14%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 15832,
+      "portfolio_percentage": 0.17,
+      "company_name": "Brookfield Corp."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "GLC",
+      "action": "Reduce 1.18%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 3310,
+      "portfolio_percentage": 0.24,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "GOOGL",
+      "manager_id": "GLC",
+      "action": "Reduce 1.50%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1500,
+      "portfolio_percentage": 0.15,
+      "company_name": "Alphabet Inc."
+    },
+    {
+      "symbol": "MKL",
+      "manager_id": "GLC",
+      "action": "Reduce 29.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 5915,
+      "portfolio_percentage": 2.91,
+      "company_name": "Markel Group Inc."
+    },
+    {
+      "symbol": "NFLX",
+      "manager_id": "GLC",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 275835,
+      "portfolio_percentage": 5.41,
+      "company_name": "Netflix Inc."
+    },
+    {
       "symbol": "SPOT",
       "manager_id": "GLC",
       "action": "Buy",
@@ -2730,6 +2807,6 @@
       "company_name": "Stitch Fix Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.813993",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.485597",
+  "scraped_date": "2026-12-02"
 }

@@ -2,6 +2,325 @@
   "manager_id": "MUHL",
   "activities": [
     {
+      "symbol": "XOM",
+      "manager_id": "MUHL",
+      "action": "Add 5367.44%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 88026,
+      "portfolio_percentage": 3.49,
+      "company_name": "ExxonMobil Holdings Corp."
+    },
+    {
+      "symbol": "MSFT",
+      "manager_id": "MUHL",
+      "action": "Add 2.73%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 895,
+      "portfolio_percentage": 0.11,
+      "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "SLB",
+      "manager_id": "MUHL",
+      "action": "Add 1.52%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 4926,
+      "portfolio_percentage": 0.06,
+      "company_name": "Schlumberger Ltd."
+    },
+    {
+      "symbol": "GLD",
+      "manager_id": "MUHL",
+      "action": "Add 1.23%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 272,
+      "portfolio_percentage": 0.03,
+      "company_name": "SPDR Gold Trust"
+    },
+    {
+      "symbol": "CE",
+      "manager_id": "MUHL",
+      "action": "Add 1.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2403,
+      "portfolio_percentage": 0.03,
+      "company_name": "Celanese Corp."
+    },
+    {
+      "symbol": "EQX",
+      "manager_id": "MUHL",
+      "action": "Add 1.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 5903,
+      "portfolio_percentage": 0.02,
+      "company_name": "Equinox Gold Corp"
+    },
+    {
+      "symbol": "ICLR",
+      "manager_id": "MUHL",
+      "action": "Add 1.06%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 701,
+      "portfolio_percentage": 0.03,
+      "company_name": "ICON plc"
+    },
+    {
+      "symbol": "RGLD",
+      "manager_id": "MUHL",
+      "action": "Add 0.92%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 811,
+      "portfolio_percentage": 0.05,
+      "company_name": "Royal Gold Inc."
+    },
+    {
+      "symbol": "LYB",
+      "manager_id": "MUHL",
+      "action": "Add 0.82%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1550,
+      "portfolio_percentage": 0.02,
+      "company_name": "LyondellBasell Industries"
+    },
+    {
+      "symbol": "NMIH",
+      "manager_id": "MUHL",
+      "action": "Add 0.73%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2697,
+      "portfolio_percentage": 0.02,
+      "company_name": "NMI Holdings"
+    },
+    {
+      "symbol": "BGC",
+      "manager_id": "MUHL",
+      "action": "Add 0.70%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 10079,
+      "portfolio_percentage": 0.03,
+      "company_name": "BGC Group Inc."
+    },
+    {
+      "symbol": "MCHP",
+      "manager_id": "MUHL",
+      "action": "Add 0.69%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1398,
+      "portfolio_percentage": 0.03,
+      "company_name": "Microchip Technology"
+    },
+    {
+      "symbol": "URI",
+      "manager_id": "MUHL",
+      "action": "Add 0.64%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 100,
+      "portfolio_percentage": 0.02,
+      "company_name": "United Rentals"
+    },
+    {
+      "symbol": "EQT",
+      "manager_id": "MUHL",
+      "action": "Add 0.53%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2141,
+      "portfolio_percentage": 0.03,
+      "company_name": "EQT Corp."
+    },
+    {
+      "symbol": "BRK.B",
+      "manager_id": "MUHL",
+      "action": "Add 0.39%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 152,
+      "portfolio_percentage": 0.02,
+      "company_name": "Berkshire Hathaway CL B"
+    },
+    {
+      "symbol": "NEM",
+      "manager_id": "MUHL",
+      "action": "Add 0.34%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 790,
+      "portfolio_percentage": 0.02,
+      "company_name": "Newmont Corp."
+    },
+    {
+      "symbol": "AEM",
+      "manager_id": "MUHL",
+      "action": "Add 0.32%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 445,
+      "portfolio_percentage": 0.02,
+      "company_name": "Agnico-Eagle Mines Ltd."
+    },
+    {
+      "symbol": "MCK",
+      "manager_id": "MUHL",
+      "action": "Add 0.30%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 81,
+      "portfolio_percentage": 0.02,
+      "company_name": "McKesson Corp."
+    },
+    {
+      "symbol": "AAPL",
+      "manager_id": "MUHL",
+      "action": "Add 0.29%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 183,
+      "portfolio_percentage": 0.01,
+      "company_name": "Apple Inc."
+    },
+    {
+      "symbol": "RUSHA",
+      "manager_id": "MUHL",
+      "action": "Add 0.25%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1231,
+      "portfolio_percentage": 0.01,
+      "company_name": "Rush Enterprises Inc."
+    },
+    {
+      "symbol": "WAB",
+      "manager_id": "MUHL",
+      "action": "Add 0.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 81,
+      "portfolio_percentage": 0.01,
+      "company_name": "WABTEC Corp."
+    },
+    {
+      "symbol": "IT",
+      "manager_id": "MUHL",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 77200,
+      "portfolio_percentage": 3.51,
+      "company_name": "Gartner Inc."
+    },
+    {
+      "symbol": "PAYC",
+      "manager_id": "MUHL",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 60459,
+      "portfolio_percentage": 3.2,
+      "company_name": "Paycom Software Inc."
+    },
+    {
+      "symbol": "ZTS",
+      "manager_id": "MUHL",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 114240,
+      "portfolio_percentage": 1.94,
+      "company_name": "Zoetis Inc."
+    },
+    {
+      "symbol": "CPA",
+      "manager_id": "MUHL",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 49910,
+      "portfolio_percentage": 1.6,
+      "company_name": "Copa Holdings SA"
+    },
+    {
+      "symbol": "SLVR",
+      "manager_id": "MUHL",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 22009,
+      "portfolio_percentage": 0.29,
+      "company_name": "Sprott Slvr Miner & Phy Slvr"
+    },
+    {
+      "symbol": "TRV",
+      "manager_id": "MUHL",
+      "action": "Reduce 0.39%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 26,
+      "portfolio_percentage": 0.0,
+      "company_name": "Travelers Companies Inc."
+    },
+    {
+      "symbol": "RUSHB",
+      "manager_id": "MUHL",
+      "action": "Reduce 0.77%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 109,
+      "portfolio_percentage": 0.0,
+      "company_name": "Rush Enterprises Inc. - CL B"
+    },
+    {
+      "symbol": "TMHC-OLD",
+      "manager_id": "MUHL",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 158625,
+      "portfolio_percentage": 3.3,
+      "company_name": "Taylor Morrison Home Corp."
+    },
+    {
       "symbol": "NMIH",
       "manager_id": "MUHL",
       "action": "Add 0.64%",
@@ -2972,6 +3291,6 @@
       "company_name": "McKesson Corp."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.537901",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.674208",
+  "scraped_date": "2026-12-02"
 }

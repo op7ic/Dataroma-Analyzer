@@ -1,101 +1,101 @@
 ticker,company_name,action,current_price,manager,total_value,portfolio_pct,period,shares,_analysis_type,_generated,_periods,_window_quarters
-ICE,Intercontinental Exchange Inc.,Buy,168.85,John Armitage,223100000.0,2.27,Q3 2026,1467474,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-META,Meta Platforms Inc.,Buy,614.99,John Armitage,139858000.0,1.42,Q3 2026,192860,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TMO,Thermo Fisher Scientific,Buy,697.0,John Armitage,133813000.0,1.36,Q3 2026,198227,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-DIS,Walt Disney Co.,Buy,110.94,John Armitage,97879000.0,1.0,Q3 2026,933073,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GEHC,GE HealthCare Technologies Inc.,Buy,76.57,Richard Pzena,82085000.0,0.24,Q3 2026,1255691,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ADIG,ADI Global Distribution Inc.,Buy,17.48,Richard Pzena,14520000.0,0.04,Q3 2026,810268,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UBER,Uber Technologies Inc.,Buy,65.25,David Katz,11236000.0,0.93,Q3 2026,164010,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPOT,Spotify Technology S.A.,Buy,593.44,Torray Funds,5209000.0,0.77,Q3 2026,10687,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ZBRA,Zebra Technologies Corp.,Buy,361.26,Thomas Gayner,2352000.0,0.02,Q3 2026,6300,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MBGL,Mobility Global Inc,Buy,18.91,Thomas Gayner,2018000.0,0.02,Q3 2026,117690,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SLAB,Silicon Laboratories Inc.,Buy,222.45,Thomas Gayner,1837000.0,0.01,Q3 2026,8292,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TYL,Tyler Technologies Inc.,Buy,394.3,Thomas Gayner,1720000.0,0.01,Q3 2026,5400,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VGZ,Vista Gold Corp,Buy,2.49,Thomas Gayner,1667000.0,0.01,Q3 2026,615000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WSC,WillScot Mobile Mini Hldgs Corp.,Buy,18.34,Thomas Gayner,1546000.0,0.01,Q3 2026,90000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NUVB,Nuvation Bio Inc.,Buy,4.76,Torray Funds,1539000.0,0.23,Q3 2026,274814,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-XPO,XPO Logistics,Buy,189.57,Thomas Gayner,1526000.0,0.01,Q3 2026,8674,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HII,Huntington Ingalls Industries,Buy,316.88,Torray Funds,1422000.0,0.21,Q3 2026,5324,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-XYL,Xylem Inc.,Buy,92.4,Thomas Gayner,1244000.0,0.01,Q3 2026,12283,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WTS,Watts Water Technologies,Buy,347.6,Thomas Gayner,1196000.0,0.01,Q3 2026,3377,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VVV,Valvoline Inc.,Buy,32.29,Thomas Gayner,1018000.0,0.01,Q3 2026,33760,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-XPEL,XPEL Inc.,Buy,45.65,Thomas Gayner,922000.0,0.01,Q3 2026,20872,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TOST,Toast Inc.,Buy,31.68,Thomas Gayner,783000.0,0.01,Q3 2026,27000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-XRN,Chiron Real Estate Inc,Buy,30.37,Thomas Gayner,752000.0,0.01,Q3 2026,21631,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SITE,SiteOne Landscape Supply Inc.,Buy,110.87,Thomas Gayner,719000.0,0.01,Q3 2026,7956,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPCX,Space Exploration Technologies Corp.,Buy,134.72,Torray Funds,400000.0,0.06,Q3 2026,2650,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BLK,BlackRock Inc.,Buy,1147.54,Richard Pzena,339000.0,0.0,Q3 2026,320,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SANM,Sanmina Corp.,Buy,165.57,Richard Pzena,326000.0,0.0,Q3 2026,1516,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-JBL,Jabil Inc.,Buy,272.72,Richard Pzena,312000.0,0.0,Q3 2026,1086,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-REGN,Regeneron Pharmaceuticals,Buy,927.89,Richard Pzena,310000.0,0.0,Q3 2026,409,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CPRT,Copart Inc.,Buy,30.13,Thomas Gayner,273000.0,0.0,Q3 2026,10000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LHX,L3Harris Technologies Inc.,Buy,277.61,Richard Pzena,265000.0,0.0,Q3 2026,1120,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VMC,Vulcan Materials,Buy,281.25,Thomas Gayner,234000.0,0.0,Q3 2026,958,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SWX,Southwest Gas Holdings Inc.,Buy,93.08,Richard Pzena,231000.0,0.0,Q3 2026,2828,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HPE,Hewlett Packard Enterprise,Buy,55.09,Torray Funds,230000.0,0.03,Q3 2026,3597,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CRUS,Cirrus Logic Inc.,Buy,109.82,Richard Pzena,228000.0,0.0,Q3 2026,1901,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TMO,Thermo Fisher Scientific,Buy,697.0,Torray Funds,228000.0,0.03,Q3 2026,338,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BBWI,Bath & Body Works Inc.,Buy,22.77,Greenhaven Associates,159000.0,0.0,Q3 2026,10000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-YNDX,Yandex N.V.,Buy,20.0,Stephen Mandel,1175934000.0,7.19,Q2 2026,4258008,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-V,Visa Inc.,Buy,413.59,Bill Ackman,1122066000.0,5.76,Q2 2026,3270470,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Mastercard Inc.,Buy,638.01,Bill Ackman,1091218000.0,5.61,Q2 2026,2124646,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-FDXF,FedEx Freight Holding Co.,Buy,126.04,Dodge & Cox Funds,1084598000.0,0.57,Q2 2026,7182771,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BDX,Becton Dickinson,Buy,197.88,Greenhaven Associates,1056947000.0,13.28,Q2 2026,5681708,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPGI,S&P Global Inc.,Buy,466.55,Bill Ackman,1056088000.0,5.43,Q2 2026,2593155,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-DVN,Devon Energy Corp.,Buy,52.15,Christopher Davis,1045194000.0,4.49,Q2 2026,25297991,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-STX,Seagate Technology,Buy,644.58,Stephen Mandel,965105000.0,5.9,Q2 2026,1000109,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NFLX,Netflix Inc.,Buy,62.08,Bill Ackman,934017000.0,4.8,Q2 2026,13081465,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HD,Home Depot,Buy,329.2,Stephen Mandel,918093000.0,5.61,Q2 2026,2603189,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BKNG,Booking Holdings Inc.,Buy,148.13,First Eagle Investment Management,876316000.0,1.45,Q2 2026,4916494,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMAT,Applied Materials,Buy,390.09,Stephen Mandel,873194000.0,5.34,Q2 2026,1207737,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-RACE,Ferrari NV,Buy,395.99,Viking Global Investors,816922000.0,2.33,Q2 2026,2204309,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LIN,Linde plc,Buy,514.24,Stephen Mandel,808551000.0,4.94,Q2 2026,1558081,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MLM,Martin Marietta,Buy,540.41,Chris Hohn,758423000.0,1.44,Q2 2026,1315109,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-KKR,KKR & Co. L.P.,Buy,94.39,Dodge & Cox Funds,739794000.0,0.39,Q2 2026,8060515,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VMC,Vulcan Materials,Buy,281.25,Chris Hohn,721891000.0,1.37,Q2 2026,2447004,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CBRS,Cerebras Systems Inc   A,Buy,109.18,Chase Coleman,662779000.0,2.76,Q2 2026,2999000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MSCI,MSCI Inc.,Buy,623.38,Viking Global Investors,650031000.0,1.85,Q2 2026,1160687,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UBER,Uber Technologies Inc.,Buy,65.25,Terry Smith,645338000.0,4.73,Q2 2026,8943151,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Mastercard Inc.,Buy,638.01,Terry Smith,639458000.0,4.69,Q2 2026,1245051,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UNP,Union Pacific,Buy,304.0,Viking Global Investors,556874000.0,1.59,Q2 2026,2047332,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TSM,Taiwan Semiconductor S.A.,Buy,406.13,Terry Smith,548465000.0,4.02,Q2 2026,1148449,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WBD-OLD,Warner Bros. Discovery Inc.,Buy,30.99,Daniel Loeb,533200000.0,11.68,Q2 2026,20000000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TTMI,TTM Technologies Inc.,Buy,82.94,Stephen Mandel,512075000.0,3.13,Q2 2026,2738075,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-STRL,Sterling Construction Co. Inc.,Buy,345.91,Stephen Mandel,511710000.0,3.13,Q2 2026,609643,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NFLX,Netflix Inc.,Buy,62.08,Terry Smith,499111000.0,3.66,Q2 2026,6990345,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GEV,Ge Vernova Inc,Buy,857.87,Terry Smith,481499000.0,3.53,Q2 2026,409835,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ONON,On Holding AG,Buy,33.78,Stephen Mandel,470379000.0,2.88,Q2 2026,13280030,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-META,Meta Platforms Inc.,Buy,614.99,Lee Ainslie,430377000.0,3.88,Q2 2026,764041,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EGO,Eldorado Gold Corp.,Buy,30.6,Prem Watsa,427002000.0,16.18,Q2 2026,13746506,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-DLR,Digital Realty Trust Inc.,Buy,180.7,Viking Global Investors,414915000.0,1.18,Q2 2026,2310475,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MAIR,Madison Air Solutions Corp A,Buy,23.16,Henry Ellenbogen,397663000.0,3.87,Q2 2026,10196486,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMD,Advanced Micro Devices,Buy,504.8,Chase Coleman,391956000.0,1.63,Q2 2026,674727,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TWLO,Twilio Inc.,Buy,205.03,Henry Ellenbogen,380917000.0,3.7,Q2 2026,1846153,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CVS,CVS Health Corp.,Buy,90.25,Viking Global Investors,378975000.0,1.08,Q2 2026,3663361,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-APP,Applovin Corp.,Buy,228.5,Terry Smith,358893000.0,2.63,Q2 2026,696568,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-FDXF,FedEx Freight Holding Co.,Buy,126.04,Viking Global Investors,357362000.0,1.02,Q2 2026,2366634,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HD,Home Depot,Buy,329.2,Bill & Melinda Gates Foundation Trust,352680000.0,1.02,Q2 2026,1000000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TJX,TJX Companies Inc.,Buy,140.31,Terry Smith,344298000.0,2.52,Q2 2026,2272592,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NXT,Nextracker Inc Cl A,Buy,79.33,Terry Smith,340275000.0,2.49,Q2 2026,2856092,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MS,Morgan Stanley,Buy,184.3,Viking Global Investors,339187000.0,0.97,Q2 2026,1622593,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WDAY,Workday Inc.,Buy,197.82,Richard Pzena,330069000.0,0.97,Q2 2026,1971270,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HCC,Warrior Met Coal Inc.,Buy,85.97,First Eagle Investment Management,314824000.0,0.52,Q2 2026,3879058,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPGI,S&P Global Inc.,Buy,466.55,John Armitage,311775000.0,3.17,Q2 2026,351920,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AJG,Arthur J. Gallagher & Co.,Buy,276.07,Glenn Greenberg,295003000.0,6.43,Q2 2026,1285022,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-QCOM,QUALCOMM Inc.,Buy,164.79,Viking Global Investors,279806000.0,0.8,Q2 2026,1514185,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-APTV,Aptiv PLC,Buy,43.93,Viking Global Investors,279456000.0,0.8,Q2 2026,4552887,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BKNG,Booking Holdings Inc.,Buy,148.13,Bill Nygren,277609000.0,0.37,Q2 2026,1557503,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-STX,Seagate Technology,Buy,644.58,Chase Coleman,275122000.0,1.15,Q2 2026,285100,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-V,Visa Inc.,Buy,413.59,Chase Coleman,274025000.0,1.14,Q2 2026,798697,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GE,GE Aerospace,Buy,301.8,Polen Capital Management,258058000.0,2.22,Q2 2026,690493,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AVB-OLD,AvalonBay Communities,Buy,184.3,Viking Global Investors,252803000.0,0.72,Q2 2026,1339782,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-DPC,Dpc Holdings Plc,Buy,27.38,Lee Ainslie,251524000.0,2.27,Q2 2026,5126868,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SNOW,Snowflake Inc.,Buy,306.08,Lee Ainslie,248827000.0,2.25,Q2 2026,977710,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SNOW,Snowflake Inc.,Buy,306.08,Viking Global Investors,244355000.0,0.7,Q2 2026,960138,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EQH,Equitable Holdings Inc.,Buy,53.85,Viking Global Investors,236904000.0,0.68,Q2 2026,5398896,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TTWO,Take-Two Interactive Software,Buy,190.17,Viking Global Investors,235132000.0,0.67,Q2 2026,940605,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GEV,Ge Vernova Inc,Buy,857.87,Polen Capital Management,230991000.0,1.99,Q2 2026,196612,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-INSM,Insmed Inc.,Buy,112.58,Lee Ainslie,229314000.0,2.07,Q2 2026,2150762,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ROP,Roper Technologies Inc.,Buy,466.6,Ruane Cunniff LP,228380000.0,3.55,Q2 2026,674902,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPCX,Space Exploration Technologies Corp.,Buy,134.72,Viking Global Investors,205032000.0,0.58,Q2 2026,1200000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-KEYS,Keysight Technologies Inc.,Buy,307.2,Daniel Loeb,204791000.0,4.48,Q2 2026,585000,new_positions,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Amazon.com Inc.,Buy,262.48,Stephen Mandel,1394867000.0,9.1,Q3 2026,5598502,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DHR,Danaher Corp.,Buy,224.79,Stephen Mandel,1095168000.0,7.14,Q3 2026,4943211,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ICE,Intercontinental Exchange Inc.,Buy,178.76,Bill Ackman,1008856000.0,3.28,Q3 2026,6635899,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ALC,Alcon Inc.,Buy,75.26,Bill Ackman,954176000.0,3.1,Q3 2026,14736308,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+META,Meta Platforms Inc.,Buy,647.97,Stephen Mandel,908445000.0,5.93,Q3 2026,1252717,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SE,Sea Ltd,Buy,69.73,Sarah Ketterer,894314000.0,10.09,Q3 2026,9185637,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MA,Mastercard Inc.,Buy,661.42,Viking Global Investors,818078000.0,2.5,Q3 2026,1483450,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+INTC,Intel Corp.,Buy,62.54,Stephen Mandel,720689000.0,4.7,Q3 2026,5994254,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BSP,Bending Spoons Spa,Buy,45.21,Warren Buffett,689379000.0,0.23,Q3 2026,20689655,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TMO,Thermo Fisher Scientific,Buy,676.96,Stephen Mandel,672813000.0,4.39,Q3 2026,996686,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+HONA,Honeywell Aerospace Inc,Buy,170.65,Viking Global Investors,670941000.0,2.05,Q3 2026,4329487,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BSP,Bending Spoons Spa,Buy,45.21,Henry Ellenbogen,668495000.0,6.86,Q3 2026,21042453,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EQX,Equinox Gold Corp,Buy,9.62,Prem Watsa,649089000.0,24.51,Q3 2026,58399504,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOGL,Alphabet Inc.,Buy,299.98,Viking Global Investors,594940000.0,1.82,Q3 2026,1729074,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TSCO,Tractor Supply,Buy,38.61,Viking Global Investors,511249000.0,1.56,Q3 2026,16339049,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DHR,Danaher Corp.,Buy,224.79,Lee Ainslie,490296000.0,3.92,Q3 2026,2213027,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BABA,Alibaba Group Holdings,Buy,88.55,Viking Global Investors,478173000.0,1.46,Q3 2026,4446470,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+META,Meta Platforms Inc.,Buy,647.97,Daniel Loeb,474993000.0,10.66,Q3 2026,655000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+KKR,KKR & Co. L.P.,Buy,96.32,Stephen Mandel,472597000.0,3.08,Q3 2026,5176311,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VIK,Viking Holdings Ltd,Buy,101.03,Viking Global Investors,462223000.0,1.41,Q3 2026,5900967,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+UNM,Unum Group,Buy,82.13,Daniel Loeb,438650000.0,9.84,Q3 2026,5000000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NVR,NVR Inc.,Buy,5740.34,First Eagle Investment Management,400091000.0,0.63,Q3 2026,65009,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GPC,Genuine Parts,Buy,123.98,Viking Global Investors,376306000.0,1.15,Q3 2026,2992731,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ZBRA,Zebra Technologies Corp.,Buy,330.95,Viking Global Investors,355442000.0,1.09,Q3 2026,952135,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NVDA,NVIDIA Corp.,Buy,156.67,Daniel Loeb,342570000.0,7.69,Q3 2026,1500000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CLH,Clean Harbors Inc.,Buy,294.49,Stephen Mandel,338620000.0,2.21,Q3 2026,1091512,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MLM,Martin Marietta,Buy,540.03,Lee Ainslie,327560000.0,2.62,Q3 2026,682686,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RKT,Rocket Companies Inc.,Buy,15.07,Bill Nygren,305903000.0,0.4,Q3 2026,26577141,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+A,Agilent Technologies,Buy,179.81,Viking Global Investors,301777000.0,0.92,Q3 2026,1751359,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MELI,Mercadolibre Inc.,Buy,1551.04,Stephen Mandel,296251000.0,1.93,Q3 2026,171389,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RKT,Rocket Companies Inc.,Buy,15.07,Viking Global Investors,283810000.0,0.87,Q3 2026,24657664,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+INTU,Intuit Inc.,Buy,273.72,Glenn Greenberg,280649000.0,6.49,Q3 2026,1017912,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PGR,Progressive Corp.,Buy,226.57,Viking Global Investors,268387000.0,0.82,Q3 2026,1294618,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+APLD,Applied Digital Corp,Buy,15.29,Viking Global Investors,256624000.0,0.78,Q3 2026,10530327,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ZTS,Zoetis Inc.,Buy,79.04,Christopher Davis,249282000.0,1.08,Q3 2026,3569821,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ONON,On Holding AG,Buy,31.24,Viking Global Investors,247305000.0,0.76,Q3 2026,8352083,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MDLN,Medline Inc Cl A,Buy,39.73,Lee Ainslie,244316000.0,1.95,Q3 2026,7040804,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VEEV,Veeva Systems Inc.,Buy,265.71,Pat Dorsey,241392000.0,14.1,Q3 2026,845653,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RACE,Ferrari NV,Buy,396.51,Chase Coleman,236771000.0,1.17,Q3 2026,602700,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ELS,Equity LifeStyle Properties Inc.,Buy,62.89,Lee Ainslie,235663000.0,1.88,Q3 2026,4040173,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SKHY,Sk Hynix Inc ADR,Buy,133.98,Viking Global Investors,234885000.0,0.72,Q3 2026,1275509,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DHR,Danaher Corp.,Buy,224.79,Viking Global Investors,231203000.0,0.71,Q3 2026,1043570,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSFT,Microsoft Corp.,Buy,475.46,Daniel Loeb,230805000.0,5.18,Q3 2026,450000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ICE,Intercontinental Exchange Inc.,Buy,178.76,John Armitage,223100000.0,2.27,Q3 2026,1467474,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+COO,Cooper Cos Inc,Buy,58.7,Glenn Greenberg,213483000.0,4.94,Q3 2026,3776459,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+WULF,Terawulf Inc,Buy,12.75,Viking Global Investors,213392000.0,0.65,Q3 2026,14418359,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RVTY,Revvity Inc.,Buy,152.0,Henry Ellenbogen,201890000.0,2.07,Q3 2026,1320495,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TMO,Thermo Fisher Scientific,Buy,676.96,Lee Ainslie,200873000.0,1.61,Q3 2026,297568,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+STX,Seagate Technology,Buy,593.65,Polen Capital Management,187789000.0,2.04,Q3 2026,203600,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+A,Agilent Technologies,Buy,179.81,ValueAct Capital,181890000.0,2.94,Q3 2026,1055600,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Amazon.com Inc.,Buy,262.48,Valley Forge Capital Management,177158000.0,7.01,Q3 2026,711048,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+HONA,Honeywell Aerospace Inc,Buy,170.65,Seth Klarman,175426000.0,3.48,Q3 2026,1132000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ORCL,Oracle Corp.,Buy,109.23,David Tepper,172165000.0,2.28,Q3 2026,1253932,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EXE,Expand Energy Corp.,Buy,87.78,Christopher Davis,172122000.0,0.74,Q3 2026,2046853,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AVGO,Broadcom Inc.,Buy,341.86,Valley Forge Capital Management,166927000.0,6.6,Q3 2026,475318,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CRH,CRH plc,Buy,95.79,High Ground Investment Management,166466000.0,12.84,Q3 2026,2010454,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CIFR,Cipher Mining Inc,Buy,6.87,Stephen Mandel,165519000.0,1.08,Q3 2026,10459355,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DLTR,Dollar Tree Inc.,Buy,142.59,Bill & Melinda Gates Foundation Trust,155184000.0,0.52,Q3 2026,1361022,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LITE,Lumentum Holdings Inc.,Buy,580.35,Viking Global Investors,149098000.0,0.46,Q3 2026,153510,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NVDA,NVIDIA Corp.,Buy,156.67,Valley Forge Capital Management,147559000.0,5.84,Q3 2026,646113,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MDLN,Medline Inc Cl A,Buy,39.73,ValueAct Capital,144165000.0,2.33,Q3 2026,4154600,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+META,Meta Platforms Inc.,Buy,647.97,John Armitage,139858000.0,1.42,Q3 2026,192860,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AJG,Arthur J. Gallagher & Co.,Buy,281.61,ValueAct Capital,136547000.0,2.21,Q3 2026,598600,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TSM,Taiwan Semiconductor S.A.,Buy,378.32,Valley Forge Capital Management,136354000.0,5.4,Q3 2026,298898,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RYAN,Ryan Specialty Holdings Inc,Buy,49.19,ValueAct Capital,136241000.0,2.21,Q3 2026,3682200,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+FWONK,Liberty Media Corp Formula One Series C,Buy,108.6,Daniel Loeb,134904000.0,3.03,Q3 2026,1460000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TMO,Thermo Fisher Scientific,Buy,676.96,John Armitage,133813000.0,1.36,Q3 2026,198227,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TTMI,TTM Technologies Inc.,Buy,73.07,Henry Ellenbogen,132673000.0,1.36,Q3 2026,1080051,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SHOP,Shopify Inc.,Buy,140.88,Viking Global Investors,132336000.0,0.4,Q3 2026,892355,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSI,Motorola Solutions Inc.,Buy,546.17,ValueAct Capital,129331000.0,2.09,Q3 2026,290000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+A,Agilent Technologies,Buy,179.81,Lee Ainslie,129031000.0,1.03,Q3 2026,748829,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TYL,Tyler Technologies Inc.,Buy,411.04,Pat Dorsey,127990000.0,7.47,Q3 2026,401725,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LPX,Louisiana-Pacific Corp.,Buy,79.14,Lee Ainslie,127566000.0,1.02,Q3 2026,1976230,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CHTR,Charter Communications,Buy,146.86,First Pacific Advisors,122741000.0,1.5,Q3 2026,1106776,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TRU,TransUnion,Buy,75.9,ValueAct Capital,122533000.0,1.98,Q3 2026,2004800,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EFX,Equifax Inc.,Buy,175.99,ValueAct Capital,122528000.0,1.98,Q3 2026,892800,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CBRE,CBRE Group,Buy,136.49,Viking Global Investors,121533000.0,0.37,Q3 2026,946002,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMAT,Applied Materials,Buy,345.56,David Tepper,115061000.0,1.52,Q3 2026,225000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MDLN,Medline Inc Cl A,Buy,39.73,Abrams Bison Investments,113781000.0,5.75,Q3 2026,3279000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BLK,BlackRock Inc.,Buy,1166.45,Viking Global Investors,112575000.0,0.34,Q3 2026,106374,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CASY,Casey's Gen'l Stores,Buy,691.55,Daniel Loeb,112565000.0,2.53,Q3 2026,185000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SITE,SiteOne Landscape Supply Inc.,Buy,115.62,Seth Klarman,112436000.0,2.23,Q3 2026,1245000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BAC,Bank of America Corp.,Buy,48.7,Daniel Loeb,108860000.0,2.44,Q3 2026,2000000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PWR,Quanta Services,Buy,652.43,Polen Capital Management,105117000.0,1.14,Q3 2026,163603,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BSX,Boston Scientific,Buy,44.32,First Pacific Advisors,102326000.0,1.25,Q3 2026,2344245,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RGEN,Repligen Corp.,Buy,169.16,Viking Global Investors,102118000.0,0.31,Q3 2026,531227,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TWLO,Twilio Inc.,Buy,191.81,Viking Global Investors,100907000.0,0.31,Q3 2026,345027,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GFL,Gfl Environmental Inc Sub Vt,Buy,42.58,David Abrams,99346000.0,2.07,Q3 2026,2375000,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+DIS,Walt Disney Co.,Buy,130.98,John Armitage,97879000.0,1.0,Q3 2026,933073,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+IQV,IQVIA Holdings Inc.,Buy,252.39,Harry Burn,91050000.0,2.85,Q3 2026,338665,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+QCOM,QUALCOMM Inc.,Buy,170.67,John Rogers,87751000.0,0.91,Q3 2026,476803,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AVGO,Broadcom Inc.,Buy,341.86,Samantha McLemore,83743000.0,2.81,Q3 2026,238453,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GEHC,GE HealthCare Technologies Inc.,Buy,83.76,Richard Pzena,82085000.0,0.24,Q3 2026,1255691,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CENX,Century Aluminum Co.,Buy,32.79,David Einhorn,81709000.0,2.3,Q3 2026,2270936,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TOST,Toast Inc.,Buy,35.25,Henry Ellenbogen,81539000.0,0.84,Q3 2026,2812656,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VTRS,Viatris Inc.,Buy,19.43,Harry Burn,81293000.0,2.54,Q3 2026,4587648,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AXON,Axon Enterprise Inc.,Buy,351.44,Pat Dorsey,75053000.0,4.38,Q3 2026,177631,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+OSK,Oshkosh Corp.,Buy,142.76,Harry Burn,73756000.0,2.31,Q3 2026,572547,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+UBER,Uber Technologies Inc.,Buy,65.96,Harry Burn,71704000.0,2.24,Q3 2026,1046623,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TXG,10x Genomics Inc.,Buy,56.72,Viking Global Investors,67507000.0,0.21,Q3 2026,747087,new_positions,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3

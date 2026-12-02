@@ -4,6 +4,39 @@
     {
       "symbol": "GPI",
       "manager_id": "CM",
+      "action": "Add 97.75%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 945290,
+      "portfolio_percentage": 29.77,
+      "company_name": "Group 1 Automotive"
+    },
+    {
+      "symbol": "EQH",
+      "manager_id": "CM",
+      "action": "Reduce 11.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 461979,
+      "portfolio_percentage": 3.1,
+      "company_name": "Equitable Holdings Inc."
+    },
+    {
+      "symbol": "MNDY",
+      "manager_id": "CM",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 400000,
+      "portfolio_percentage": 4.77,
+      "company_name": "monday.com Ltd."
+    },
+    {
+      "symbol": "GPI",
+      "manager_id": "CM",
       "action": "Add 28.07%",
       "date": "Q2 2026",
       "percentage_change": 0.0,
@@ -1553,6 +1586,6 @@
       "company_name": "Alibaba Group Holdings"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.848691",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.523480",
+  "scraped_date": "2026-12-02"
 }

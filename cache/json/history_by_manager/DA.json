@@ -2,6 +2,171 @@
   "manager_id": "DA",
   "activities": [
     {
+      "symbol": "APP",
+      "manager_id": "DA",
+      "action": "Add 37.04%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 162722,
+      "portfolio_percentage": 2.76,
+      "company_name": "Applovin Corp."
+    },
+    {
+      "symbol": "SPGI",
+      "manager_id": "DA",
+      "action": "Add 17.71%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 56052,
+      "portfolio_percentage": 1.29,
+      "company_name": "S&P Global Inc."
+    },
+    {
+      "symbol": "BKNG",
+      "manager_id": "DA",
+      "action": "Add 12.38%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 91807,
+      "portfolio_percentage": 0.87,
+      "company_name": "Booking Holdings Inc."
+    },
+    {
+      "symbol": "UBER",
+      "manager_id": "DA",
+      "action": "Add 12.38%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 218125,
+      "portfolio_percentage": 0.87,
+      "company_name": "Uber Technologies Inc."
+    },
+    {
+      "symbol": "LYV",
+      "manager_id": "DA",
+      "action": "Add 12.38%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 81174,
+      "portfolio_percentage": 0.8,
+      "company_name": "Live Nation Inc."
+    },
+    {
+      "symbol": "META",
+      "manager_id": "DA",
+      "action": "Add 9.85%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 19682,
+      "portfolio_percentage": 0.83,
+      "company_name": "Meta Platforms Inc."
+    },
+    {
+      "symbol": "VEEV",
+      "manager_id": "DA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 845653,
+      "portfolio_percentage": 14.1,
+      "company_name": "Veeva Systems Inc."
+    },
+    {
+      "symbol": "TYL",
+      "manager_id": "DA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 401725,
+      "portfolio_percentage": 7.47,
+      "company_name": "Tyler Technologies Inc."
+    },
+    {
+      "symbol": "AXON",
+      "manager_id": "DA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 177631,
+      "portfolio_percentage": 4.38,
+      "company_name": "Axon Enterprise Inc."
+    },
+    {
+      "symbol": "ACWI",
+      "manager_id": "DA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 111158,
+      "portfolio_percentage": 1.03,
+      "company_name": "iShares MSCI ACWI ETF"
+    },
+    {
+      "symbol": "RPRX",
+      "manager_id": "DA",
+      "action": "Reduce 1.66%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 40861,
+      "portfolio_percentage": 0.14,
+      "company_name": "Royalty Pharma plc"
+    },
+    {
+      "symbol": "AER",
+      "manager_id": "DA",
+      "action": "Reduce 11.11%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 85186,
+      "portfolio_percentage": 0.71,
+      "company_name": "AerCap Holdings N.V."
+    },
+    {
+      "symbol": "ASML",
+      "manager_id": "DA",
+      "action": "Reduce 43.05%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 56127,
+      "portfolio_percentage": 5.94,
+      "company_name": "ASML Holding NV"
+    },
+    {
+      "symbol": "DHR",
+      "manager_id": "DA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 626211,
+      "portfolio_percentage": 7.64,
+      "company_name": "Danaher Corp."
+    },
+    {
+      "symbol": "SUNB",
+      "manager_id": "DA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 1150578,
+      "portfolio_percentage": 5.51,
+      "company_name": "Sunbelt Rentals Holdings Inc"
+    },
+    {
       "symbol": "BKNG",
       "manager_id": "DA",
       "action": "Add 80.37%",
@@ -1520,7 +1685,7 @@
       "company_name": "Meta Platforms Inc."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Sell 100.00%",
       "date": "Q3 2023",
@@ -1619,7 +1784,7 @@
       "company_name": "SEMrush Holdings Inc."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Reduce 32.80%",
       "date": "Q2 2023",
@@ -1729,7 +1894,7 @@
       "company_name": "SEMrush Holdings Inc."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Reduce 30.71%",
       "date": "Q1 2023",
@@ -1751,7 +1916,7 @@
       "company_name": "Meta Platforms Inc."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Add 17.90%",
       "date": "Q4 2022",
@@ -1938,7 +2103,7 @@
       "company_name": "Poshmark Inc Class A"
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Add 0.10%",
       "date": "Q3 2022",
@@ -1960,7 +2125,7 @@
       "company_name": "Upwork Inc."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Add 109.92%",
       "date": "Q2 2022",
@@ -2180,7 +2345,7 @@
       "company_name": "Wix.com Ltd."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Buy",
       "date": "Q1 2022",
@@ -2609,7 +2774,7 @@
       "company_name": "Alphabet Inc. CL C"
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Sell 100.00%",
       "date": "Q1 2021",
@@ -2708,7 +2873,7 @@
       "company_name": "Upwork Inc."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Reduce 57.61%",
       "date": "Q4 2020",
@@ -2829,7 +2994,7 @@
       "company_name": "Despegar.com Corp."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Reduce 11.40%",
       "date": "Q3 2020",
@@ -2928,7 +3093,7 @@
       "company_name": "Despegar.com Corp."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Reduce 30.53%",
       "date": "Q2 2020",
@@ -2983,7 +3148,7 @@
       "company_name": "Alphabet Inc. CL C"
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Add 35.60%",
       "date": "Q1 2020",
@@ -3137,7 +3302,7 @@
       "company_name": "eBay Inc."
     },
     {
-      "symbol": "ROKU",
+      "symbol": "ROKU-OLD",
       "manager_id": "DA",
       "action": "Buy",
       "date": "Q4 2019",
@@ -4435,6 +4600,6 @@
       "company_name": "Roper Technologies Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.776916",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.488107",
+  "scraped_date": "2026-12-02"
 }

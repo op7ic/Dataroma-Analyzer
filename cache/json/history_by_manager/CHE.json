@@ -4,6 +4,182 @@
     {
       "symbol": "FRFHF",
       "manager_id": "CHE",
+      "action": "Add 17.48%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 346,
+      "portfolio_percentage": 0.03,
+      "company_name": "Fairfax Financial Holdings Ltd."
+    },
+    {
+      "symbol": "BN",
+      "manager_id": "CHE",
+      "action": "Add 10.10%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 445543,
+      "portfolio_percentage": 1.02,
+      "company_name": "Brookfield Corp."
+    },
+    {
+      "symbol": "MKL",
+      "manager_id": "CHE",
+      "action": "Add 3.71%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 2939,
+      "portfolio_percentage": 0.31,
+      "company_name": "Markel Group Inc."
+    },
+    {
+      "symbol": "CMPR",
+      "manager_id": "CHE",
+      "action": "Add 1.30%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 6140,
+      "portfolio_percentage": 0.03,
+      "company_name": "Cimpress plc"
+    },
+    {
+      "symbol": "ZTS",
+      "manager_id": "CHE",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 39219,
+      "portfolio_percentage": 0.17,
+      "company_name": "Zoetis Inc."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "CHE",
+      "action": "Reduce 0.61%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1255,
+      "portfolio_percentage": 0.02,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "W",
+      "manager_id": "CHE",
+      "action": "Reduce 0.81%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1375,
+      "portfolio_percentage": 0.01,
+      "company_name": "Wayfair Inc."
+    },
+    {
+      "symbol": "HSY",
+      "manager_id": "CHE",
+      "action": "Reduce 1.12%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2296,
+      "portfolio_percentage": 0.02,
+      "company_name": "Hershey Co."
+    },
+    {
+      "symbol": "JEF",
+      "manager_id": "CHE",
+      "action": "Reduce 1.29%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 8852,
+      "portfolio_percentage": 0.03,
+      "company_name": "Jefferies Financial Group Inc."
+    },
+    {
+      "symbol": "SIRI",
+      "manager_id": "CHE",
+      "action": "Reduce 1.32%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 38574,
+      "portfolio_percentage": 0.06,
+      "company_name": "SiriusXM Holdings Inc"
+    },
+    {
+      "symbol": "FCNCA",
+      "manager_id": "CHE",
+      "action": "Reduce 1.37%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 608,
+      "portfolio_percentage": 0.08,
+      "company_name": "First Citizens Bancshares"
+    },
+    {
+      "symbol": "BRK.B",
+      "manager_id": "CHE",
+      "action": "Reduce 1.91%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 21319,
+      "portfolio_percentage": 0.66,
+      "company_name": "Berkshire Hathaway CL B"
+    },
+    {
+      "symbol": "AER",
+      "manager_id": "CHE",
+      "action": "Reduce 1.96%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 15873,
+      "portfolio_percentage": 0.14,
+      "company_name": "AerCap Holdings N.V."
+    },
+    {
+      "symbol": "LKQ",
+      "manager_id": "CHE",
+      "action": "Reduce 2.85%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 53781,
+      "portfolio_percentage": 0.08,
+      "company_name": "LKQ Corp."
+    },
+    {
+      "symbol": "GOOG",
+      "manager_id": "CHE",
+      "action": "Reduce 3.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 25290,
+      "portfolio_percentage": 0.54,
+      "company_name": "Alphabet Inc. CL C"
+    },
+    {
+      "symbol": "DIS",
+      "manager_id": "CHE",
+      "action": "Reduce 99.06%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 445962,
+      "portfolio_percentage": 3.18,
+      "company_name": "Walt Disney Co."
+    },
+    {
+      "symbol": "FRFHF",
+      "manager_id": "CHE",
       "action": "Add 803.65%",
       "date": "Q2 2026",
       "percentage_change": 0.0,
@@ -3445,6 +3621,6 @@
       "company_name": "Taylor Morrison Home Corp."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.982531",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.691199",
+  "scraped_date": "2026-12-02"
 }

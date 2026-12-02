@@ -1,101 +1,101 @@
 ticker,manager,total_value,portfolio_pct,recent_actions,action_details,periods,change_type,concentration_score,_analysis_type,_generated,_periods,_window_quarters
-IEP,Carl Icahn,4458616000,53.95,Add,Add 12.56%,Q2 2026,Increased,80.92500000000001,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CVNA,Clifford Sosin,1484871000,78.85,"Reduce, Reduce",Reduce 0.65%; Reduce 1.49%,"Q2 2026, Q1 2026",Reduced,78.85,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-JOE,Bruce Berkowitz,1138762000,76.43,"Reduce, Reduce",Reduce 5.35%; Reduce 1.09%,"Q2 2026, Q1 2026",Reduced,76.43,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GPI,Greg Alexander,281561000,46.41,"Add, Add",Add 28.07%; Add 32.83%,"Q2 2026, Q1 2026",Increased,69.615,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Steven Check,559974000,32.27,"Add, Add",Add 0.96%; Add 0.53%,"Q2 2026, Q1 2026",Increased,48.405,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LOAR,David Abrams,2583570000,47.15,,,,Maintained,47.15,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-HCC,Mohnish Pabrai,141547000,43.32,"Reduce, Add",Reduce 3.69%; Add 0.61%,"Q2 2026, Q1 2026",Reduced,43.32,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.A,Norbert Lou,108583000,42.42,,,,Maintained,42.42,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AAPL,Duan Yongping,7841282000,41.05,"Reduce, Reduce",Reduce 6.38%; Reduce 10.55%,"Q2 2026, Q1 2026",Reduced,41.05,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Duan Yongping,4618448000,24.18,"Add, Add",Add 0.90%; Add 27.47%,"Q2 2026, Q1 2026",Increased,36.269999999999996,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GE,Nelson Peltz,1506418000,35.61,,,,Maintained,35.61,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CVI,Carl Icahn,1960900000,23.73,Add,Add 1.11%,Q1 2026,Increased,35.595,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Guy Spier - Aquamarine Capital,48838000,33.89,,,,Maintained,33.89,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GE,Chris Hohn,17725354000,33.59,Reduce,Reduce 0.17%,Q2 2026,Reduced,33.59,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-IBKR,Bryan Lawrence,89716000,33.42,,,,Maintained,33.42,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-PDD,Li Lu,820858000,22.17,Add,Add 133.53%,Q2 2026,Increased,33.255,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EGO,Prem Watsa,427002000,16.18,Buy,Buy,Q2 2026,New High Conviction,32.36,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ORLA-OLD,Prem Watsa,568456000,21.55,Add,Add 83.55%,Q2 2026,Increased,32.325,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,AltaRock Partners,1365682000,32.21,"Reduce, Add",Reduce 24.29%; Add 3.46%,"Q2 2026, Q1 2026",Reduced,32.21,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ASML,Triple Frond Partners,236578000,21.11,Add,Add 11.37%,Q1 2026,Increased,31.665,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-JHG-OLD,Nelson Peltz,1334028000,31.53,Reduce,Reduce 19.50%,Q2 2026,Reduced,31.53,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-RIG,Mohnish Pabrai,99749000,30.53,"Add, Reduce",Add 0.03%; Reduce 24.58%,"Q2 2026, Q1 2026",Reduced,30.53,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EQH,Greg Alexander,184296000,30.38,,,,Maintained,30.38,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CVNA,Robert Vinall,116060000,30.31,"Reduce, Add",Reduce 6.53%; Add 24.36%,"Q2 2026, Q1 2026",Reduced,30.31,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-V,Chris Hohn,10462232000,19.83,"Add, Add",Add 0.09%; Add 9.90%,"Q2 2026, Q1 2026",Increased,29.744999999999997,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.A,Francis Chou,64401000,29.73,,,,Maintained,29.73,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-APP,Pat Dorsey,226347000,14.5,"Add, Buy",Add 38.61%; Buy,"Q2 2026, Q1 2026",New High Conviction,29.0,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AZN,Sarah Ketterer,1751546000,19.03,"Add, Add",Add 26.08%; Add 1368.35%,"Q2 2026, Q1 2026",Increased,28.545,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TDG,AltaRock Partners,1166541000,27.51,"Reduce, Reduce",Reduce 3.68%; Reduce 6.21%,"Q2 2026, Q1 2026",Reduced,27.51,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CROX,Norbert Lou,69630000,27.2,Reduce,Reduce 2.93%,Q2 2026,Reduced,27.2,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BDX,Greenhaven Associates,1056947000,13.28,"Add, Buy",Add 3.93%; Buy,"Q3 2026, Q2 2026",New High Conviction,26.56,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SNX,Abrams Bison Investments,540498000,26.38,"Reduce, Add",Reduce 18.88%; Add 0.62%,"Q2 2026, Q1 2026",Reduced,26.38,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMR,Mohnish Pabrai,85306000,26.11,"Reduce, Add",Reduce 10.79%; Add 6.77%,"Q2 2026, Q1 2026",Reduced,26.11,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-FICO,Valley Forge Capital Management,803114000,25.77,"Reduce, Reduce",Reduce 12.63%; Reduce 0.01%,"Q2 2026, Q1 2026",Reduced,25.77,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Seth Klarman,892310000,16.48,"Add, Add",Add 20.04%; Add 47.01%,"Q2 2026, Q1 2026",Increased,24.72,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOGL,Li Lu,908899000,24.55,,,,Maintained,24.55,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-XRAY,Alex Roepers,23374000,12.18,"Add, Buy",Add 261.15%; Buy,"Q2 2026, Q1 2026",New High Conviction,24.36,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,David Tepper,1191700000,15.95,"Add, Add",Add 15.74%; Add 98.22%,"Q2 2026, Q1 2026",Increased,23.924999999999997,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ICLR,Glenn Greenberg,547761000,11.94,"Add, Buy",Add 5.22%; Buy,"Q2 2026, Q1 2026",New High Conviction,23.88,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MSFT,Bill Ackman,2315234000,11.89,"Add, Buy",Add 9.77%; Buy,"Q2 2026, Q1 2026",New High Conviction,23.78,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOG,Li Lu,866118000,23.39,,,,Maintained,23.39,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VFC,Glenn Welling,75425000,23.36,"Reduce, Reduce",Reduce 3.36%; Reduce 11.83%,"Q2 2026, Q1 2026",Reduced,23.36,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WBD-OLD,Daniel Loeb,533200000,11.68,Buy,Buy,Q2 2026,New High Conviction,23.36,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Christopher Bloomstran,136679000,15.45,"Add, Add",Add 7.95%; Add 1.53%,"Q2 2026, Q1 2026",Increased,23.174999999999997,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ALC,AKO Capital,651941000,15.19,"Add, Add",Add 3.84%; Add 21.31%,"Q2 2026, Q1 2026",Increased,22.785,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Li Lu,554591000,14.98,Add,Add 23.46%,Q2 2026,Increased,22.47,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AAPL,Warren Buffett,65950296000,22.04,,,,Maintained,22.04,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-APTV,Alex Roepers,27857000,14.51,"Add, Add",Add 40.52%; Add 17.03%,"Q2 2026, Q1 2026",Increased,21.765,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BRK.B,Bill & Melinda Gates Foundation Trust,7350651000,21.35,"Reduce, Reduce",Reduce 13.83%; Reduce 12.15%,"Q2 2026, Q1 2026",Reduced,21.35,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AIIR,Greg Alexander,64381000,10.61,Buy,Buy,Q2 2026,New High Conviction,21.22,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SUNB,AKO Capital,454457000,10.59,"Add, Buy",Add 90.72%; Buy,"Q2 2026, Q1 2026",New High Conviction,21.18,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SGOV,Josh Tarasoff,38557000,10.59,Buy,Buy,Q1 2026,New High Conviction,21.18,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-V,ValueAct Capital,794682000,14.1,Add,Add 34.80%,Q1 2026,Increased,21.15,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MSFT,AltaRock Partners,870808000,20.54,"Add, Reduce",Add 25.00%; Reduce 10.32%,"Q2 2026, Q1 2026",Reduced,20.54,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-META,Robert Vinall,78296000,20.45,"Reduce, Add",Reduce 4.49%; Add 6.77%,"Q2 2026, Q1 2026",Reduced,20.45,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-VRT,Leon Cooperman,722471000,20.37,,,,Maintained,20.37,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EPD,Bruce Berkowitz,200555000,13.46,Add,Add 0.10%,Q1 2026,Increased,20.19,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-LEN,Greenhaven Associates,1065166000,13.38,"Add, Add, Add",Add 15.37%; Add 6.43%; Add 5.33%,"Q3 2026, Q2 2026, Q1 2026",Increased,20.07,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Chuck Akre,1022016000,20.01,"Reduce, Reduce",Reduce 12.77%; Reduce 24.10%,"Q2 2026, Q1 2026",Reduced,20.01,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPGI,Valley Forge Capital Management,620679000,19.92,"Reduce, Reduce",Reduce 13.31%; Reduce 0.01%,"Q2 2026, Q1 2026",Reduced,19.92,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-PVH,Alex Roepers,19042000,9.92,"Add, Buy",Add 100.33%; Buy,"Q2 2026, Q1 2026",New High Conviction,19.84,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CAT,Bill & Melinda Gates Foundation Trust,6765964000,19.65,,,,Maintained,19.65,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMAT,Abrams Bison Investments,399096000,19.48,"Reduce, Reduce",Reduce 21.59%; Reduce 21.08%,"Q2 2026, Q1 2026",Reduced,19.48,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GRBK,David Einhorn,757769000,19.39,,,,Maintained,19.39,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-KHC,Prem Watsa,337633000,12.8,"Add, Add",Add 171.56%; Add 2.91%,"Q2 2026, Q1 2026",Increased,19.200000000000003,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CCL,Sarah Ketterer,1176816000,12.78,"Add, Add",Add 11.04%; Add 9.29%,"Q2 2026, Q1 2026",Increased,19.169999999999998,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MCO,Valley Forge Capital Management,596581000,19.14,Reduce,Reduce 0.01%,Q1 2026,Reduced,19.14,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TDG,Triple Frond Partners,141921000,12.67,Add,Add 2.55%,Q1 2026,Increased,19.005,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-EXE,Howard Marks,477606000,12.64,Add,Add 3.46%,Q1 2026,Increased,18.96,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-C,Kahn Brothers Group,117054000,18.5,"Reduce, Reduce",Reduce 0.54%; Reduce 4.04%,"Q2 2026, Q1 2026",Reduced,18.5,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MCO,Chris Hohn,6492168000,12.3,Add,Add 7.71%,Q1 2026,Increased,18.450000000000003,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Josh Tarasoff,66819000,18.35,"Reduce, Reduce",Reduce 10.30%; Reduce 1.19%,"Q2 2026, Q1 2026",Reduced,18.35,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-YETI,Glenn Welling,59179000,18.33,"Reduce, Reduce",Reduce 33.07%; Reduce 12.23%,"Q2 2026, Q1 2026",Reduced,18.33,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CACC,Robert Vinall,68941000,18.01,"Reduce, Reduce",Reduce 12.80%; Reduce 4.81%,"Q2 2026, Q1 2026",Reduced,18.01,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CNI,Bill & Melinda Gates Foundation Trust,6179826000,17.95,,,,Maintained,17.95,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Valley Forge Capital Management,547464000,17.57,"Reduce, Add",Reduce 28.34%; Add 0.01%,"Q2 2026, Q1 2026",Reduced,17.57,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOGL,Lindsell Train,459880000,17.49,"Reduce, Reduce",Reduce 24.51%; Reduce 18.38%,"Q2 2026, Q1 2026",Reduced,17.49,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ASH,Alex Roepers,33538000,17.47,"Buy, Sell",Buy; Sell 100.00%,"Q2 2026, Q1 2026",Partial Exit,17.47,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-NVDA,John Armitage,854591000,8.7,"Add, Add, Buy",Add 9.48%; Add 27.77%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,17.4,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-WM,Bill & Melinda Gates Foundation Trust,5955519000,17.3,"Reduce, Reduce",Reduce 3.33%; Reduce 4.47%,"Q2 2026, Q1 2026",Reduced,17.3,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AXP,Warren Buffett,51282319000,17.14,,,,Maintained,17.14,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CNH,Tweedy Browne,225901000,17.11,"Reduce, Reduce",Reduce 0.17%; Reduce 0.15%,"Q2 2026, Q1 2026",Reduced,17.11,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BABA,Dennis Hong,39271000,16.92,"Add, Reduce",Add 40.96%; Reduce 23.24%,"Q2 2026, Q1 2026",Reduced,16.92,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ASML,Pat Dorsey,259351000,16.61,"Reduce, Reduce",Reduce 7.08%; Reduce 27.06%,"Q2 2026, Q1 2026",Reduced,16.61,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BFAM,Abrams Bison Investments,169633000,8.28,"Add, Buy",Add 69.37%; Buy,"Q2 2026, Q1 2026",New High Conviction,16.56,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPGI,Pat Dorsey,128862000,8.25,"Add, Buy",Add 42.09%; Buy,"Q2 2026, Q1 2026",New High Conviction,16.5,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UAA,Prem Watsa,289831000,10.98,"Add, Add",Add 5.48%; Add 2.48%,"Q2 2026, Q1 2026",Increased,16.47,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ASML,Valley Forge Capital Management,340359000,10.92,Add,Add 35.52%,Q1 2026,Increased,16.38,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SPGI,Chris Hohn,5735018000,10.87,"Add, Add",Add 0.33%; Add 19.04%,"Q2 2026, Q1 2026",Increased,16.305,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-BN,Josh Tarasoff,59317000,16.29,Reduce,Reduce 1.47%,Q1 2026,Reduced,16.29,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-UBER,Pat Dorsey,127142000,8.14,"Add, Buy",Add 61.60%; Buy,"Q2 2026, Q1 2026",New High Conviction,16.28,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-DB,Sarah Ketterer,994164000,10.8,"Add, Add",Add 17.61%; Add 75.86%,"Q2 2026, Q1 2026",Increased,16.200000000000003,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-AMZN,Dennis Hong,37424000,16.13,"Reduce, Add",Reduce 15.81%; Add 57.47%,"Q2 2026, Q1 2026",Reduced,16.13,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-MA,Triple Frond Partners,90122000,8.04,Buy,Buy,Q1 2026,New High Conviction,16.08,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TKO,Lindsell Train,422522000,16.07,"Reduce, Reduce",Reduce 14.31%; Reduce 13.15%,"Q2 2026, Q1 2026",Reduced,16.07,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-GOOGL,Daniel Loeb,366304000,8.02,"Add, Buy",Add 485.71%; Buy,"Q2 2026, Q1 2026",New High Conviction,16.04,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-SN,Abrams Bison Investments,218660000,10.67,Add,Add 16.94%,Q1 2026,Increased,16.005,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-ALK,Christopher Bloomstran,93627000,10.58,"Add, Add",Add 5.81%; Add 314.16%,"Q2 2026, Q1 2026",Increased,15.870000000000001,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-TSM,David Tepper,787991000,10.55,"Add, Add",Add 24.29%; Add 17.48%,"Q2 2026, Q1 2026",Increased,15.825000000000001,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
-CR,Dennis Hong,18151000,7.82,Buy,Buy,Q2 2026,New High Conviction,15.64,concentration_changes,2026-11-01,"Q3 2026, Q2 2026, Q1 2026",3
+GPI,Greg Alexander,459791000,60.22,"Add, Add, Add",Add 97.75%; Add 28.07%; Add 32.83%,"Q3 2026, Q2 2026, Q1 2026",Increased,90.33,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CVNA,Clifford Sosin,1373016000,79.93,"Reduce, Reduce, Reduce",Reduce 2.68%; Reduce 0.65%; Reduce 1.49%,"Q3 2026, Q2 2026, Q1 2026",Reduced,79.93,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+JOE,Bruce Berkowitz,1196036000,77.17,"Reduce, Reduce",Reduce 5.35%; Reduce 1.09%,"Q2 2026, Q1 2026",Reduced,77.17,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+IEP,Carl Icahn,4447740000,47.18,"Add, Add",Add 6.55%; Add 12.56%,"Q3 2026, Q2 2026",Increased,70.77,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PS ,Bill Ackman,10309166000,33.48,Buy,Buy,Q2 2026,New High Conviction,66.96,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CVI,Carl Icahn,3630584000,38.51,Add,Add 1.11%,Q1 2026,Increased,57.765,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EQX,Prem Watsa,649089000,24.51,Buy,Buy,Q3 2026,New High Conviction,49.02,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GE,Nelson Peltz,1258768000,48.49,,,,Maintained,48.49,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Norbert Lou,108316000,47.32,,,,Maintained,47.32,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+HCC,Mohnish Pabrai,164453000,45.42,"Add, Reduce, Add",Add 7.07%; Reduce 3.69%; Add 0.61%,"Q3 2026, Q2 2026, Q1 2026",Reduced,45.42,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+RIG,Mohnish Pabrai,149211000,41.21,"Add, Add, Reduce",Add 39.59%; Add 0.03%; Reduce 24.58%,"Q3 2026, Q2 2026, Q1 2026",Reduced,41.21,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AAPL,Duan Yongping,7060824000,41.07,"Reduce, Reduce, Reduce",Reduce 21.76%; Reduce 6.38%; Reduce 10.55%,"Q3 2026, Q2 2026, Q1 2026",Reduced,41.07,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LOAR,David Abrams,1971731000,41.02,,,,Maintained,41.02,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SGOV,Josh Tarasoff,69550000,19.96,"Add, Buy",Add 80.37%; Buy,"Q3 2026, Q1 2026",New High Conviction,39.92,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EGO,Prem Watsa,526719000,19.89,Buy,Buy,Q2 2026,New High Conviction,39.78,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PDD,Li Lu,916662000,24.24,"Add, Add",Add 9.29%; Add 133.53%,"Q3 2026, Q2 2026",Increased,36.36,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Steven Check,546628000,34.18,"Reduce, Add, Add",Reduce 1.91%; Add 0.96%; Add 0.53%,"Q3 2026, Q2 2026, Q1 2026",Reduced,34.18,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Guy Spier - Aquamarine Capital,48560000,33.66,,,,Maintained,33.66,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+IBKR,Bryan Lawrence,88046000,33.56,,,,Maintained,33.56,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSFT,AltaRock Partners,1354580000,32.15,"Add, Add, Reduce",Add 13.13%; Add 25.00%; Reduce 10.32%,"Q3 2026, Q2 2026, Q1 2026",Reduced,32.15,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SUNB,AKO Capital,498781000,15.81,"Add, Add, Buy",Add 12.15%; Add 90.72%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,31.62,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CVNA,Robert Vinall,126788000,31.39,"Add, Reduce, Add",Add 14.97%; Reduce 6.53%; Add 24.36%,"Q3 2026, Q2 2026, Q1 2026",Reduced,31.39,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AZN,Sarah Ketterer,1797941000,20.28,"Add, Add, Add",Add 17.82%; Add 26.08%; Add 1368.35%,"Q3 2026, Q2 2026, Q1 2026",Increased,30.42,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Francis Chou,64242000,30.32,,,,Maintained,30.32,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TMUS,High Ground Investment Management,195368000,15.07,"Add, Buy",Add 34.58%; Buy,"Q3 2026, Q2 2026",New High Conviction,30.14,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GE,Chris Hohn,14792625000,29.83,"Reduce, Reduce",Reduce 0.13%; Reduce 0.17%,"Q3 2026, Q2 2026",Reduced,29.83,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AER,High Ground Investment Management,251675000,19.42,"Add, Add, Add",Add 10.07%; Add 31.49%; Add 3.01%,"Q3 2026, Q2 2026, Q1 2026",Increased,29.130000000000003,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,AltaRock Partners,1202142000,28.53,"Reduce, Reduce, Add",Reduce 15.79%; Reduce 24.29%; Add 3.46%,"Q3 2026, Q2 2026, Q1 2026",Reduced,28.53,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VFC,Glenn Welling,79002000,28.31,"Add, Reduce, Reduce",Add 24.26%; Reduce 3.36%; Reduce 11.83%,"Q3 2026, Q2 2026, Q1 2026",Reduced,28.31,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ASML,Triple Frond Partners,215438000,18.87,Add,Add 11.37%,Q1 2026,Increased,28.305,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VEEV,Pat Dorsey,241392000,14.1,Buy,Buy,Q3 2026,New High Conviction,28.2,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SOLV,Nelson Peltz,726070000,27.97,,,,Maintained,27.97,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Seth Klarman,932781000,18.49,"Add, Add",Add 20.04%; Add 47.01%,"Q2 2026, Q1 2026",Increased,27.735,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BDX,Greenhaven Associates,1056947000,13.28,"Add, Buy",Add 3.93%; Buy,"Q3 2026, Q2 2026",New High Conviction,26.56,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+APTV,Alex Roepers,31729000,17.64,"Add, Add, Add",Add 62.51%; Add 40.52%; Add 17.03%,"Q3 2026, Q2 2026, Q1 2026",Increased,26.46,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SNX,Abrams Bison Investments,519290000,26.22,"Reduce, Add",Reduce 18.88%; Add 0.62%,"Q2 2026, Q1 2026",Reduced,26.22,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CRH,High Ground Investment Management,166466000,12.84,Buy,Buy,Q3 2026,New High Conviction,25.68,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+YETI,Glenn Welling,70312000,25.2,"Add, Reduce, Reduce",Add 43.55%; Reduce 33.07%; Reduce 12.23%,"Q3 2026, Q2 2026, Q1 2026",Reduced,25.2,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EQH,Greg Alexander,191648000,25.1,Reduce,Reduce 11.00%,Q3 2026,Reduced,25.1,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AAPL,Warren Buffett,75901188000,24.95,,,,Maintained,24.95,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Duan Yongping,4161267000,24.21,"Reduce, Add, Add",Reduce 9.46%; Add 0.90%; Add 27.47%,"Q3 2026, Q2 2026, Q1 2026",Reduced,24.21,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+META,Robert Vinall,94353000,23.36,"Reduce, Reduce, Add",Reduce 6.39%; Reduce 4.49%; Add 6.77%,"Q3 2026, Q2 2026, Q1 2026",Reduced,23.36,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Christopher Bloomstran,138365000,15.55,"Add, Add, Add",Add 1.73%; Add 7.95%; Add 1.53%,"Q3 2026, Q2 2026, Q1 2026",Increased,23.325000000000003,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOGL,Li Lu,875099000,23.14,,,,Maintained,23.14,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ASML,Valley Forge Capital Management,377721000,14.95,"Add, Add",Add 21.87%; Add 35.52%,"Q3 2026, Q1 2026",Increased,22.424999999999997,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOG,Li Lu,835256000,22.09,,,,Maintained,22.09,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MA,Chuck Akre,970165000,22.04,"Reduce, Reduce, Reduce",Reduce 11.59%; Reduce 12.77%; Reduce 24.10%,"Q3 2026, Q2 2026, Q1 2026",Reduced,22.04,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+V,Chris Hohn,10917931000,22.02,"Reduce, Add, Add",Reduce 0.36%; Add 0.09%; Add 9.90%,"Q3 2026, Q2 2026, Q1 2026",Reduced,22.02,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PVH,Alex Roepers,19766000,10.99,"Add, Add, Buy",Add 4.09%; Add 100.33%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,21.98,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Li Lu,551887000,14.59,Add,Add 23.46%,Q2 2026,Increased,21.884999999999998,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CROX,Norbert Lou,49783000,21.75,"Reduce, Reduce",Reduce 26.47%; Reduce 2.93%,"Q3 2026, Q2 2026",Reduced,21.75,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SPGI,Valley Forge Capital Management,549441000,21.74,"Reduce, Reduce, Reduce",Reduce 8.61%; Reduce 13.31%; Reduce 0.01%,"Q3 2026, Q2 2026, Q1 2026",Reduced,21.74,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TDG,AltaRock Partners,912909000,21.67,"Reduce, Reduce, Reduce",Reduce 3.71%; Reduce 3.68%; Reduce 6.21%,"Q3 2026, Q2 2026, Q1 2026",Reduced,21.67,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.B,Bill & Melinda Gates Foundation Trust,6199132000,20.74,"Reduce, Reduce, Reduce",Reduce 15.25%; Reduce 13.83%; Reduce 12.15%,"Q3 2026, Q2 2026, Q1 2026",Reduced,20.74,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CNI,Bill & Melinda Gates Foundation Trust,6162205000,20.61,,,,Maintained,20.61,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+APP,Pat Dorsey,174849000,10.21,"Add, Add, Buy",Add 37.04%; Add 38.61%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,20.42,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TDG,Triple Frond Partners,154394000,13.52,"Add, Add",Add 33.85%; Add 2.55%,"Q3 2026, Q1 2026",Increased,20.28,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CNH,Tweedy Browne,248270000,20.21,"Reduce, Reduce, Reduce",Reduce 3.95%; Reduce 0.17%; Reduce 0.15%,"Q3 2026, Q2 2026, Q1 2026",Reduced,20.21,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+V,ValueAct Capital,832298000,13.47,Add,Add 34.80%,Q1 2026,Increased,20.205000000000002,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SE,Sarah Ketterer,894314000,10.09,Buy,Buy,Q3 2026,New High Conviction,20.18,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LEN,Greenhaven Associates,1065166000,13.38,"Add, Add, Add",Add 15.37%; Add 6.43%; Add 5.33%,"Q3 2026, Q2 2026, Q1 2026",Increased,20.07,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ELV,High Ground Investment Management,258157000,19.92,"Reduce, Add, Add",Reduce 2.35%; Add 97.56%; Add 5.54%,"Q3 2026, Q2 2026, Q1 2026",Reduced,19.92,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Josh Tarasoff,69025000,19.81,"Reduce, Reduce, Reduce",Reduce 1.18%; Reduce 10.30%; Reduce 1.19%,"Q3 2026, Q2 2026, Q1 2026",Reduced,19.81,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+UNM,Daniel Loeb,438650000,9.84,Buy,Buy,Q3 2026,New High Conviction,19.68,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ACGL,High Ground Investment Management,253382000,19.55,"Add, Add, Reduce",Add 5.02%; Add 45.63%; Reduce 1.01%,"Q3 2026, Q2 2026, Q1 2026",Reduced,19.55,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMAT,Abrams Bison Investments,384558000,19.42,"Add, Reduce, Reduce",Add 36.23%; Reduce 21.59%; Reduce 21.08%,"Q3 2026, Q2 2026, Q1 2026",Reduced,19.42,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TDW,Third Avenue Management,76754000,12.82,"Add, Add, Add",Add 1.32%; Add 1.40%; Add 5.51%,"Q3 2026, Q2 2026, Q1 2026",Increased,19.23,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BABA,Dennis Hong,44642000,19.09,"Add, Add, Reduce",Add 1.46%; Add 40.96%; Reduce 23.24%,"Q3 2026, Q2 2026, Q1 2026",Reduced,19.09,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+PDD,Duan Yongping,2181608000,12.69,"Add, Add, Add",Add 11.86%; Add 26.71%; Add 71.18%,"Q3 2026, Q2 2026, Q1 2026",Increased,19.035,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AIIR,Greg Alexander,72377000,9.48,Buy,Buy,Q2 2026,New High Conviction,18.96,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+EPD,Bruce Berkowitz,194381000,12.54,"Add, Add",Add 0.05%; Add 0.10%,"Q3 2026, Q1 2026",Increased,18.81,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+KHC,Prem Watsa,325044000,12.27,"Add, Add",Add 171.56%; Add 2.91%,"Q2 2026, Q1 2026",Increased,18.405,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BFAM,Abrams Bison Investments,181729000,9.18,"Add, Add, Buy",Add 19.17%; Add 69.37%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,18.36,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+C,Kahn Brothers Group,107422000,17.85,"Reduce, Reduce, Reduce",Reduce 0.80%; Reduce 0.54%; Reduce 4.04%,"Q3 2026, Q2 2026, Q1 2026",Reduced,17.85,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+ALC,AKO Capital,557702000,17.68,"Reduce, Add, Add",Reduce 10.97%; Add 3.84%; Add 21.31%,"Q3 2026, Q2 2026, Q1 2026",Reduced,17.68,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MU,David Tepper,1331388000,17.61,"Add, Reduce, Add",Add 28.21%; Reduce 41.44%; Add 11.00%,"Q3 2026, Q2 2026, Q1 2026",Reduced,17.61,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GRBK,David Einhorn,625889000,17.61,,,,Maintained,17.61,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+NVDA,John Armitage,854591000,8.7,"Add, Add, Buy",Add 9.48%; Add 27.77%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,17.4,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+CAT,Bill & Melinda Gates Foundation Trust,5151447000,17.23,,,,Maintained,17.23,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SPGI,Pat Dorsey,146926000,8.58,"Add, Add, Buy",Add 17.71%; Add 42.09%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,17.16,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MLM,Bryan Lawrence,22047000,8.4,Buy,Buy,Q3 2026,New High Conviction,16.8,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+SPGI,Chris Hohn,5554910000,11.2,"Add, Add",Add 0.33%; Add 19.04%,"Q2 2026, Q1 2026",Increased,16.799999999999997,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+KEX,Alex Roepers,30083000,16.73,"Add, Reduce, Add",Add 22.76%; Reduce 27.35%; Add 15.25%,"Q3 2026, Q2 2026, Q1 2026",Reduced,16.73,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOGL,Lindsell Train,387450000,16.44,"Reduce, Reduce, Reduce",Reduce 12.50%; Reduce 24.51%; Reduce 18.38%,"Q3 2026, Q2 2026, Q1 2026",Reduced,16.44,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MCO,Valley Forge Capital Management,413841000,16.37,"Reduce, Reduce",Reduce 30.82%; Reduce 0.01%,"Q3 2026, Q1 2026",Reduced,16.37,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+VRT,Leon Cooperman,520696000,16.1,,,,Maintained,16.1,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSFT,Triple Frond Partners,180799000,15.84,,,,Maintained,15.84,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+UBER,Pat Dorsey,135654000,7.92,"Add, Add, Buy",Add 12.38%; Add 61.60%; Buy,"Q3 2026, Q2 2026, Q1 2026",New High Conviction,15.84,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GXO,Glenn Welling,43773000,15.69,"Add, Reduce",Add 19.84%; Reduce 0.96%,"Q2 2026, Q1 2026",Reduced,15.69,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AMZN,Dennis Hong,36588000,15.65,"Reduce, Reduce, Add",Reduce 6.47%; Reduce 15.81%; Add 57.47%,"Q3 2026, Q2 2026, Q1 2026",Reduced,15.65,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Guy Spier - Aquamarine Capital,22410000,15.53,,,,Maintained,15.53,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+GOOG,Bryan Lawrence,40262000,15.35,,,,Maintained,15.35,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MA,Guy Spier - Aquamarine Capital,22059000,15.29,,,,Maintained,15.29,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+AXP,Warren Buffett,46104814000,15.16,,,,Maintained,15.16,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+BRK.A,Christopher Bloomstran,89641000,10.08,Add,Add 3.45%,Q2 2026,Increased,15.120000000000001,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+LAD,David Abrams,726813000,15.12,,,,Maintained,15.12,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+FICO,Valley Forge Capital Management,379300000,15.01,"Reduce, Reduce, Reduce",Reduce 4.76%; Reduce 12.63%; Reduce 0.01%,"Q3 2026, Q2 2026, Q1 2026",Reduced,15.01,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+TYL,Pat Dorsey,127990000,7.47,Buy,Buy,Q3 2026,New High Conviction,14.94,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+V,John Armitage,1465788000,14.93,"Reduce, Add, Add",Reduce 4.35%; Add 3.74%; Add 25.68%,"Q3 2026, Q2 2026, Q1 2026",Reduced,14.93,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3
+MSFT,Vulcan Value Partners,467680000,14.93,"Reduce, Reduce, Reduce",Reduce 7.61%; Reduce 11.01%; Reduce 2.85%,"Q3 2026, Q2 2026, Q1 2026",Reduced,14.93,concentration_changes,2026-12-02,"Q3 2026, Q2 2026, Q1 2026",3

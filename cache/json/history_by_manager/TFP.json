@@ -2,6 +2,39 @@
   "manager_id": "TFP",
   "activities": [
     {
+      "symbol": "TDG",
+      "manager_id": "TFP",
+      "action": "Add 33.85%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 36070,
+      "portfolio_percentage": 3.42,
+      "company_name": "TransDigm Group Inc."
+    },
+    {
+      "symbol": "MA",
+      "manager_id": "TFP",
+      "action": "Reduce 19.49%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 34200,
+      "portfolio_percentage": 1.65,
+      "company_name": "Mastercard Inc."
+    },
+    {
+      "symbol": "CHTR",
+      "manager_id": "TFP",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 153725,
+      "portfolio_percentage": 1.95,
+      "company_name": "Charter Communications"
+    },
+    {
       "symbol": "DASH",
       "manager_id": "TFP",
       "action": "Buy",
@@ -2378,6 +2411,6 @@
       "company_name": "TransDigm Group Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.879925",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.416917",
+  "scraped_date": "2026-12-02"
 }

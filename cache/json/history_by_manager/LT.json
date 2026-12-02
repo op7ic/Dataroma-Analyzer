@@ -2,6 +2,215 @@
   "manager_id": "LT",
   "activities": [
     {
+      "symbol": "KKR",
+      "manager_id": "LT",
+      "action": "Add 48.29%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 322450,
+      "portfolio_percentage": 1.25,
+      "company_name": "KKR & Co. L.P."
+    },
+    {
+      "symbol": "WMG",
+      "manager_id": "LT",
+      "action": "Add 10.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 5000,
+      "portfolio_percentage": 0.01,
+      "company_name": "Warner Music Group Corp. CL A"
+    },
+    {
+      "symbol": "MSGK",
+      "manager_id": "LT",
+      "action": "Reduce 3.57%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 100,
+      "portfolio_percentage": 0.0,
+      "company_name": "MSG Knickerbockers Corp."
+    },
+    {
+      "symbol": "BF.B",
+      "manager_id": "LT",
+      "action": "Reduce 3.75%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 51700,
+      "portfolio_percentage": 0.06,
+      "company_name": "Brown-Forman Corp."
+    },
+    {
+      "symbol": "KO",
+      "manager_id": "LT",
+      "action": "Reduce 4.17%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 500,
+      "portfolio_percentage": 0.0,
+      "company_name": "Coca Cola Co."
+    },
+    {
+      "symbol": "AXP",
+      "manager_id": "LT",
+      "action": "Reduce 5.26%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 400,
+      "portfolio_percentage": 0.0,
+      "company_name": "American Express"
+    },
+    {
+      "symbol": "EBAY",
+      "manager_id": "LT",
+      "action": "Reduce 5.70%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 63600,
+      "portfolio_percentage": 0.29,
+      "company_name": "eBay Inc."
+    },
+    {
+      "symbol": "INTU",
+      "manager_id": "LT",
+      "action": "Reduce 5.89%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 39300,
+      "portfolio_percentage": 0.46,
+      "company_name": "Intuit Inc."
+    },
+    {
+      "symbol": "FICO",
+      "manager_id": "LT",
+      "action": "Reduce 5.92%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 13401,
+      "portfolio_percentage": 0.34,
+      "company_name": "Fair Isaac Corp."
+    },
+    {
+      "symbol": "PYPL",
+      "manager_id": "LT",
+      "action": "Reduce 7.05%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 223000,
+      "portfolio_percentage": 0.5,
+      "company_name": "PayPal Holdings Inc."
+    },
+    {
+      "symbol": "PEP",
+      "manager_id": "LT",
+      "action": "Reduce 7.10%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 72718,
+      "portfolio_percentage": 0.39,
+      "company_name": "PepsiCo Inc."
+    },
+    {
+      "symbol": "TKO",
+      "manager_id": "LT",
+      "action": "Reduce 7.61%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 159700,
+      "portfolio_percentage": 1.22,
+      "company_name": "TKO Group Holdings Inc."
+    },
+    {
+      "symbol": "BF.A",
+      "manager_id": "LT",
+      "action": "Reduce 9.04%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 192972,
+      "portfolio_percentage": 0.22,
+      "company_name": "Brown-Forman Corp. CL A"
+    },
+    {
+      "symbol": "MANU",
+      "manager_id": "LT",
+      "action": "Reduce 9.10%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 250946,
+      "portfolio_percentage": 0.22,
+      "company_name": "Manchester United plc"
+    },
+    {
+      "symbol": "MDLZ",
+      "manager_id": "LT",
+      "action": "Reduce 11.09%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 284386,
+      "portfolio_percentage": 0.77,
+      "company_name": "Mondelez International"
+    },
+    {
+      "symbol": "DIS",
+      "manager_id": "LT",
+      "action": "Reduce 11.83%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 308505,
+      "portfolio_percentage": 1.37,
+      "company_name": "Walt Disney Co."
+    },
+    {
+      "symbol": "GOOGL",
+      "manager_id": "LT",
+      "action": "Reduce 12.50%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 160800,
+      "portfolio_percentage": 2.35,
+      "company_name": "Alphabet Inc."
+    },
+    {
+      "symbol": "EL",
+      "manager_id": "LT",
+      "action": "Reduce 16.67%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2500,
+      "portfolio_percentage": 0.01,
+      "company_name": "Estee Lauder Cos."
+    },
+    {
+      "symbol": "TMO",
+      "manager_id": "LT",
+      "action": "Reduce 23.84%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 122671,
+      "portfolio_percentage": 3.89,
+      "company_name": "Thermo Fisher Scientific"
+    },
+    {
       "symbol": "VRSK",
       "manager_id": "LT",
       "action": "Add 13.10%",
@@ -1498,7 +1707,7 @@
       "company_name": "Johnson & Johnson"
     },
     {
-      "symbol": "KVUE",
+      "symbol": "KVUE-OLD",
       "manager_id": "LT",
       "action": "Sell 100.00%",
       "date": "Q4 2024",
@@ -2059,7 +2268,7 @@
       "company_name": "Alphabet Inc."
     },
     {
-      "symbol": "KVUE",
+      "symbol": "KVUE-OLD",
       "manager_id": "LT",
       "action": "Buy",
       "date": "Q3 2023",
@@ -4611,6 +4820,6 @@
       "company_name": "Keurig Dr Pepper Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:16.005758",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.710263",
+  "scraped_date": "2026-12-02"
 }

@@ -2,6 +2,50 @@
   "manager_id": "PI",
   "activities": [
     {
+      "symbol": "KSPI",
+      "manager_id": "PI",
+      "action": "Add 12192.07%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 207509,
+      "portfolio_percentage": 5.39,
+      "company_name": "Jsc Kaspi.kz ADR"
+    },
+    {
+      "symbol": "RIG",
+      "manager_id": "PI",
+      "action": "Add 39.59%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 8076646,
+      "portfolio_percentage": 11.69,
+      "company_name": "Transocean Ltd."
+    },
+    {
+      "symbol": "HCC",
+      "manager_id": "PI",
+      "action": "Add 7.07%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 123245,
+      "portfolio_percentage": 3.0,
+      "company_name": "Warrior Met Coal Inc."
+    },
+    {
+      "symbol": "AMR",
+      "manager_id": "PI",
+      "action": "Reduce 66.99%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 346450,
+      "portfolio_percentage": 16.09,
+      "company_name": "Alpha Metallurgical Resources Inc."
+    },
+    {
       "symbol": "RIG",
       "manager_id": "PI",
       "action": "Add 0.03%",
@@ -79,7 +123,7 @@
       "company_name": "Transocean Ltd."
     },
     {
-      "symbol": "VAL",
+      "symbol": "VAL-OLD",
       "manager_id": "PI",
       "action": "Sell 100.00%",
       "date": "Q1 2026",
@@ -112,7 +156,7 @@
       "company_name": "Alpha Metallurgical Resources Inc."
     },
     {
-      "symbol": "VAL",
+      "symbol": "VAL-OLD",
       "manager_id": "PI",
       "action": "Reduce 56.94%",
       "date": "Q4 2025",
@@ -167,7 +211,7 @@
       "company_name": "Transocean Ltd."
     },
     {
-      "symbol": "VAL",
+      "symbol": "VAL-OLD",
       "manager_id": "PI",
       "action": "Reduce 43.40%",
       "date": "Q3 2025",
@@ -200,7 +244,7 @@
       "company_name": "AutoNation Inc."
     },
     {
-      "symbol": "VAL",
+      "symbol": "VAL-OLD",
       "manager_id": "PI",
       "action": "Add 31.96%",
       "date": "Q2 2025",
@@ -255,7 +299,7 @@
       "company_name": "Warrior Met Coal Inc."
     },
     {
-      "symbol": "VAL",
+      "symbol": "VAL-OLD",
       "manager_id": "PI",
       "action": "Buy",
       "date": "Q1 2025",
@@ -3940,6 +3984,6 @@
       "company_name": "CryptoLogic Ltd."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.903386",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.548276",
+  "scraped_date": "2026-12-02"
 }

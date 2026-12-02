@@ -2,6 +2,39 @@
   "manager_id": "PC",
   "activities": [
     {
+      "symbol": "PDD",
+      "manager_id": "PC",
+      "action": "Reduce 7.23%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 30000,
+      "portfolio_percentage": 1.02,
+      "company_name": "Pinduoduo Inc."
+    },
+    {
+      "symbol": "CROX",
+      "manager_id": "PC",
+      "action": "Reduce 26.47%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 152800,
+      "portfolio_percentage": 7.83,
+      "company_name": "Crocs Inc."
+    },
+    {
+      "symbol": "PYPL",
+      "manager_id": "PC",
+      "action": "Reduce 33.79%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 212500,
+      "portfolio_percentage": 4.88,
+      "company_name": "PayPal Holdings Inc."
+    },
+    {
       "symbol": "CROX",
       "manager_id": "PC",
       "action": "Reduce 2.93%",
@@ -453,6 +486,6 @@
       "company_name": "Baidu Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.704693",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.345877",
+  "scraped_date": "2026-12-02"
 }

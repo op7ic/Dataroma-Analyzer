@@ -4,6 +4,72 @@
     {
       "symbol": "META",
       "manager_id": "CAS",
+      "action": "Add 26.74%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 36433,
+      "portfolio_percentage": 1.54,
+      "company_name": "Meta Platforms Inc."
+    },
+    {
+      "symbol": "CDLX",
+      "manager_id": "CAS",
+      "action": "Reduce 2.45%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 11560,
+      "portfolio_percentage": 0.0,
+      "company_name": "Cardlytics Inc."
+    },
+    {
+      "symbol": "HGV",
+      "manager_id": "CAS",
+      "action": "Reduce 2.61%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 136147,
+      "portfolio_percentage": 0.27,
+      "company_name": "Hilton Grand Vacations Inc."
+    },
+    {
+      "symbol": "VAC",
+      "manager_id": "CAS",
+      "action": "Reduce 2.64%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 10540,
+      "portfolio_percentage": 0.06,
+      "company_name": "Marriott Vacations Worldwide"
+    },
+    {
+      "symbol": "CVNA",
+      "manager_id": "CAS",
+      "action": "Reduce 2.68%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 605359,
+      "portfolio_percentage": 2.2,
+      "company_name": "Carvana Co."
+    },
+    {
+      "symbol": "SWIM",
+      "manager_id": "CAS",
+      "action": "Reduce 53.04%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 489377,
+      "portfolio_percentage": 0.18,
+      "company_name": "Latham Group Inc"
+    },
+    {
+      "symbol": "META",
+      "manager_id": "CAS",
       "action": "Buy",
       "date": "Q2 2026",
       "percentage_change": 0.0,
@@ -1366,6 +1432,6 @@
       "company_name": "United Rentals"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.750527",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.415547",
+  "scraped_date": "2026-12-02"
 }

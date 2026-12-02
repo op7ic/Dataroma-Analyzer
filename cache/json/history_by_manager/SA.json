@@ -2,6 +2,402 @@
   "manager_id": "SA",
   "activities": [
     {
+      "symbol": "OLN",
+      "manager_id": "SA",
+      "action": "Add 74.45%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1603502,
+      "portfolio_percentage": 2.8,
+      "company_name": "Olin Corp."
+    },
+    {
+      "symbol": "BLDR",
+      "manager_id": "SA",
+      "action": "Add 55.99%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 310052,
+      "portfolio_percentage": 1.99,
+      "company_name": "Builders FirstSource Inc."
+    },
+    {
+      "symbol": "DECK",
+      "manager_id": "SA",
+      "action": "Add 7.69%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 51530,
+      "portfolio_percentage": 0.45,
+      "company_name": "Deckers Outdoor"
+    },
+    {
+      "symbol": "DIS",
+      "manager_id": "SA",
+      "action": "Add 4.17%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 6702,
+      "portfolio_percentage": 0.08,
+      "company_name": "Walt Disney Co."
+    },
+    {
+      "symbol": "CTSH",
+      "manager_id": "SA",
+      "action": "Add 3.08%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 11637,
+      "portfolio_percentage": 0.08,
+      "company_name": "Cognizant Technology Solutions"
+    },
+    {
+      "symbol": "SPGI",
+      "manager_id": "SA",
+      "action": "Add 2.45%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 1125,
+      "portfolio_percentage": 0.05,
+      "company_name": "S&P Global Inc."
+    },
+    {
+      "symbol": "ALK",
+      "manager_id": "SA",
+      "action": "Add 1.97%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 35314,
+      "portfolio_percentage": 0.15,
+      "company_name": "Alaska Air Group"
+    },
+    {
+      "symbol": "PAYX",
+      "manager_id": "SA",
+      "action": "Add 1.90%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 4020,
+      "portfolio_percentage": 0.04,
+      "company_name": "Paychex Inc."
+    },
+    {
+      "symbol": "BRK.B",
+      "manager_id": "SA",
+      "action": "Add 1.73%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 4725,
+      "portfolio_percentage": 0.26,
+      "company_name": "Berkshire Hathaway CL B"
+    },
+    {
+      "symbol": "SBUX",
+      "manager_id": "SA",
+      "action": "Add 0.27%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 124,
+      "portfolio_percentage": 0.0,
+      "company_name": "Starbucks Corp."
+    },
+    {
+      "symbol": "SKYD",
+      "manager_id": "SA",
+      "action": "Add 0.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 6,
+      "portfolio_percentage": 0.0,
+      "company_name": "Skydance Corp."
+    },
+    {
+      "symbol": "ONON",
+      "manager_id": "SA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 760465,
+      "portfolio_percentage": 2.53,
+      "company_name": "On Holding AG"
+    },
+    {
+      "symbol": "CPRT",
+      "manager_id": "SA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 729542,
+      "portfolio_percentage": 2.24,
+      "company_name": "Copart Inc."
+    },
+    {
+      "symbol": "MBGL",
+      "manager_id": "SA",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 45973,
+      "portfolio_percentage": 0.09,
+      "company_name": "Mobility Global Inc"
+    },
+    {
+      "symbol": "COST",
+      "manager_id": "SA",
+      "action": "Reduce 0.06%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2,
+      "portfolio_percentage": 0.0,
+      "company_name": "Costco Co."
+    },
+    {
+      "symbol": "MRK",
+      "manager_id": "SA",
+      "action": "Reduce 0.48%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 214,
+      "portfolio_percentage": 0.0,
+      "company_name": "Merck & Co."
+    },
+    {
+      "symbol": "DLTR",
+      "manager_id": "SA",
+      "action": "Reduce 0.95%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 5050,
+      "portfolio_percentage": 0.06,
+      "company_name": "Dollar Tree Inc."
+    },
+    {
+      "symbol": "CVX",
+      "manager_id": "SA",
+      "action": "Reduce 3.71%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 225,
+      "portfolio_percentage": 0.01,
+      "company_name": "Chevron Corp."
+    },
+    {
+      "symbol": "DG",
+      "manager_id": "SA",
+      "action": "Reduce 4.88%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 32483,
+      "portfolio_percentage": 0.44,
+      "company_name": "Dollar General"
+    },
+    {
+      "symbol": "NEM",
+      "manager_id": "SA",
+      "action": "Reduce 7.41%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 33161,
+      "portfolio_percentage": 0.43,
+      "company_name": "Newmont Corp."
+    },
+    {
+      "symbol": "AXP",
+      "manager_id": "SA",
+      "action": "Reduce 9.51%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 315,
+      "portfolio_percentage": 0.01,
+      "company_name": "American Express"
+    },
+    {
+      "symbol": "KGC",
+      "manager_id": "SA",
+      "action": "Reduce 9.67%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 149751,
+      "portfolio_percentage": 0.41,
+      "company_name": "Kinross Gold Corp."
+    },
+    {
+      "symbol": "AAPL",
+      "manager_id": "SA",
+      "action": "Reduce 10.75%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 499,
+      "portfolio_percentage": 0.02,
+      "company_name": "Apple Inc."
+    },
+    {
+      "symbol": "EQNR",
+      "manager_id": "SA",
+      "action": "Reduce 14.13%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 22775,
+      "portfolio_percentage": 0.11,
+      "company_name": "Equinor ASA"
+    },
+    {
+      "symbol": "FIVE",
+      "manager_id": "SA",
+      "action": "Reduce 21.26%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 22458,
+      "portfolio_percentage": 0.55,
+      "company_name": "Five Below Inc."
+    },
+    {
+      "symbol": "MSFT",
+      "manager_id": "SA",
+      "action": "Reduce 25.74%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 165,
+      "portfolio_percentage": 0.01,
+      "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "NXPI",
+      "manager_id": "SA",
+      "action": "Reduce 26.85%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 2057,
+      "portfolio_percentage": 0.06,
+      "company_name": "NXP Semiconductors NV"
+    },
+    {
+      "symbol": "TRV",
+      "manager_id": "SA",
+      "action": "Reduce 29.91%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 5713,
+      "portfolio_percentage": 0.23,
+      "company_name": "Travelers Companies Inc."
+    },
+    {
+      "symbol": "GE",
+      "manager_id": "SA",
+      "action": "Reduce 35.91%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 3358,
+      "portfolio_percentage": 0.12,
+      "company_name": "GE Aerospace"
+    },
+    {
+      "symbol": "XOM",
+      "manager_id": "SA",
+      "action": "Reduce 41.98%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 24000,
+      "portfolio_percentage": 0.44,
+      "company_name": "ExxonMobil Holdings Corp."
+    },
+    {
+      "symbol": "CMI",
+      "manager_id": "SA",
+      "action": "Reduce 47.87%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 6210,
+      "portfolio_percentage": 0.36,
+      "company_name": "Cummins Inc."
+    },
+    {
+      "symbol": "SGOV",
+      "manager_id": "SA",
+      "action": "Reduce 49.12%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 4210,
+      "portfolio_percentage": 0.05,
+      "company_name": "Ishares 0 3 Month Treasury B"
+    },
+    {
+      "symbol": "VLO",
+      "manager_id": "SA",
+      "action": "Reduce 58.85%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 22301,
+      "portfolio_percentage": 0.97,
+      "company_name": "Valero Energy"
+    },
+    {
+      "symbol": "DINO",
+      "manager_id": "SA",
+      "action": "Reduce 81.84%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 206400,
+      "portfolio_percentage": 2.48,
+      "company_name": "HF Sinclair Corp."
+    },
+    {
+      "symbol": "KO",
+      "manager_id": "SA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 15328,
+      "portfolio_percentage": 0.14,
+      "company_name": "Coca Cola Co."
+    },
+    {
+      "symbol": "MCHP",
+      "manager_id": "SA",
+      "action": "Sell 100.00%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Sell",
+      "shares": 2418,
+      "portfolio_percentage": 0.02,
+      "company_name": "Microchip Technology"
+    },
+    {
       "symbol": "BLDR",
       "manager_id": "SA",
       "action": "Add 142.64%",
@@ -8428,7 +8824,7 @@
       "company_name": "NIKE Inc."
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "SA",
       "action": "Sell 100.00%",
       "date": "Q1 2019",
@@ -8681,7 +9077,7 @@
       "company_name": "Goldcorp Inc."
     },
     {
-      "symbol": "USG",
+      "symbol": "USG-OLD",
       "manager_id": "SA",
       "action": "Reduce 11.97%",
       "date": "Q4 2018",
@@ -8703,6 +9099,6 @@
       "company_name": "Sanofi Aventis"
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.645228",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.406433",
+  "scraped_date": "2026-12-02"
 }

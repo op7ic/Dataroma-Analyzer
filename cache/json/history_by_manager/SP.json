@@ -2,6 +2,138 @@
   "manager_id": "SP",
   "activities": [
     {
+      "symbol": "BABA",
+      "manager_id": "SP",
+      "action": "Add 1.46%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Add",
+      "shares": 5968,
+      "portfolio_percentage": 0.27,
+      "company_name": "Alibaba Group Holdings"
+    },
+    {
+      "symbol": "YNDX",
+      "manager_id": "SP",
+      "action": "Buy",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Buy",
+      "shares": 29000,
+      "portfolio_percentage": 2.93,
+      "company_name": "Yandex N.V."
+    },
+    {
+      "symbol": "AMZN",
+      "manager_id": "SP",
+      "action": "Reduce 6.47%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 10167,
+      "portfolio_percentage": 1.08,
+      "company_name": "Amazon.com Inc."
+    },
+    {
+      "symbol": "CPNG",
+      "manager_id": "SP",
+      "action": "Reduce 6.51%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 59906,
+      "portfolio_percentage": 0.36,
+      "company_name": "Coupang Inc."
+    },
+    {
+      "symbol": "CEG",
+      "manager_id": "SP",
+      "action": "Reduce 6.56%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 1867,
+      "portfolio_percentage": 0.2,
+      "company_name": "Constellation Energy Corp."
+    },
+    {
+      "symbol": "GDS",
+      "manager_id": "SP",
+      "action": "Reduce 6.61%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 25133,
+      "portfolio_percentage": 0.34,
+      "company_name": "GDS Holdings Ltd"
+    },
+    {
+      "symbol": "FWONK",
+      "manager_id": "SP",
+      "action": "Reduce 6.62%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 11312,
+      "portfolio_percentage": 0.45,
+      "company_name": "Liberty Media Corp Formula One Series C"
+    },
+    {
+      "symbol": "MSFT",
+      "manager_id": "SP",
+      "action": "Reduce 6.73%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 3061,
+      "portfolio_percentage": 0.67,
+      "company_name": "Microsoft Corp."
+    },
+    {
+      "symbol": "CR",
+      "manager_id": "SP",
+      "action": "Reduce 22.25%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 18103,
+      "portfolio_percentage": 1.58,
+      "company_name": "Crane Co"
+    },
+    {
+      "symbol": "ZS",
+      "manager_id": "SP",
+      "action": "Reduce 26.40%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 44175,
+      "portfolio_percentage": 3.77,
+      "company_name": "Zscaler Inc."
+    },
+    {
+      "symbol": "BRZE",
+      "manager_id": "SP",
+      "action": "Reduce 30.46%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 195322,
+      "portfolio_percentage": 2.1,
+      "company_name": "Braze Inc A"
+    },
+    {
+      "symbol": "OKTA",
+      "manager_id": "SP",
+      "action": "Reduce 37.24%",
+      "date": "Q3 2026",
+      "percentage_change": 0.0,
+      "action_type": "Reduce",
+      "shares": 87428,
+      "portfolio_percentage": 7.82,
+      "company_name": "Okta Inc."
+    },
+    {
       "symbol": "GDS",
       "manager_id": "SP",
       "action": "Add 71.37%",
@@ -2499,6 +2631,6 @@
       "company_name": "JD.com Inc."
     }
   ],
-  "timestamp": "2026-11-01T12:19:15.770803",
-  "scraped_date": "2026-11-01"
+  "timestamp": "2026-12-02T00:44:10.599107",
+  "scraped_date": "2026-12-02"
 }
